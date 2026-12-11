@@ -1,0 +1,3121 @@
+{
+ "results": [
+  {
+   "tokens": [
+    {
+     "written": "こんにちは",
+     "confidence": 1.0,
+     "starttime": 928,
+     "endtime": 1472
+    },
+    {
+     "written": "。",
+     "confidence": 0.87,
+     "starttime": 1472,
+     "endtime": 2016
+    },
+    {
+     "written": "今日",
+     "confidence": 0.65,
+     "starttime": 2016,
+     "endtime": 2304
+    },
+    {
+     "written": "は",
+     "confidence": 0.81,
+     "starttime": 2304,
+     "endtime": 2720
+    },
+    {
+     "written": "外来",
+     "confidence": 1.0,
+     "starttime": 2720,
+     "endtime": 3136
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 3136,
+     "endtime": 3328
+    },
+    {
+     "written": "混ん",
+     "confidence": 0.88,
+     "starttime": 3328,
+     "endtime": 3456
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 3456,
+     "endtime": 3584
+    },
+    {
+     "written": "い",
+     "confidence": 0.81,
+     "starttime": 3584,
+     "endtime": 3744
+    },
+    {
+     "written": "て",
+     "confidence": 0.76,
+     "starttime": 3744,
+     "endtime": 3936
+    },
+    {
+     "written": "、",
+     "confidence": 0.65,
+     "starttime": 3936,
+     "endtime": 4096
+    },
+    {
+     "written": "お",
+     "confidence": 0.66,
+     "starttime": 4096,
+     "endtime": 4288
+    },
+    {
+     "written": "待た",
+     "confidence": 1.0,
+     "starttime": 4288,
+     "endtime": 4416
+    },
+    {
+     "written": "せ",
+     "confidence": 1.0,
+     "starttime": 4416,
+     "endtime": 4640
+    },
+    {
+     "written": "し",
+     "confidence": 0.88,
+     "starttime": 4640,
+     "endtime": 4736
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 4736,
+     "endtime": 4928
+    },
+    {
+     "written": "すみません",
+     "confidence": 0.82,
+     "starttime": 4928,
+     "endtime": 5440
+    },
+    {
+     "written": "。",
+     "confidence": 0.91,
+     "starttime": 5440,
+     "endtime": 5984
+    },
+    {
+     "written": "いえ",
+     "confidence": 1.0,
+     "starttime": 5984,
+     "endtime": 6080
+    },
+    {
+     "written": "、",
+     "confidence": 0.69,
+     "starttime": 6080,
+     "endtime": 6208
+    },
+    {
+     "written": "いえ",
+     "confidence": 0.92,
+     "starttime": 6208,
+     "endtime": 6400
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 6400,
+     "endtime": 6528
+    },
+    {
+     "written": "待合室",
+     "confidence": 1.0,
+     "starttime": 7030,
+     "endtime": 7766
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 7766,
+     "endtime": 7926
+    },
+    {
+     "written": "クリスマスツリー",
+     "confidence": 1.0,
+     "starttime": 7926,
+     "endtime": 8822
+    },
+    {
+     "written": "、",
+     "confidence": 0.38,
+     "starttime": 8822,
+     "endtime": 9046
+    },
+    {
+     "written": "父",
+     "confidence": 0.88,
+     "starttime": 9046,
+     "endtime": 9430
+    },
+    {
+     "written": "と",
+     "confidence": 0.58,
+     "starttime": 9430,
+     "endtime": 9910
+    },
+    {
+     "written": "一緒",
+     "confidence": 1.0,
+     "starttime": 9910,
+     "endtime": 10166
+    },
+    {
+     "written": "に",
+     "confidence": 0.6,
+     "starttime": 10166,
+     "endtime": 10358
+    },
+    {
+     "written": "見",
+     "confidence": 1.0,
+     "starttime": 10358,
+     "endtime": 10454
+    },
+    {
+     "written": "て",
+     "confidence": 0.69,
+     "starttime": 10454,
+     "endtime": 10582
+    },
+    {
+     "written": "まし",
+     "confidence": 1.0,
+     "starttime": 10582,
+     "endtime": 10742
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 10742,
+     "endtime": 10838
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 10838,
+     "endtime": 10966
+    },
+    {
+     "written": "この",
+     "confidence": 0.87,
+     "starttime": 11672,
+     "endtime": 11960
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 11960,
+     "endtime": 12152
+    },
+    {
+     "written": "ヶ月",
+     "confidence": 1.0,
+     "starttime": 12152,
+     "endtime": 12728
+    },
+    {
+     "written": "、",
+     "confidence": 0.45,
+     "starttime": 12728,
+     "endtime": 12952
+    },
+    {
+     "written": "体",
+     "confidence": 0.57,
+     "starttime": 12952,
+     "endtime": 13304
+    },
+    {
+     "written": "の",
+     "confidence": 0.98,
+     "starttime": 13304,
+     "endtime": 13464
+    },
+    {
+     "written": "動き",
+     "confidence": 1.0,
+     "starttime": 13464,
+     "endtime": 13752
+    },
+    {
+     "written": "は",
+     "confidence": 0.78,
+     "starttime": 13752,
+     "endtime": 13912
+    },
+    {
+     "written": "いかが",
+     "confidence": 0.54,
+     "starttime": 13912,
+     "endtime": 14232
+    },
+    {
+     "written": "でし",
+     "confidence": 0.58,
+     "starttime": 14232,
+     "endtime": 14360
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 14360,
+     "endtime": 14552
+    },
+    {
+     "written": "か",
+     "confidence": 1.0,
+     "starttime": 14552,
+     "endtime": 14648
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 14648,
+     "endtime": 15224
+    },
+    {
+     "written": "薬",
+     "confidence": 0.95,
+     "starttime": 15224,
+     "endtime": 15672
+    },
+    {
+     "written": "を",
+     "confidence": 0.78,
+     "starttime": 15672,
+     "endtime": 15864
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 15864,
+     "endtime": 16056
+    },
+    {
+     "written": "で",
+     "confidence": 0.5,
+     "starttime": 16056,
+     "endtime": 16376
+    },
+    {
+     "written": "2",
+     "confidence": 1.0,
+     "starttime": 16376,
+     "endtime": 16568
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 16568,
+     "endtime": 17016
+    },
+    {
+     "written": "くらい",
+     "confidence": 1.0,
+     "starttime": 17016,
+     "endtime": 17368
+    },
+    {
+     "written": "は",
+     "confidence": 0.8,
+     "starttime": 17368,
+     "endtime": 17592
+    },
+    {
+     "written": "いい",
+     "confidence": 1.0,
+     "starttime": 17592,
+     "endtime": 17688
+    },
+    {
+     "written": "ん",
+     "confidence": 0.9,
+     "starttime": 17688,
+     "endtime": 17816
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 17816,
+     "endtime": 18040
+    },
+    {
+     "written": "が",
+     "confidence": 0.65,
+     "starttime": 18040,
+     "endtime": 18200
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 18200,
+     "endtime": 18808
+    },
+    {
+     "written": "次",
+     "confidence": 1.0,
+     "starttime": 18808,
+     "endtime": 19096
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 19096,
+     "endtime": 19320
+    },
+    {
+     "written": "薬",
+     "confidence": 0.75,
+     "starttime": 19320,
+     "endtime": 19704
+    },
+    {
+     "written": "の",
+     "confidence": 0.49,
+     "starttime": 19704,
+     "endtime": 19928
+    },
+    {
+     "written": "前",
+     "confidence": 0.66,
+     "starttime": 19928,
+     "endtime": 20152
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 20152,
+     "endtime": 20312
+    },
+    {
+     "written": "なる",
+     "confidence": 0.67,
+     "starttime": 20312,
+     "endtime": 20632
+    },
+    {
+     "written": "と",
+     "confidence": 0.74,
+     "starttime": 20632,
+     "endtime": 21272
+    },
+    {
+     "written": "足",
+     "confidence": 1.0,
+     "starttime": 21272,
+     "endtime": 21592
+    },
+    {
+     "written": "が",
+     "confidence": 0.61,
+     "starttime": 21592,
+     "endtime": 21784
+    },
+    {
+     "written": "すくん",
+     "confidence": 0.92,
+     "starttime": 21784,
+     "endtime": 22136
+    },
+    {
+     "written": "で",
+     "confidence": 0.7,
+     "starttime": 22136,
+     "endtime": 22360
+    },
+    {
+     "written": "歩け",
+     "confidence": 1.0,
+     "starttime": 22360,
+     "endtime": 22840
+    },
+    {
+     "written": "なく",
+     "confidence": 1.0,
+     "starttime": 22840,
+     "endtime": 23096
+    },
+    {
+     "written": "なる",
+     "confidence": 0.7,
+     "starttime": 23096,
+     "endtime": 23352
+    },
+    {
+     "written": "ん",
+     "confidence": 0.75,
+     "starttime": 23352,
+     "endtime": 23480
+    },
+    {
+     "written": "です",
+     "confidence": 0.98,
+     "starttime": 23480,
+     "endtime": 23704
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 23704,
+     "endtime": 23704
+    },
+    {
+     "written": "それ",
+     "confidence": 1.0,
+     "starttime": 24198,
+     "endtime": 24326
+    },
+    {
+     "written": "は",
+     "confidence": 0.52,
+     "starttime": 24326,
+     "endtime": 24582
+    },
+    {
+     "written": "フェアリングオフ",
+     "confidence": 0.96,
+     "starttime": 24582,
+     "endtime": 25286
+    },
+    {
+     "written": "と",
+     "confidence": 0.96,
+     "starttime": 25286,
+     "endtime": 25414
+    },
+    {
+     "written": "言っ",
+     "confidence": 1.0,
+     "starttime": 25414,
+     "endtime": 25638
+    },
+    {
+     "written": "て",
+     "confidence": 0.87,
+     "starttime": 25638,
+     "endtime": 25734
+    },
+    {
+     "written": "、",
+     "confidence": 0.9,
+     "starttime": 25734,
+     "endtime": 26118
+    },
+    {
+     "written": "パーキンソン",
+     "confidence": 1.0,
+     "starttime": 26118,
+     "endtime": 26726
+    },
+    {
+     "written": "病",
+     "confidence": 1.0,
+     "starttime": 26726,
+     "endtime": 26886
+    },
+    {
+     "written": "の",
+     "confidence": 0.81,
+     "starttime": 26886,
+     "endtime": 27078
+    },
+    {
+     "written": "薬",
+     "confidence": 1.0,
+     "starttime": 27078,
+     "endtime": 27302
+    },
+    {
+     "written": "が",
+     "confidence": 0.68,
+     "starttime": 27302,
+     "endtime": 27462
+    },
+    {
+     "written": "切れ",
+     "confidence": 0.68,
+     "starttime": 27462,
+     "endtime": 27686
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 27686,
+     "endtime": 27814
+    },
+    {
+     "written": "くる",
+     "confidence": 1.0,
+     "starttime": 27814,
+     "endtime": 28038
+    },
+    {
+     "written": "時間",
+     "confidence": 0.69,
+     "starttime": 28038,
+     "endtime": 28326
+    },
+    {
+     "written": "に",
+     "confidence": 0.71,
+     "starttime": 28326,
+     "endtime": 28550
+    },
+    {
+     "written": "症状",
+     "confidence": 1.0,
+     "starttime": 28550,
+     "endtime": 28870
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 28870,
+     "endtime": 29030
+    },
+    {
+     "written": "戻る",
+     "confidence": 1.0,
+     "starttime": 29030,
+     "endtime": 29382
+    },
+    {
+     "written": "現象",
+     "confidence": 1.0,
+     "starttime": 29382,
+     "endtime": 29734
+    },
+    {
+     "written": "です",
+     "confidence": 0.89,
+     "starttime": 29734,
+     "endtime": 29862
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 29862,
+     "endtime": 30118
+    },
+    {
+     "written": "レボドパ",
+     "confidence": 1.0,
+     "starttime": 30790,
+     "endtime": 31494
+    },
+    {
+     "written": "、",
+     "confidence": 0.52,
+     "starttime": 31494,
+     "endtime": 31686
+    },
+    {
+     "written": "カルビ",
+     "confidence": 0.86,
+     "starttime": 31686,
+     "endtime": 32102
+    },
+    {
+     "written": "ド",
+     "confidence": 1.0,
+     "starttime": 32102,
+     "endtime": 32294
+    },
+    {
+     "written": "パー",
+     "confidence": 0.9,
+     "starttime": 32294,
+     "endtime": 32582
+    },
+    {
+     "written": "、",
+     "confidence": 0.76,
+     "starttime": 32582,
+     "endtime": 32774
+    },
+    {
+     "written": "ネオドパストン",
+     "confidence": 1.0,
+     "starttime": 32774,
+     "endtime": 33798
+    },
+    {
+     "written": "を",
+     "confidence": 0.57,
+     "starttime": 33798,
+     "endtime": 34278
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 34278,
+     "endtime": 34470
+    },
+    {
+     "written": "回",
+     "confidence": 0.85,
+     "starttime": 34470,
+     "endtime": 34694
+    },
+    {
+     "written": "100",
+     "confidence": 0.83,
+     "starttime": 34694,
+     "endtime": 34950
+    },
+    {
+     "written": "mg",
+     "confidence": 1.0,
+     "starttime": 34950,
+     "endtime": 35526
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 35526,
+     "endtime": 35526
+    },
+    {
+     "written": "1",
+     "confidence": 0.61,
+     "starttime": 36030,
+     "endtime": 36318
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 36318,
+     "endtime": 36638
+    },
+    {
+     "written": "3",
+     "confidence": 1.0,
+     "starttime": 36638,
+     "endtime": 36862
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 36862,
+     "endtime": 37086
+    },
+    {
+     "written": "から",
+     "confidence": 1.0,
+     "starttime": 37086,
+     "endtime": 37342
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 37342,
+     "endtime": 37566
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 37566,
+     "endtime": 37854
+    },
+    {
+     "written": "4",
+     "confidence": 0.8,
+     "starttime": 37854,
+     "endtime": 38078
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 38078,
+     "endtime": 38238
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 38238,
+     "endtime": 38398
+    },
+    {
+     "written": "増やし",
+     "confidence": 0.67,
+     "starttime": 38398,
+     "endtime": 38750
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 38750,
+     "endtime": 38846
+    },
+    {
+     "written": "。",
+     "confidence": 0.92,
+     "starttime": 38846,
+     "endtime": 39294
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 39294,
+     "endtime": 39678
+    },
+    {
+     "written": "は",
+     "confidence": 0.74,
+     "starttime": 39678,
+     "endtime": 39966
+    },
+    {
+     "written": "朝",
+     "confidence": 0.68,
+     "starttime": 39966,
+     "endtime": 40286
+    },
+    {
+     "written": "7",
+     "confidence": 1.0,
+     "starttime": 40286,
+     "endtime": 40574
+    },
+    {
+     "written": "時",
+     "confidence": 1.0,
+     "starttime": 40574,
+     "endtime": 40894
+    },
+    {
+     "written": "、",
+     "confidence": 0.7,
+     "starttime": 40894,
+     "endtime": 41054
+    },
+    {
+     "written": "11",
+     "confidence": 1.0,
+     "starttime": 41054,
+     "endtime": 41534
+    },
+    {
+     "written": "時",
+     "confidence": 1.0,
+     "starttime": 41534,
+     "endtime": 41726
+    },
+    {
+     "written": "、",
+     "confidence": 0.78,
+     "starttime": 41726,
+     "endtime": 41886
+    },
+    {
+     "written": "15",
+     "confidence": 1.0,
+     "starttime": 41886,
+     "endtime": 42334
+    },
+    {
+     "written": "時",
+     "confidence": 0.78,
+     "starttime": 42334,
+     "endtime": 42526
+    },
+    {
+     "written": "、",
+     "confidence": 0.6,
+     "starttime": 42526,
+     "endtime": 42718
+    },
+    {
+     "written": "19",
+     "confidence": 1.0,
+     "starttime": 42718,
+     "endtime": 43070
+    },
+    {
+     "written": "時",
+     "confidence": 1.0,
+     "starttime": 43070,
+     "endtime": 43230
+    },
+    {
+     "written": "です",
+     "confidence": 0.7,
+     "starttime": 43230,
+     "endtime": 43358
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 43358,
+     "endtime": 43518
+    },
+    {
+     "written": "食事",
+     "confidence": 1.0,
+     "starttime": 44414,
+     "endtime": 44798
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 44798,
+     "endtime": 44958
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 44958,
+     "endtime": 45246
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 45246,
+     "endtime": 45438
+    },
+    {
+     "written": "ずれ",
+     "confidence": 0.62,
+     "starttime": 45438,
+     "endtime": 45694
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 45694,
+     "endtime": 45854
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 45854,
+     "endtime": 45918
+    },
+    {
+     "written": "、",
+     "confidence": 0.86,
+     "starttime": 45918,
+     "endtime": 46174
+    },
+    {
+     "written": "薬",
+     "confidence": 0.56,
+     "starttime": 46174,
+     "endtime": 46526
+    },
+    {
+     "written": "の",
+     "confidence": 0.85,
+     "starttime": 46526,
+     "endtime": 46718
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 46718,
+     "endtime": 46974
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 46974,
+     "endtime": 47166
+    },
+    {
+     "written": "守っ",
+     "confidence": 0.73,
+     "starttime": 47166,
+     "endtime": 47486
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 47486,
+     "endtime": 47614
+    },
+    {
+     "written": "ください",
+     "confidence": 0.94,
+     "starttime": 47614,
+     "endtime": 47966
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 47966,
+     "endtime": 48510
+    },
+    {
+     "written": "食事",
+     "confidence": 0.55,
+     "starttime": 48510,
+     "endtime": 48862
+    },
+    {
+     "written": "の",
+     "confidence": 0.66,
+     "starttime": 48862,
+     "endtime": 49054
+    },
+    {
+     "written": "すぐ",
+     "confidence": 1.0,
+     "starttime": 49054,
+     "endtime": 49310
+    },
+    {
+     "written": "後",
+     "confidence": 1.0,
+     "starttime": 49310,
+     "endtime": 49502
+    },
+    {
+     "written": "でも",
+     "confidence": 0.57,
+     "starttime": 49502,
+     "endtime": 50014
+    },
+    {
+     "written": "、",
+     "confidence": 0.61,
+     "starttime": 50014,
+     "endtime": 50206
+    },
+    {
+     "written": "空腹",
+     "confidence": 1.0,
+     "starttime": 50206,
+     "endtime": 50622
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 50622,
+     "endtime": 50750
+    },
+    {
+     "written": "とき",
+     "confidence": 1.0,
+     "starttime": 50750,
+     "endtime": 50974
+    },
+    {
+     "written": "でも",
+     "confidence": 1.0,
+     "starttime": 50974,
+     "endtime": 51230
+    },
+    {
+     "written": "いい",
+     "confidence": 0.61,
+     "starttime": 51230,
+     "endtime": 51358
+    },
+    {
+     "written": "ん",
+     "confidence": 0.85,
+     "starttime": 51358,
+     "endtime": 51454
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 51454,
+     "endtime": 51614
+    },
+    {
+     "written": "か",
+     "confidence": 1.0,
+     "starttime": 51614,
+     "endtime": 51710
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 51710,
+     "endtime": 51710
+    },
+    {
+     "written": "お",
+     "confidence": 0.61,
+     "starttime": 52422,
+     "endtime": 52582
+    },
+    {
+     "written": "肉",
+     "confidence": 0.81,
+     "starttime": 52582,
+     "endtime": 52870
+    },
+    {
+     "written": "や",
+     "confidence": 1.0,
+     "starttime": 52870,
+     "endtime": 53062
+    },
+    {
+     "written": "魚",
+     "confidence": 1.0,
+     "starttime": 53062,
+     "endtime": 53414
+    },
+    {
+     "written": "など",
+     "confidence": 0.59,
+     "starttime": 53414,
+     "endtime": 53766
+    },
+    {
+     "written": "の",
+     "confidence": 0.97,
+     "starttime": 53766,
+     "endtime": 54150
+    },
+    {
+     "written": "たんぱく質",
+     "confidence": 1.0,
+     "starttime": 54150,
+     "endtime": 54886
+    },
+    {
+     "written": "と",
+     "confidence": 0.55,
+     "starttime": 54886,
+     "endtime": 55046
+    },
+    {
+     "written": "一緒",
+     "confidence": 1.0,
+     "starttime": 55046,
+     "endtime": 55270
+    },
+    {
+     "written": "だ",
+     "confidence": 0.65,
+     "starttime": 55270,
+     "endtime": 55398
+    },
+    {
+     "written": "と",
+     "confidence": 0.99,
+     "starttime": 55398,
+     "endtime": 55622
+    },
+    {
+     "written": "聞き",
+     "confidence": 1.0,
+     "starttime": 55622,
+     "endtime": 55846
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 55846,
+     "endtime": 55974
+    },
+    {
+     "written": "落ちる",
+     "confidence": 0.84,
+     "starttime": 55974,
+     "endtime": 56326
+    },
+    {
+     "written": "こと",
+     "confidence": 0.87,
+     "starttime": 56326,
+     "endtime": 56518
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 56518,
+     "endtime": 56614
+    },
+    {
+     "written": "ある",
+     "confidence": 0.6,
+     "starttime": 56614,
+     "endtime": 56774
+    },
+    {
+     "written": "ので",
+     "confidence": 0.58,
+     "starttime": 56774,
+     "endtime": 57030
+    },
+    {
+     "written": "、",
+     "confidence": 0.86,
+     "starttime": 57030,
+     "endtime": 57478
+    },
+    {
+     "written": "できれ",
+     "confidence": 1.0,
+     "starttime": 57478,
+     "endtime": 57862
+    },
+    {
+     "written": "ば",
+     "confidence": 0.58,
+     "starttime": 57862,
+     "endtime": 58406
+    },
+    {
+     "written": "食事",
+     "confidence": 1.0,
+     "starttime": 58406,
+     "endtime": 58790
+    },
+    {
+     "written": "の",
+     "confidence": 0.81,
+     "starttime": 58790,
+     "endtime": 59014
+    },
+    {
+     "written": "30",
+     "confidence": 0.81,
+     "starttime": 59014,
+     "endtime": 59398
+    },
+    {
+     "written": "分",
+     "confidence": 1.0,
+     "starttime": 59398,
+     "endtime": 59590
+    },
+    {
+     "written": "前",
+     "confidence": 1.0,
+     "starttime": 59590,
+     "endtime": 59782
+    },
+    {
+     "written": "が",
+     "confidence": 0.8,
+     "starttime": 59782,
+     "endtime": 59942
+    },
+    {
+     "written": "理想",
+     "confidence": 1.0,
+     "starttime": 59942,
+     "endtime": 60294
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 60294,
+     "endtime": 60422
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 60422,
+     "endtime": 60934
+    },
+    {
+     "written": "それから",
+     "confidence": 0.58,
+     "starttime": 60934,
+     "endtime": 61926
+    },
+    {
+     "written": "ゆっくり",
+     "confidence": 0.69,
+     "starttime": 61926,
+     "endtime": 62438
+    },
+    {
+     "written": "長く",
+     "confidence": 1.0,
+     "starttime": 62438,
+     "endtime": 62790
+    },
+    {
+     "written": "効く",
+     "confidence": 1.0,
+     "starttime": 62790,
+     "endtime": 62950
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 62950,
+     "endtime": 62950
+    },
+    {
+     "written": "プラミペキソール",
+     "confidence": 0.77,
+     "starttime": 63384,
+     "endtime": 64408
+    },
+    {
+     "written": "の",
+     "confidence": 0.51,
+     "starttime": 64408,
+     "endtime": 64888
+    },
+    {
+     "written": "徐",
+     "confidence": 0.65,
+     "starttime": 64888,
+     "endtime": 65080
+    },
+    {
+     "written": "放",
+     "confidence": 1.0,
+     "starttime": 65080,
+     "endtime": 65336
+    },
+    {
+     "written": "錠",
+     "confidence": 0.9,
+     "starttime": 65336,
+     "endtime": 65752
+    },
+    {
+     "written": "、",
+     "confidence": 0.49,
+     "starttime": 65752,
+     "endtime": 65944
+    },
+    {
+     "written": "ミラベックス",
+     "confidence": 1.0,
+     "starttime": 65944,
+     "endtime": 66840
+    },
+    {
+     "written": "を",
+     "confidence": 0.82,
+     "starttime": 66840,
+     "endtime": 67352
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 67352,
+     "endtime": 67576
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 67576,
+     "endtime": 67800
+    },
+    {
+     "written": "0",
+     "confidence": 0.63,
+     "starttime": 67800,
+     "endtime": 68056
+    },
+    {
+     "written": ".",
+     "confidence": 0.95,
+     "starttime": 68056,
+     "endtime": 68344
+    },
+    {
+     "written": "375",
+     "confidence": 1.0,
+     "starttime": 68344,
+     "endtime": 69048
+    },
+    {
+     "written": "mg",
+     "confidence": 1.0,
+     "starttime": 69048,
+     "endtime": 69624
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 69624,
+     "endtime": 69624
+    },
+    {
+     "written": "1",
+     "confidence": 0.89,
+     "starttime": 70098,
+     "endtime": 70354
+    },
+    {
+     "written": "日",
+     "confidence": 0.67,
+     "starttime": 70354,
+     "endtime": 70610
+    },
+    {
+     "written": "1",
+     "confidence": 0.57,
+     "starttime": 70610,
+     "endtime": 70834
+    },
+    {
+     "written": "回",
+     "confidence": 0.56,
+     "starttime": 70834,
+     "endtime": 71250
+    },
+    {
+     "written": "、",
+     "confidence": 0.54,
+     "starttime": 71250,
+     "endtime": 71442
+    },
+    {
+     "written": "朝食",
+     "confidence": 1.0,
+     "starttime": 71442,
+     "endtime": 71826
+    },
+    {
+     "written": "後",
+     "confidence": 0.77,
+     "starttime": 71826,
+     "endtime": 71986
+    },
+    {
+     "written": "に",
+     "confidence": 0.69,
+     "starttime": 71986,
+     "endtime": 72178
+    },
+    {
+     "written": "続け",
+     "confidence": 1.0,
+     "starttime": 72178,
+     "endtime": 72466
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 72466,
+     "endtime": 72594
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 72594,
+     "endtime": 72882
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 72882,
+     "endtime": 73490
+    },
+    {
+     "written": "副作用",
+     "confidence": 0.68,
+     "starttime": 73490,
+     "endtime": 74130
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 74130,
+     "endtime": 74290
+    },
+    {
+     "written": "気",
+     "confidence": 1.0,
+     "starttime": 74290,
+     "endtime": 74386
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 74386,
+     "endtime": 74514
+    },
+    {
+     "written": "つけ",
+     "confidence": 0.67,
+     "starttime": 74514,
+     "endtime": 74706
+    },
+    {
+     "written": "て",
+     "confidence": 0.8,
+     "starttime": 74706,
+     "endtime": 74866
+    },
+    {
+     "written": "ほしい",
+     "confidence": 1.0,
+     "starttime": 74866,
+     "endtime": 75186
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 75186,
+     "endtime": 75378
+    },
+    {
+     "written": "は",
+     "confidence": 0.68,
+     "starttime": 75378,
+     "endtime": 75506
+    },
+    {
+     "written": "、",
+     "confidence": 0.73,
+     "starttime": 75506,
+     "endtime": 75922
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 75922,
+     "endtime": 76114
+    },
+    {
+     "written": "中",
+     "confidence": 0.66,
+     "starttime": 76114,
+     "endtime": 76338
+    },
+    {
+     "written": "の",
+     "confidence": 0.66,
+     "starttime": 76338,
+     "endtime": 76530
+    },
+    {
+     "written": "急",
+     "confidence": 0.84,
+     "starttime": 76530,
+     "endtime": 76754
+    },
+    {
+     "written": "な",
+     "confidence": 0.79,
+     "starttime": 76754,
+     "endtime": 76914
+    },
+    {
+     "written": "眠気",
+     "confidence": 1.0,
+     "starttime": 76914,
+     "endtime": 77266
+    },
+    {
+     "written": "と",
+     "confidence": 0.72,
+     "starttime": 77266,
+     "endtime": 77362
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 77362,
+     "endtime": 77362
+    },
+    {
+     "written": "実際",
+     "confidence": 0.97,
+     "starttime": 77848,
+     "endtime": 78168
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 78168,
+     "endtime": 78296
+    },
+    {
+     "written": "は",
+     "confidence": 0.95,
+     "starttime": 78296,
+     "endtime": 78488
+    },
+    {
+     "written": "ない",
+     "confidence": 0.8,
+     "starttime": 78488,
+     "endtime": 78712
+    },
+    {
+     "written": "もの",
+     "confidence": 1.0,
+     "starttime": 78712,
+     "endtime": 78872
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 78872,
+     "endtime": 79032
+    },
+    {
+     "written": "見える",
+     "confidence": 0.63,
+     "starttime": 79032,
+     "endtime": 79800
+    },
+    {
+     "written": "原資",
+     "confidence": 1.0,
+     "starttime": 79800,
+     "endtime": 80152
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 80152,
+     "endtime": 80280
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 80280,
+     "endtime": 81208
+    },
+    {
+     "written": "実は",
+     "confidence": 0.82,
+     "starttime": 81208,
+     "endtime": 81656
+    },
+    {
+     "written": "先週",
+     "confidence": 0.9,
+     "starttime": 81656,
+     "endtime": 82104
+    },
+    {
+     "written": "、",
+     "confidence": 0.37,
+     "starttime": 82104,
+     "endtime": 82392
+    },
+    {
+     "written": "部屋",
+     "confidence": 0.78,
+     "starttime": 82392,
+     "endtime": 82680
+    },
+    {
+     "written": "の",
+     "confidence": 0.59,
+     "starttime": 82680,
+     "endtime": 82840
+    },
+    {
+     "written": "隅",
+     "confidence": 0.56,
+     "starttime": 82840,
+     "endtime": 83096
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 83096,
+     "endtime": 83288
+    },
+    {
+     "written": "子供",
+     "confidence": 1.0,
+     "starttime": 83288,
+     "endtime": 83576
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 83576,
+     "endtime": 83704
+    },
+    {
+     "written": "いる",
+     "confidence": 0.91,
+     "starttime": 83704,
+     "endtime": 84472
+    },
+    {
+     "written": "って",
+     "confidence": 1.0,
+     "starttime": 84472,
+     "endtime": 84632
+    },
+    {
+     "written": "言っ",
+     "confidence": 0.61,
+     "starttime": 84632,
+     "endtime": 84792
+    },
+    {
+     "written": "て",
+     "confidence": 0.53,
+     "starttime": 84792,
+     "endtime": 84952
+    },
+    {
+     "written": "い",
+     "confidence": 1.0,
+     "starttime": 84952,
+     "endtime": 85016
+    },
+    {
+     "written": "た",
+     "confidence": 0.96,
+     "starttime": 85016,
+     "endtime": 85176
+    },
+    {
+     "written": "こと",
+     "confidence": 1.0,
+     "starttime": 85176,
+     "endtime": 85368
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 85368,
+     "endtime": 85496
+    },
+    {
+     "written": "あっ",
+     "confidence": 0.65,
+     "starttime": 85496,
+     "endtime": 85720
+    },
+    {
+     "written": "て",
+     "confidence": 0.63,
+     "starttime": 85720,
+     "endtime": 85848
+    },
+    {
+     "written": "、",
+     "confidence": 0.91,
+     "starttime": 85848,
+     "endtime": 86296
+    },
+    {
+     "written": "それ",
+     "confidence": 0.93,
+     "starttime": 86296,
+     "endtime": 86520
+    },
+    {
+     "written": "は",
+     "confidence": 0.58,
+     "starttime": 86520,
+     "endtime": 86776
+    },
+    {
+     "written": "大事",
+     "confidence": 0.96,
+     "starttime": 86776,
+     "endtime": 87096
+    },
+    {
+     "written": "な",
+     "confidence": 1.0,
+     "starttime": 87096,
+     "endtime": 87288
+    },
+    {
+     "written": "情報",
+     "confidence": 1.0,
+     "starttime": 87288,
+     "endtime": 87640
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 87640,
+     "endtime": 87768
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 87768,
+     "endtime": 88344
+    },
+    {
+     "written": "続く",
+     "confidence": 0.91,
+     "starttime": 88344,
+     "endtime": 88728
+    },
+    {
+     "written": "よう",
+     "confidence": 1.0,
+     "starttime": 88728,
+     "endtime": 88888
+    },
+    {
+     "written": "なら",
+     "confidence": 0.85,
+     "starttime": 88888,
+     "endtime": 89016
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 89016,
+     "endtime": 89016
+    },
+    {
+     "written": "薬",
+     "confidence": 0.72,
+     "starttime": 89466,
+     "endtime": 89818
+    },
+    {
+     "written": "の",
+     "confidence": 0.61,
+     "starttime": 89818,
+     "endtime": 90010
+    },
+    {
+     "written": "調整",
+     "confidence": 1.0,
+     "starttime": 90010,
+     "endtime": 90394
+    },
+    {
+     "written": "が",
+     "confidence": 0.69,
+     "starttime": 90394,
+     "endtime": 90554
+    },
+    {
+     "written": "必要",
+     "confidence": 1.0,
+     "starttime": 90554,
+     "endtime": 90874
+    },
+    {
+     "written": "な",
+     "confidence": 1.0,
+     "starttime": 90874,
+     "endtime": 91002
+    },
+    {
+     "written": "ので",
+     "confidence": 0.99,
+     "starttime": 91002,
+     "endtime": 91258
+    },
+    {
+     "written": "、",
+     "confidence": 0.83,
+     "starttime": 91258,
+     "endtime": 91674
+    },
+    {
+     "written": "日付",
+     "confidence": 1.0,
+     "starttime": 91674,
+     "endtime": 92058
+    },
+    {
+     "written": "と",
+     "confidence": 0.99,
+     "starttime": 92058,
+     "endtime": 92218
+    },
+    {
+     "written": "時間",
+     "confidence": 0.74,
+     "starttime": 92218,
+     "endtime": 92442
+    },
+    {
+     "written": "を",
+     "confidence": 0.68,
+     "starttime": 92442,
+     "endtime": 92666
+    },
+    {
+     "written": "メモ",
+     "confidence": 0.98,
+     "starttime": 92666,
+     "endtime": 92858
+    },
+    {
+     "written": "し",
+     "confidence": 0.55,
+     "starttime": 92858,
+     "endtime": 92986
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 92986,
+     "endtime": 93082
+    },
+    {
+     "written": "おい",
+     "confidence": 0.87,
+     "starttime": 93082,
+     "endtime": 93274
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 93274,
+     "endtime": 93402
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 93402,
+     "endtime": 93690
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 93690,
+     "endtime": 94010
+    },
+    {
+     "written": "吐き気",
+     "confidence": 1.0,
+     "starttime": 94498,
+     "endtime": 94914
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 94914,
+     "endtime": 95042
+    },
+    {
+     "written": "出",
+     "confidence": 1.0,
+     "starttime": 95042,
+     "endtime": 95170
+    },
+    {
+     "written": "たら",
+     "confidence": 1.0,
+     "starttime": 95170,
+     "endtime": 95330
+    },
+    {
+     "written": "、",
+     "confidence": 0.77,
+     "starttime": 95330,
+     "endtime": 95746
+    },
+    {
+     "written": "ドンペリドン",
+     "confidence": 1.0,
+     "starttime": 95746,
+     "endtime": 96514
+    },
+    {
+     "written": "を",
+     "confidence": 0.64,
+     "starttime": 96514,
+     "endtime": 97058
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 97058,
+     "endtime": 97314
+    },
+    {
+     "written": "回",
+     "confidence": 0.61,
+     "starttime": 97314,
+     "endtime": 97538
+    },
+    {
+     "written": "10",
+     "confidence": 1.0,
+     "starttime": 97538,
+     "endtime": 97730
+    },
+    {
+     "written": "mg",
+     "confidence": 1.0,
+     "starttime": 97730,
+     "endtime": 98594
+    },
+    {
+     "written": "、",
+     "confidence": 0.48,
+     "starttime": 98594,
+     "endtime": 98786
+    },
+    {
+     "written": "食前",
+     "confidence": 1.0,
+     "starttime": 98786,
+     "endtime": 99298
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 99298,
+     "endtime": 99458
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 99458,
+     "endtime": 99650
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 99650,
+     "endtime": 99778
+    },
+    {
+     "written": "ください",
+     "confidence": 0.93,
+     "starttime": 99778,
+     "endtime": 100066
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 100066,
+     "endtime": 100162
+    },
+    {
+     "written": "便秘",
+     "confidence": 0.72,
+     "starttime": 100680,
+     "endtime": 101000
+    },
+    {
+     "written": "も",
+     "confidence": 0.75,
+     "starttime": 101000,
+     "endtime": 101224
+    },
+    {
+     "written": "パーキンソン",
+     "confidence": 1.0,
+     "starttime": 101224,
+     "endtime": 101768
+    },
+    {
+     "written": "病",
+     "confidence": 1.0,
+     "starttime": 101768,
+     "endtime": 101896
+    },
+    {
+     "written": "で",
+     "confidence": 0.95,
+     "starttime": 101896,
+     "endtime": 102056
+    },
+    {
+     "written": "よく",
+     "confidence": 1.0,
+     "starttime": 102056,
+     "endtime": 102248
+    },
+    {
+     "written": "出る",
+     "confidence": 1.0,
+     "starttime": 102248,
+     "endtime": 102440
+    },
+    {
+     "written": "ので",
+     "confidence": 0.9,
+     "starttime": 102440,
+     "endtime": 102664
+    },
+    {
+     "written": "、",
+     "confidence": 0.86,
+     "starttime": 102664,
+     "endtime": 103016
+    },
+    {
+     "written": "ルリプロスト",
+     "confidence": 0.83,
+     "starttime": 103016,
+     "endtime": 103816
+    },
+    {
+     "written": "を",
+     "confidence": 0.68,
+     "starttime": 103816,
+     "endtime": 104072
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 104072,
+     "endtime": 104328
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 104328,
+     "endtime": 104744
+    },
+    {
+     "written": "24",
+     "confidence": 1.0,
+     "starttime": 104744,
+     "endtime": 105256
+    },
+    {
+     "written": "マイクロ",
+     "confidence": 0.85,
+     "starttime": 105256,
+     "endtime": 105672
+    },
+    {
+     "written": "グラム",
+     "confidence": 0.76,
+     "starttime": 105672,
+     "endtime": 106184
+    },
+    {
+     "written": "、",
+     "confidence": 0.5,
+     "starttime": 106184,
+     "endtime": 106344
+    },
+    {
+     "written": "1",
+     "confidence": 0.57,
+     "starttime": 106344,
+     "endtime": 106568
+    },
+    {
+     "written": "日",
+     "confidence": 0.54,
+     "starttime": 106568,
+     "endtime": 106792
+    },
+    {
+     "written": "2",
+     "confidence": 0.67,
+     "starttime": 106792,
+     "endtime": 106952
+    },
+    {
+     "written": "回",
+     "confidence": 0.74,
+     "starttime": 106952,
+     "endtime": 107176
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 107176,
+     "endtime": 107176
+    },
+    {
+     "written": "朝",
+     "confidence": 0.8,
+     "starttime": 107552,
+     "endtime": 107808
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 107808,
+     "endtime": 107968
+    },
+    {
+     "written": "夕",
+     "confidence": 1.0,
+     "starttime": 107968,
+     "endtime": 108128
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 108128,
+     "endtime": 108256
+    },
+    {
+     "written": "食後",
+     "confidence": 1.0,
+     "starttime": 108256,
+     "endtime": 108512
+    },
+    {
+     "written": "に",
+     "confidence": 0.77,
+     "starttime": 108512,
+     "endtime": 108672
+    },
+    {
+     "written": "出し",
+     "confidence": 1.0,
+     "starttime": 108672,
+     "endtime": 108832
+    },
+    {
+     "written": "て",
+     "confidence": 0.81,
+     "starttime": 108832,
+     "endtime": 108928
+    },
+    {
+     "written": "おき",
+     "confidence": 0.83,
+     "starttime": 108928,
+     "endtime": 109120
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 109120,
+     "endtime": 109184
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 109184,
+     "endtime": 109824
+    },
+    {
+     "written": "あと",
+     "confidence": 1.0,
+     "starttime": 109824,
+     "endtime": 110048
+    },
+    {
+     "written": "、",
+     "confidence": 0.65,
+     "starttime": 110048,
+     "endtime": 110432
+    },
+    {
+     "written": "立ち上がっ",
+     "confidence": 0.91,
+     "starttime": 110432,
+     "endtime": 110944
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 110944,
+     "endtime": 111104
+    },
+    {
+     "written": "とき",
+     "confidence": 1.0,
+     "starttime": 111104,
+     "endtime": 111328
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 111328,
+     "endtime": 111616
+    },
+    {
+     "written": "血圧",
+     "confidence": 0.7,
+     "starttime": 111616,
+     "endtime": 112032
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 112032,
+     "endtime": 112192
+    },
+    {
+     "written": "下がる",
+     "confidence": 0.81,
+     "starttime": 112192,
+     "endtime": 112800
+    },
+    {
+     "written": "、",
+     "confidence": 0.56,
+     "starttime": 112800,
+     "endtime": 112960
+    },
+    {
+     "written": "起立",
+     "confidence": 1.0,
+     "starttime": 112960,
+     "endtime": 113376
+    },
+    {
+     "written": "性",
+     "confidence": 1.0,
+     "starttime": 113376,
+     "endtime": 113568
+    },
+    {
+     "written": "低",
+     "confidence": 1.0,
+     "starttime": 113568,
+     "endtime": 113760
+    },
+    {
+     "written": "血圧",
+     "confidence": 1.0,
+     "starttime": 113760,
+     "endtime": 114176
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 114176,
+     "endtime": 114304
+    },
+    {
+     "written": "ある",
+     "confidence": 0.87,
+     "starttime": 114304,
+     "endtime": 114464
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 114464,
+     "endtime": 114688
+    },
+    {
+     "written": "、",
+     "confidence": 0.88,
+     "starttime": 114688,
+     "endtime": 115136
+    },
+    {
+     "written": "ベッド",
+     "confidence": 1.0,
+     "starttime": 115136,
+     "endtime": 115456
+    },
+    {
+     "written": "から",
+     "confidence": 0.66,
+     "starttime": 115456,
+     "endtime": 115680
+    },
+    {
+     "written": "経つ",
+     "confidence": 0.78,
+     "starttime": 115680,
+     "endtime": 115904
+    },
+    {
+     "written": "とき",
+     "confidence": 0.84,
+     "starttime": 115904,
+     "endtime": 116128
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 116128,
+     "endtime": 116320
+    },
+    {
+     "written": "一度",
+     "confidence": 0.59,
+     "starttime": 116320,
+     "endtime": 116672
+    },
+    {
+     "written": "座っ",
+     "confidence": 0.53,
+     "starttime": 116672,
+     "endtime": 116928
+    },
+    {
+     "written": "て",
+     "confidence": 0.63,
+     "starttime": 116928,
+     "endtime": 117088
+    },
+    {
+     "written": "から",
+     "confidence": 0.82,
+     "starttime": 117088,
+     "endtime": 117280
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 117280,
+     "endtime": 117376
+    },
+    {
+     "written": "し",
+     "confidence": 0.62,
+     "starttime": 117376,
+     "endtime": 117504
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 117504,
+     "endtime": 117600
+    },
+    {
+     "written": "ください",
+     "confidence": 0.8,
+     "starttime": 117600,
+     "endtime": 117888
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 117888,
+     "endtime": 118272
+    },
+    {
+     "written": "去年",
+     "confidence": 0.56,
+     "starttime": 118844,
+     "endtime": 119324
+    },
+    {
+     "written": "まで",
+     "confidence": 1.0,
+     "starttime": 119324,
+     "endtime": 119548
+    },
+    {
+     "written": "は",
+     "confidence": 0.69,
+     "starttime": 119548,
+     "endtime": 119804
+    },
+    {
+     "written": "毎朝",
+     "confidence": 0.95,
+     "starttime": 119804,
+     "endtime": 120444
+    },
+    {
+     "written": "、",
+     "confidence": 0.5,
+     "starttime": 120444,
+     "endtime": 120956
+    },
+    {
+     "written": "近所",
+     "confidence": 1.0,
+     "starttime": 120956,
+     "endtime": 121436
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 121436,
+     "endtime": 121660
+    },
+    {
+     "written": "神社",
+     "confidence": 1.0,
+     "starttime": 121660,
+     "endtime": 122076
+    },
+    {
+     "written": "まで",
+     "confidence": 1.0,
+     "starttime": 122076,
+     "endtime": 122428
+    },
+    {
+     "written": "散歩",
+     "confidence": 1.0,
+     "starttime": 122428,
+     "endtime": 122780
+    },
+    {
+     "written": "し",
+     "confidence": 0.55,
+     "starttime": 122780,
+     "endtime": 122940
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 122940,
+     "endtime": 123132
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 123132,
+     "endtime": 123228
+    },
+    {
+     "written": "ん",
+     "confidence": 0.84,
+     "starttime": 123228,
+     "endtime": 123324
+    },
+    {
+     "written": "です",
+     "confidence": 0.63,
+     "starttime": 123324,
+     "endtime": 123516
+    },
+    {
+     "written": "けど",
+     "confidence": 0.88,
+     "starttime": 123516,
+     "endtime": 123804
+    },
+    {
+     "written": "ね",
+     "confidence": 0.8,
+     "starttime": 123804,
+     "endtime": 123900
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 123900,
+     "endtime": 124828
+    },
+    {
+     "written": "薬",
+     "confidence": 1.0,
+     "starttime": 124828,
+     "endtime": 125180
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 125180,
+     "endtime": 125340
+    },
+    {
+     "written": "効い",
+     "confidence": 1.0,
+     "starttime": 125340,
+     "endtime": 125532
+    },
+    {
+     "written": "て",
+     "confidence": 0.82,
+     "starttime": 125532,
+     "endtime": 125660
+    },
+    {
+     "written": "いる",
+     "confidence": 1.0,
+     "starttime": 125660,
+     "endtime": 125884
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 125884,
+     "endtime": 126108
+    },
+    {
+     "written": "帯",
+     "confidence": 0.61,
+     "starttime": 126108,
+     "endtime": 126332
+    },
+    {
+     "written": "なら",
+     "confidence": 1.0,
+     "starttime": 126332,
+     "endtime": 126524
+    },
+    {
+     "written": "、",
+     "confidence": 0.93,
+     "starttime": 126524,
+     "endtime": 126844
+    },
+    {
+     "written": "ご",
+     "confidence": 0.7,
+     "starttime": 126844,
+     "endtime": 127004
+    },
+    {
+     "written": "家族",
+     "confidence": 0.59,
+     "starttime": 127004,
+     "endtime": 127292
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 127292,
+     "endtime": 127420
+    },
+    {
+     "written": "一緒",
+     "confidence": 1.0,
+     "starttime": 127420,
+     "endtime": 127676
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 127676,
+     "endtime": 127964
+    },
+    {
+     "written": "ぜひ",
+     "confidence": 1.0,
+     "starttime": 127964,
+     "endtime": 128252
+    },
+    {
+     "written": "続け",
+     "confidence": 0.65,
+     "starttime": 128252,
+     "endtime": 128572
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 128572,
+     "endtime": 128700
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 128700,
+     "endtime": 128956
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 128956,
+     "endtime": 128956
+    },
+    {
+     "written": "リハビリ",
+     "confidence": 0.83,
+     "starttime": 129608,
+     "endtime": 130120
+    },
+    {
+     "written": "に",
+     "confidence": 0.52,
+     "starttime": 130120,
+     "endtime": 130248
+    },
+    {
+     "written": "も",
+     "confidence": 0.96,
+     "starttime": 130248,
+     "endtime": 130408
+    },
+    {
+     "written": "なり",
+     "confidence": 0.78,
+     "starttime": 130408,
+     "endtime": 130664
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 130664,
+     "endtime": 130760
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 130760,
+     "endtime": 131464
+    },
+    {
+     "written": "次回",
+     "confidence": 0.61,
+     "starttime": 131464,
+     "endtime": 131784
+    },
+    {
+     "written": "は",
+     "confidence": 0.75,
+     "starttime": 131784,
+     "endtime": 132040
+    },
+    {
+     "written": "4",
+     "confidence": 1.0,
+     "starttime": 132040,
+     "endtime": 132264
+    },
+    {
+     "written": "週間",
+     "confidence": 1.0,
+     "starttime": 132264,
+     "endtime": 132584
+    },
+    {
+     "written": "後",
+     "confidence": 0.87,
+     "starttime": 132584,
+     "endtime": 132776
+    },
+    {
+     "written": "です",
+     "confidence": 0.95,
+     "starttime": 132776,
+     "endtime": 132904
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 132904,
+     "endtime": 133448
+    },
+    {
+     "written": "その",
+     "confidence": 1.0,
+     "starttime": 133448,
+     "endtime": 133672
+    },
+    {
+     "written": "日",
+     "confidence": 0.53,
+     "starttime": 133672,
+     "endtime": 133928
+    },
+    {
+     "written": "に",
+     "confidence": 0.99,
+     "starttime": 133928,
+     "endtime": 134280
+    },
+    {
+     "written": "頭部",
+     "confidence": 0.9,
+     "starttime": 134280,
+     "endtime": 134600
+    },
+    {
+     "written": "MRI",
+     "confidence": 0.62,
+     "starttime": 134600,
+     "endtime": 135400
+    },
+    {
+     "written": "と",
+     "confidence": 0.96,
+     "starttime": 135400,
+     "endtime": 135784
+    },
+    {
+     "written": "起立",
+     "confidence": 1.0,
+     "starttime": 135784,
+     "endtime": 136168
+    },
+    {
+     "written": "し",
+     "confidence": 0.89,
+     "starttime": 136168,
+     "endtime": 136264
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 136264,
+     "endtime": 136392
+    },
+    {
+     "written": "とき",
+     "confidence": 1.0,
+     "starttime": 136392,
+     "endtime": 136584
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 136584,
+     "endtime": 136744
+    },
+    {
+     "written": "血圧",
+     "confidence": 0.78,
+     "starttime": 136744,
+     "endtime": 137160
+    },
+    {
+     "written": "の",
+     "confidence": 0.68,
+     "starttime": 137160,
+     "endtime": 137352
+    },
+    {
+     "written": "検査",
+     "confidence": 1.0,
+     "starttime": 137352,
+     "endtime": 137608
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 137608,
+     "endtime": 137768
+    },
+    {
+     "written": "し",
+     "confidence": 1.0,
+     "starttime": 137768,
+     "endtime": 137864
+    },
+    {
+     "written": "ましょ",
+     "confidence": 0.84,
+     "starttime": 137864,
+     "endtime": 137992
+    },
+    {
+     "written": "う",
+     "confidence": 1.0,
+     "starttime": 137992,
+     "endtime": 138184
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 138184,
+     "endtime": 138280
+    },
+    {
+     "written": "MRI",
+     "confidence": 0.87,
+     "starttime": 139004,
+     "endtime": 139708
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 139708,
+     "endtime": 139868
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 139868,
+     "endtime": 140028
+    },
+    {
+     "written": "は",
+     "confidence": 0.6,
+     "starttime": 140028,
+     "endtime": 140188
+    },
+    {
+     "written": "、",
+     "confidence": 0.71,
+     "starttime": 140188,
+     "endtime": 140380
+    },
+    {
+     "written": "朝",
+     "confidence": 0.98,
+     "starttime": 140380,
+     "endtime": 140604
+    },
+    {
+     "written": "の",
+     "confidence": 0.51,
+     "starttime": 140604,
+     "endtime": 140796
+    },
+    {
+     "written": "薬",
+     "confidence": 1.0,
+     "starttime": 140796,
+     "endtime": 141020
+    },
+    {
+     "written": "は",
+     "confidence": 0.64,
+     "starttime": 141020,
+     "endtime": 141212
+    },
+    {
+     "written": "飲ん",
+     "confidence": 0.97,
+     "starttime": 141212,
+     "endtime": 141340
+    },
+    {
+     "written": "で",
+     "confidence": 0.71,
+     "starttime": 141340,
+     "endtime": 141468
+    },
+    {
+     "written": "き",
+     "confidence": 0.68,
+     "starttime": 141468,
+     "endtime": 141564
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 141564,
+     "endtime": 141692
+    },
+    {
+     "written": "いい",
+     "confidence": 1.0,
+     "starttime": 141692,
+     "endtime": 141788
+    },
+    {
+     "written": "ん",
+     "confidence": 0.95,
+     "starttime": 141788,
+     "endtime": 141852
+    },
+    {
+     "written": "です",
+     "confidence": 0.66,
+     "starttime": 141852,
+     "endtime": 142076
+    },
+    {
+     "written": "か",
+     "confidence": 1.0,
+     "starttime": 142076,
+     "endtime": 142140
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 142140,
+     "endtime": 142972
+    },
+    {
+     "written": "はい",
+     "confidence": 0.67,
+     "starttime": 142972,
+     "endtime": 143100
+    },
+    {
+     "written": "。",
+     "confidence": 0.8,
+     "starttime": 143100,
+     "endtime": 143324
+    },
+    {
+     "written": "薬",
+     "confidence": 0.56,
+     "starttime": 143324,
+     "endtime": 143676
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 143676,
+     "endtime": 143836
+    },
+    {
+     "written": "いつも",
+     "confidence": 1.0,
+     "starttime": 143836,
+     "endtime": 144220
+    },
+    {
+     "written": "通り",
+     "confidence": 1.0,
+     "starttime": 144220,
+     "endtime": 144636
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 144636,
+     "endtime": 144956
+    },
+    {
+     "written": "通り",
+     "confidence": 1.0,
+     "starttime": 144956,
+     "endtime": 145212
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 145212,
+     "endtime": 145404
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 145404,
+     "endtime": 145564
+    },
+    {
+     "written": "で",
+     "confidence": 0.88,
+     "starttime": 145564,
+     "endtime": 145724
+    },
+    {
+     "written": "き",
+     "confidence": 0.83,
+     "starttime": 145724,
+     "endtime": 145852
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 145852,
+     "endtime": 145980
+    },
+    {
+     "written": "ください",
+     "confidence": 0.78,
+     "starttime": 145980,
+     "endtime": 146236
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 146236,
+     "endtime": 146940
+    },
+    {
+     "written": "わかり",
+     "confidence": 0.58,
+     "starttime": 146940,
+     "endtime": 147228
+    },
+    {
+     "written": "まし",
+     "confidence": 0.69,
+     "starttime": 147228,
+     "endtime": 147356
+    },
+    {
+     "written": "た",
+     "confidence": 0.54,
+     "starttime": 147356,
+     "endtime": 147452
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 147452,
+     "endtime": 147452
+    },
+    {
+     "written": "お父さん",
+     "confidence": 1.0,
+     "starttime": 148428,
+     "endtime": 148940
+    },
+    {
+     "written": "、",
+     "confidence": 0.48,
+     "starttime": 148940,
+     "endtime": 149388
+    },
+    {
+     "written": "帰り",
+     "confidence": 1.0,
+     "starttime": 149388,
+     "endtime": 149676
+    },
+    {
+     "written": "に",
+     "confidence": 0.73,
+     "starttime": 149676,
+     "endtime": 149836
+    },
+    {
+     "written": "お茶",
+     "confidence": 1.0,
+     "starttime": 149836,
+     "endtime": 150092
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 150092,
+     "endtime": 150188
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 150188,
+     "endtime": 150348
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 150348,
+     "endtime": 150476
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 150476,
+     "endtime": 150604
+    },
+    {
+     "written": "いこ",
+     "confidence": 0.94,
+     "starttime": 150604,
+     "endtime": 150764
+    },
+    {
+     "written": "う",
+     "confidence": 0.99,
+     "starttime": 150764,
+     "endtime": 150956
+    },
+    {
+     "written": "か",
+     "confidence": 0.85,
+     "starttime": 150956,
+     "endtime": 151052
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 151052,
+     "endtime": 151180
+    }
+   ],
+   "confidence": 0.9734737,
+   "starttime": 928,
+   "endtime": 151180,
+   "tags": [],
+   "rulename": "",
+   "text": "こんにちは。今日は外来が混んでいて、お待たせしてすみません。いえ、いえ。待合室のクリスマスツリー、父と一緒に見てました。この1ヶ月、体の動きはいかがでしたか。薬を飲んで2時間くらいはいいんですが、次の薬の前になると足がすくんで歩けなくなるんです。それはフェアリングオフと言って、パーキンソン病の薬が切れてくる時間に症状が戻る現象です。レボドパ、カルビドパー、ネオドパストンを1回100mg、1日3回から1日4回に増やします。時間は朝7時、11時、15時、19時です。食事の時間とずれても、薬の時間を守ってください。食事のすぐ後でも、空腹のときでもいいんですか。お肉や魚などのたんぱく質と一緒だと聞きが落ちることがあるので、できれば食事の30分前が理想です。それからゆっくり長く効く。プラミペキソールの徐放錠、ミラベックスを1回0.375mg、1日1回、朝食後に続けてください。副作用で気をつけてほしいのは、日中の急な眠気と、実際にはないものが見える原資です。実は先週、部屋の隅に子供がいるって言っていたことがあって、それは大事な情報です。続くようなら、薬の調整が必要なので、日付と時間をメモしておいてください。吐き気が出たら、ドンペリドンを1回10mg、食前に飲んでください。便秘もパーキンソン病でよく出るので、ルリプロストを1回24マイクログラム、1日2回、朝と夕の食後に出しておきます。あと、立ち上がったときに血圧が下がる、起立性低血圧もあるので、ベッドから経つときは一度座ってからにしてください。去年までは毎朝、近所の神社まで散歩してたんですけどね。薬が効いている時間帯なら、ご家族と一緒にぜひ続けてください。リハビリにもなります。次回は4週間後です。その日に頭部MRIと起立したときの血圧の検査もしましょう。MRIの日は、朝の薬は飲んできていいんですか。はい。薬はいつも通り時間通りに飲んできてください。わかりました。お父さん、帰りにお茶でも飲んでいこうか。"
+  }
+ ],
+ "utteranceid": "20261211/11/01a262e5609e0a30376394c9_20261211_111849",
+ "text": "こんにちは。今日は外来が混んでいて、お待たせしてすみません。いえ、いえ。待合室のクリスマスツリー、父と一緒に見てました。この1ヶ月、体の動きはいかがでしたか。薬を飲んで2時間くらいはいいんですが、次の薬の前になると足がすくんで歩けなくなるんです。それはフェアリングオフと言って、パーキンソン病の薬が切れてくる時間に症状が戻る現象です。レボドパ、カルビドパー、ネオドパストンを1回100mg、1日3回から1日4回に増やします。時間は朝7時、11時、15時、19時です。食事の時間とずれても、薬の時間を守ってください。食事のすぐ後でも、空腹のときでもいいんですか。お肉や魚などのたんぱく質と一緒だと聞きが落ちることがあるので、できれば食事の30分前が理想です。それからゆっくり長く効く。プラミペキソールの徐放錠、ミラベックスを1回0.375mg、1日1回、朝食後に続けてください。副作用で気をつけてほしいのは、日中の急な眠気と、実際にはないものが見える原資です。実は先週、部屋の隅に子供がいるって言っていたことがあって、それは大事な情報です。続くようなら、薬の調整が必要なので、日付と時間をメモしておいてください。吐き気が出たら、ドンペリドンを1回10mg、食前に飲んでください。便秘もパーキンソン病でよく出るので、ルリプロストを1回24マイクログラム、1日2回、朝と夕の食後に出しておきます。あと、立ち上がったときに血圧が下がる、起立性低血圧もあるので、ベッドから経つときは一度座ってからにしてください。去年までは毎朝、近所の神社まで散歩してたんですけどね。薬が効いている時間帯なら、ご家族と一緒にぜひ続けてください。リハビリにもなります。次回は4週間後です。その日に頭部MRIと起立したときの血圧の検査もしましょう。MRIの日は、朝の薬は飲んできていいんですか。はい。薬はいつも通り時間通りに飲んできてください。わかりました。お父さん、帰りにお茶でも飲んでいこうか。",
+ "code": "",
+ "message": "",
+ "_elapsed": 28.83
+}

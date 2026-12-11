@@ -1,0 +1,2707 @@
+{
+ "results": [
+  {
+   "tokens": [
+    {
+     "written": "さあ",
+     "confidence": 1.0,
+     "starttime": 48,
+     "endtime": 496,
+     "spoken": "さあ"
+    },
+    {
+     "written": "、",
+     "confidence": 0.68,
+     "starttime": 496,
+     "endtime": 528,
+     "spoken": "_on"
+    },
+    {
+     "written": "今日",
+     "confidence": 0.89,
+     "starttime": 528,
+     "endtime": 896,
+     "spoken": "こんにち"
+    },
+    {
+     "written": "は",
+     "confidence": 0.89,
+     "starttime": 896,
+     "endtime": 1104,
+     "spoken": "は"
+    },
+    {
+     "written": "やり",
+     "confidence": 0.54,
+     "starttime": 2256,
+     "endtime": 2480,
+     "spoken": "やり"
+    },
+    {
+     "written": "冬",
+     "confidence": 0.99,
+     "starttime": 2480,
+     "endtime": 2720,
+     "spoken": "ふゆ"
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 2720,
+     "endtime": 2960,
+     "spoken": "です"
+    },
+    {
+     "written": "ね",
+     "confidence": 1.0,
+     "starttime": 2960,
+     "endtime": 3168,
+     "spoken": "ね"
+    },
+    {
+     "written": "。",
+     "confidence": 0.72,
+     "starttime": 3168,
+     "endtime": 3568,
+     "spoken": "_on"
+    },
+    {
+     "written": "お",
+     "confidence": 0.66,
+     "starttime": 3568,
+     "endtime": 3696,
+     "spoken": "お"
+    },
+    {
+     "written": "変わり",
+     "confidence": 0.77,
+     "starttime": 3696,
+     "endtime": 4016,
+     "spoken": "かわり"
+    },
+    {
+     "written": "ありません",
+     "confidence": 1.0,
+     "starttime": 4016,
+     "endtime": 4480,
+     "spoken": "ありません"
+    },
+    {
+     "written": "でした",
+     "confidence": 1.0,
+     "starttime": 4480,
+     "endtime": 4736,
+     "spoken": "でした"
+    },
+    {
+     "written": "か",
+     "confidence": 0.96,
+     "starttime": 4736,
+     "endtime": 5008,
+     "spoken": "か"
+    },
+    {
+     "written": "。",
+     "confidence": 0.65,
+     "starttime": 5008,
+     "endtime": 5152,
+     "spoken": "_on"
+    },
+    {
+     "written": "相変わらず",
+     "confidence": 0.84,
+     "starttime": 5152,
+     "endtime": 6144,
+     "spoken": "あいかわらず"
+    },
+    {
+     "written": "寒がり",
+     "confidence": 1.0,
+     "starttime": 6144,
+     "endtime": 6736,
+     "spoken": "さむがり"
+    },
+    {
+     "written": "で",
+     "confidence": 0.95,
+     "starttime": 6736,
+     "endtime": 6960,
+     "spoken": "で"
+    },
+    {
+     "written": "こたつ",
+     "confidence": 0.97,
+     "starttime": 7072,
+     "endtime": 7504,
+     "spoken": "こたつ"
+    },
+    {
+     "written": "から",
+     "confidence": 0.99,
+     "starttime": 7504,
+     "endtime": 7760,
+     "spoken": "から"
+    },
+    {
+     "written": "出",
+     "confidence": 0.97,
+     "starttime": 7760,
+     "endtime": 7872,
+     "spoken": "で"
+    },
+    {
+     "written": "られ",
+     "confidence": 1.0,
+     "starttime": 7872,
+     "endtime": 8112,
+     "spoken": "られ"
+    },
+    {
+     "written": "ない",
+     "confidence": 1.0,
+     "starttime": 8112,
+     "endtime": 8288,
+     "spoken": "ない"
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 8288,
+     "endtime": 8368,
+     "spoken": "ん"
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 8368,
+     "endtime": 8640,
+     "spoken": "です"
+    },
+    {
+     "written": "よ",
+     "confidence": 1.0,
+     "starttime": 8640,
+     "endtime": 8816,
+     "spoken": "よ"
+    },
+    {
+     "written": "ね",
+     "confidence": 0.96,
+     "starttime": 8848,
+     "endtime": 9280,
+     "spoken": "ね"
+    },
+    {
+     "written": "母",
+     "confidence": 0.97,
+     "starttime": 9280,
+     "endtime": 9632,
+     "spoken": "はは"
+    },
+    {
+     "written": "は",
+     "confidence": 0.99,
+     "starttime": 9632,
+     "endtime": 10080,
+     "spoken": "は"
+    },
+    {
+     "written": "毎日",
+     "confidence": 1.0,
+     "starttime": 10128,
+     "endtime": 10736,
+     "spoken": "まいにち"
+    },
+    {
+     "written": "形",
+     "confidence": 0.9,
+     "starttime": 10736,
+     "endtime": 11024,
+     "spoken": "かたち"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 11024,
+     "endtime": 11104,
+     "spoken": "で"
+    },
+    {
+     "written": "みかん",
+     "confidence": 0.68,
+     "starttime": 11104,
+     "endtime": 11552,
+     "spoken": "みかん"
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 11552,
+     "endtime": 11680,
+     "spoken": "を"
+    },
+    {
+     "written": "いつも",
+     "confidence": 0.93,
+     "starttime": 11712,
+     "endtime": 12048,
+     "spoken": "いつも"
+    },
+    {
+     "written": "食べ",
+     "confidence": 1.0,
+     "starttime": 12048,
+     "endtime": 12288,
+     "spoken": "たべ"
+    },
+    {
+     "written": "てる",
+     "confidence": 0.99,
+     "starttime": 12288,
+     "endtime": 12480,
+     "spoken": "てる"
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 12480,
+     "endtime": 12544,
+     "spoken": "ん"
+    },
+    {
+     "written": "です",
+     "confidence": 0.99,
+     "starttime": 12544,
+     "endtime": 12768,
+     "spoken": "です"
+    },
+    {
+     "written": "よ",
+     "confidence": 1.0,
+     "starttime": 12768,
+     "endtime": 13040,
+     "spoken": "よ"
+    },
+    {
+     "written": "。",
+     "confidence": 0.72,
+     "starttime": 13040,
+     "endtime": 13088,
+     "spoken": "_"
+    },
+    {
+     "written": "では",
+     "confidence": 1.0,
+     "starttime": 13260,
+     "endtime": 13612,
+     "spoken": "では"
+    },
+    {
+     "written": "採血",
+     "confidence": 0.91,
+     "starttime": 13612,
+     "endtime": 14124,
+     "spoken": "さいけつ"
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 14124,
+     "endtime": 14188,
+     "spoken": "の"
+    },
+    {
+     "written": "結果",
+     "confidence": 1.0,
+     "starttime": 14188,
+     "endtime": 14508,
+     "spoken": "けっか"
+    },
+    {
+     "written": "です",
+     "confidence": 0.94,
+     "starttime": 14508,
+     "endtime": 14892,
+     "spoken": "です"
+    },
+    {
+     "written": "。",
+     "confidence": 0.77,
+     "starttime": 14892,
+     "endtime": 15452,
+     "spoken": "_on"
+    },
+    {
+     "written": "TSH",
+     "confidence": 0.66,
+     "starttime": 15452,
+     "endtime": 16364,
+     "spoken": "てぃーえすえいち"
+    },
+    {
+     "written": ".",
+     "confidence": 0.94,
+     "starttime": 17004,
+     "endtime": 17164,
+     "spoken": "てん"
+    },
+    {
+     "written": "6",
+     "confidence": 0.99,
+     "starttime": 17164,
+     "endtime": 17452,
+     "spoken": "ろく"
+    },
+    {
+     "written": "です",
+     "confidence": 0.94,
+     "starttime": 17452,
+     "endtime": 17868,
+     "spoken": "です"
+    },
+    {
+     "written": "。",
+     "confidence": 0.76,
+     "starttime": 17868,
+     "endtime": 17932,
+     "spoken": "_br"
+    },
+    {
+     "written": "まだ",
+     "confidence": 0.92,
+     "starttime": 17932,
+     "endtime": 18140,
+     "spoken": "まだ"
+    },
+    {
+     "written": "日",
+     "confidence": 0.77,
+     "starttime": 18140,
+     "endtime": 18300,
+     "spoken": "ひ"
+    },
+    {
+     "written": "14",
+     "confidence": 0.97,
+     "starttime": 18300,
+     "endtime": 18684,
+     "spoken": "じゅうよん"
+    },
+    {
+     "written": "ため",
+     "confidence": 0.9,
+     "starttime": 18716,
+     "endtime": 19020,
+     "spoken": "ため"
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 19020,
+     "endtime": 19420,
+     "spoken": "です"
+    },
+    {
+     "written": "。",
+     "confidence": 0.95,
+     "starttime": 19420,
+     "endtime": 19452,
+     "spoken": "_br"
+    },
+    {
+     "written": "FT",
+     "confidence": 0.8,
+     "starttime": 19452,
+     "endtime": 19932,
+     "spoken": "えふてぃー"
+    },
+    {
+     "written": "4",
+     "confidence": 0.58,
+     "starttime": 19932,
+     "endtime": 20092,
+     "spoken": "ふぉー"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 20092,
+     "endtime": 20316,
+     "spoken": "は"
+    },
+    {
+     "written": "基準",
+     "confidence": 0.98,
+     "starttime": 20460,
+     "endtime": 21020,
+     "spoken": "きじゅん"
+    },
+    {
+     "written": "下",
+     "confidence": 0.94,
+     "starttime": 21020,
+     "endtime": 21228,
+     "spoken": "した"
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 21228,
+     "endtime": 21308,
+     "spoken": "の"
+    },
+    {
+     "written": "方",
+     "confidence": 1.0,
+     "starttime": 21308,
+     "endtime": 21484,
+     "spoken": "ほう"
+    },
+    {
+     "written": "でした",
+     "confidence": 0.99,
+     "starttime": 21484,
+     "endtime": 21852,
+     "spoken": "でした"
+    },
+    {
+     "written": "。",
+     "confidence": 0.89,
+     "starttime": 21852,
+     "endtime": 22460,
+     "spoken": "_on"
+    },
+    {
+     "written": "甲状腺機能低下症",
+     "confidence": 0.62,
+     "starttime": 22460,
+     "endtime": 24060,
+     "spoken": "こうじょうせんきのうていかしょう"
+    },
+    {
+     "written": "の",
+     "confidence": 0.93,
+     "starttime": 24060,
+     "endtime": 24204,
+     "spoken": "の"
+    },
+    {
+     "written": "薬",
+     "confidence": 1.0,
+     "starttime": 24204,
+     "endtime": 24556,
+     "spoken": "くすり"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 24556,
+     "endtime": 24780,
+     "spoken": "が"
+    },
+    {
+     "written": "まだ",
+     "confidence": 1.0,
+     "starttime": 24964,
+     "endtime": 25348,
+     "spoken": "まだ"
+    },
+    {
+     "written": "少し",
+     "confidence": 0.99,
+     "starttime": 25348,
+     "endtime": 25940,
+     "spoken": "すこし"
+    },
+    {
+     "written": "足り",
+     "confidence": 0.99,
+     "starttime": 26164,
+     "endtime": 26404,
+     "spoken": "たり"
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 26404,
+     "endtime": 26484,
+     "spoken": "て"
+    },
+    {
+     "written": "いない",
+     "confidence": 1.0,
+     "starttime": 26484,
+     "endtime": 27012,
+     "spoken": "いない"
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 27060,
+     "endtime": 27220,
+     "spoken": "と"
+    },
+    {
+     "written": "いう",
+     "confidence": 1.0,
+     "starttime": 27220,
+     "endtime": 27380,
+     "spoken": "いう"
+    },
+    {
+     "written": "こと",
+     "confidence": 0.98,
+     "starttime": 27380,
+     "endtime": 27636,
+     "spoken": "こと"
+    },
+    {
+     "written": "で",
+     "confidence": 0.41,
+     "starttime": 27636,
+     "endtime": 27700,
+     "spoken": "で"
+    },
+    {
+     "written": "、",
+     "confidence": 0.7,
+     "starttime": 27700,
+     "endtime": 28148,
+     "spoken": "_on"
+    },
+    {
+     "written": "原因",
+     "confidence": 1.0,
+     "starttime": 28148,
+     "endtime": 28676,
+     "spoken": "げんいん"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 28676,
+     "endtime": 28804,
+     "spoken": "は"
+    },
+    {
+     "written": "前",
+     "confidence": 1.0,
+     "starttime": 28804,
+     "endtime": 29044,
+     "spoken": "まえ"
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 29044,
+     "endtime": 29140,
+     "spoken": "に"
+    },
+    {
+     "written": "お話",
+     "confidence": 1.0,
+     "starttime": 29140,
+     "endtime": 29588,
+     "spoken": "おはなし"
+    },
+    {
+     "written": "した",
+     "confidence": 1.0,
+     "starttime": 29588,
+     "endtime": 29908,
+     "spoken": "した"
+    },
+    {
+     "written": "。",
+     "confidence": 0.83,
+     "starttime": 29908,
+     "endtime": 30100,
+     "spoken": "_on"
+    },
+    {
+     "written": "橋本",
+     "confidence": 0.87,
+     "starttime": 30200,
+     "endtime": 30632,
+     "spoken": "はしもと"
+    },
+    {
+     "written": "病",
+     "confidence": 0.99,
+     "starttime": 30632,
+     "endtime": 30824,
+     "spoken": "びょう"
+    },
+    {
+     "written": "です",
+     "confidence": 0.99,
+     "starttime": 30824,
+     "endtime": 31048,
+     "spoken": "です"
+    },
+    {
+     "written": "ね",
+     "confidence": 1.0,
+     "starttime": 31048,
+     "endtime": 31240,
+     "spoken": "ね"
+    },
+    {
+     "written": "。",
+     "confidence": 0.86,
+     "starttime": 31240,
+     "endtime": 31560,
+     "spoken": "_on"
+    },
+    {
+     "written": "今",
+     "confidence": 1.0,
+     "starttime": 31560,
+     "endtime": 31832,
+     "spoken": "いま"
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 31832,
+     "endtime": 32024,
+     "spoken": "のん"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 32024,
+     "endtime": 32136,
+     "spoken": "で"
+    },
+    {
+     "written": "いる",
+     "confidence": 1.0,
+     "starttime": 32136,
+     "endtime": 32424,
+     "spoken": "いる"
+    },
+    {
+     "written": "補聴器",
+     "confidence": 1.0,
+     "starttime": 32552,
+     "endtime": 33048,
+     "spoken": "ほちょうき"
+    },
+    {
+     "written": "新",
+     "confidence": 0.49,
+     "starttime": 33048,
+     "endtime": 33272,
+     "spoken": "しん"
+    },
+    {
+     "written": "チラーヂン",
+     "confidence": 0.99,
+     "starttime": 33544,
+     "endtime": 34184,
+     "spoken": "ちらーぢん"
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 34184,
+     "endtime": 34408,
+     "spoken": "を"
+    },
+    {
+     "written": "50",
+     "confidence": 1.0,
+     "starttime": 34648,
+     "endtime": 35016,
+     "spoken": "ごじゅう"
+    },
+    {
+     "written": "μ",
+     "confidence": 0.8,
+     "starttime": 35016,
+     "endtime": 35432,
+     "spoken": "まいくろ"
+    },
+    {
+     "written": "g",
+     "confidence": 0.88,
+     "starttime": 35432,
+     "endtime": 35752,
+     "spoken": "ぐらむ"
+    },
+    {
+     "written": "から",
+     "confidence": 0.82,
+     "starttime": 35752,
+     "endtime": 36056,
+     "spoken": "から"
+    },
+    {
+     "written": "75",
+     "confidence": 1.0,
+     "starttime": 36328,
+     "endtime": 36936,
+     "spoken": "ななじゅっご"
+    },
+    {
+     "written": "μ",
+     "confidence": 0.73,
+     "starttime": 36936,
+     "endtime": 37320,
+     "spoken": "まいくろ"
+    },
+    {
+     "written": "g",
+     "confidence": 0.89,
+     "starttime": 37320,
+     "endtime": 37592,
+     "spoken": "ぐらむ"
+    },
+    {
+     "written": "に",
+     "confidence": 0.97,
+     "starttime": 37592,
+     "endtime": 37688,
+     "spoken": "に"
+    },
+    {
+     "written": "増やし",
+     "confidence": 1.0,
+     "starttime": 37688,
+     "endtime": 37976,
+     "spoken": "ふやし"
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 37976,
+     "endtime": 38392,
+     "spoken": "ます"
+    },
+    {
+     "written": "。",
+     "confidence": 0.75,
+     "starttime": 38392,
+     "endtime": 38488,
+     "spoken": "_"
+    },
+    {
+     "written": "25",
+     "confidence": 1.0,
+     "starttime": 38532,
+     "endtime": 39044,
+     "spoken": "にじゅうご"
+    },
+    {
+     "written": "μ",
+     "confidence": 0.78,
+     "starttime": 39044,
+     "endtime": 39428,
+     "spoken": "まいくろ"
+    },
+    {
+     "written": "g",
+     "confidence": 0.84,
+     "starttime": 39428,
+     "endtime": 39668,
+     "spoken": "ぐらむ"
+    },
+    {
+     "written": "の",
+     "confidence": 0.97,
+     "starttime": 39668,
+     "endtime": 39764,
+     "spoken": "の"
+    },
+    {
+     "written": "超",
+     "confidence": 0.8,
+     "starttime": 39764,
+     "endtime": 39924,
+     "spoken": "ちょう"
+    },
+    {
+     "written": "採用",
+     "confidence": 0.73,
+     "starttime": 39924,
+     "endtime": 40276,
+     "spoken": "さいよう"
+    },
+    {
+     "written": "実数",
+     "confidence": 0.68,
+     "starttime": 40276,
+     "endtime": 40548,
+     "spoken": "じっすう"
+    },
+    {
+     "written": "1",
+     "confidence": 0.98,
+     "starttime": 40548,
+     "endtime": 40772,
+     "spoken": "いっ"
+    },
+    {
+     "written": "回",
+     "confidence": 0.99,
+     "starttime": 40772,
+     "endtime": 40980,
+     "spoken": "かい"
+    },
+    {
+     "written": "3",
+     "confidence": 1.0,
+     "starttime": 40980,
+     "endtime": 41204,
+     "spoken": "さん"
+    },
+    {
+     "written": "錠",
+     "confidence": 1.0,
+     "starttime": 41204,
+     "endtime": 41412,
+     "spoken": "じょう"
+    },
+    {
+     "written": "こちら",
+     "confidence": 0.95,
+     "starttime": 41444,
+     "endtime": 41732,
+     "spoken": "こちら"
+    },
+    {
+     "written": "1日",
+     "confidence": 1.0,
+     "starttime": 41764,
+     "endtime": 42228,
+     "spoken": "いちにち"
+    },
+    {
+     "written": "2",
+     "confidence": 1.0,
+     "starttime": 42228,
+     "endtime": 42308,
+     "spoken": "に"
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 42420,
+     "endtime": 42612,
+     "spoken": "かい"
+    },
+    {
+     "written": "で",
+     "confidence": 0.84,
+     "starttime": 42612,
+     "endtime": 42724,
+     "spoken": "で"
+    },
+    {
+     "written": "朝食",
+     "confidence": 0.95,
+     "starttime": 42852,
+     "endtime": 43380,
+     "spoken": "ちょうしょく"
+    },
+    {
+     "written": "前",
+     "confidence": 1.0,
+     "starttime": 43380,
+     "endtime": 43556,
+     "spoken": "まえ"
+    },
+    {
+     "written": "に",
+     "confidence": 0.99,
+     "starttime": 43556,
+     "endtime": 43652,
+     "spoken": "に"
+    },
+    {
+     "written": "飲ん",
+     "confidence": 0.68,
+     "starttime": 43652,
+     "endtime": 43828,
+     "spoken": "のん"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 43828,
+     "endtime": 43908,
+     "spoken": "で"
+    },
+    {
+     "written": "ください",
+     "confidence": 0.99,
+     "starttime": 43908,
+     "endtime": 44324,
+     "spoken": "ください"
+    },
+    {
+     "written": "。",
+     "confidence": 0.7,
+     "starttime": 44324,
+     "endtime": 44356,
+     "spoken": "_on"
+    },
+    {
+     "written": "どっち",
+     "confidence": 0.75,
+     "starttime": 44356,
+     "endtime": 44612,
+     "spoken": "どっち"
+    },
+    {
+     "written": "だ",
+     "confidence": 1.0,
+     "starttime": 44612,
+     "endtime": 44740,
+     "spoken": "だ"
+    },
+    {
+     "written": "っけ",
+     "confidence": 1.0,
+     "starttime": 44740,
+     "endtime": 45012,
+     "spoken": "っけ"
+    },
+    {
+     "written": "。",
+     "confidence": 0.55,
+     "starttime": 45012,
+     "endtime": 45044,
+     "spoken": "_on"
+    },
+    {
+     "written": "朝",
+     "confidence": 0.87,
+     "starttime": 45044,
+     "endtime": 45236,
+     "spoken": "あさ"
+    },
+    {
+     "written": "ご飯",
+     "confidence": 0.96,
+     "starttime": 45236,
+     "endtime": 45588,
+     "spoken": "ごはん"
+    },
+    {
+     "written": "の",
+     "confidence": 0.91,
+     "starttime": 45588,
+     "endtime": 45716,
+     "spoken": "の"
+    },
+    {
+     "written": "前",
+     "confidence": 1.0,
+     "starttime": 45716,
+     "endtime": 45972,
+     "spoken": "まえ"
+    },
+    {
+     "written": "な",
+     "confidence": 1.0,
+     "starttime": 45972,
+     "endtime": 46116,
+     "spoken": "な"
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 46116,
+     "endtime": 46196,
+     "spoken": "ん"
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 46196,
+     "endtime": 46388,
+     "spoken": "です"
+    },
+    {
+     "written": "ね",
+     "confidence": 1.0,
+     "starttime": 46388,
+     "endtime": 46596,
+     "spoken": "ね"
+    },
+    {
+     "written": "。",
+     "confidence": 0.95,
+     "starttime": 46596,
+     "endtime": 46740,
+     "spoken": "_on"
+    },
+    {
+     "written": "だから",
+     "confidence": 0.71,
+     "starttime": 46740,
+     "endtime": 47060,
+     "spoken": "だから"
+    },
+    {
+     "written": "今まで",
+     "confidence": 0.96,
+     "starttime": 47284,
+     "endtime": 47876,
+     "spoken": "いままで"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 47876,
+     "endtime": 48100,
+     "spoken": "は"
+    },
+    {
+     "written": "食後",
+     "confidence": 1.0,
+     "starttime": 48260,
+     "endtime": 48836,
+     "spoken": "しょくご"
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 48836,
+     "endtime": 48964,
+     "spoken": "に"
+    },
+    {
+     "written": "飲ま",
+     "confidence": 0.98,
+     "starttime": 48964,
+     "endtime": 49172,
+     "spoken": "のま"
+    },
+    {
+     "written": "せ",
+     "confidence": 1.0,
+     "starttime": 49172,
+     "endtime": 49332,
+     "spoken": "せ"
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 49332,
+     "endtime": 49412,
+     "spoken": "て"
+    },
+    {
+     "written": "いた",
+     "confidence": 1.0,
+     "starttime": 49412,
+     "endtime": 49636,
+     "spoken": "いた"
+    },
+    {
+     "written": "かもしれません",
+     "confidence": 0.86,
+     "starttime": 49636,
+     "endtime": 50532,
+     "spoken": "かもしれません"
+    },
+    {
+     "written": "。",
+     "confidence": 0.74,
+     "starttime": 50532,
+     "endtime": 50596,
+     "spoken": "_br"
+    },
+    {
+     "written": "そう",
+     "confidence": 0.96,
+     "starttime": 50712,
+     "endtime": 51160,
+     "spoken": "そう"
+    },
+    {
+     "written": "なん",
+     "confidence": 0.98,
+     "starttime": 51160,
+     "endtime": 51336,
+     "spoken": "なん"
+    },
+    {
+     "written": "です",
+     "confidence": 0.89,
+     "starttime": 51336,
+     "endtime": 51816,
+     "spoken": "です"
+    },
+    {
+     "written": "よ",
+     "confidence": 0.29,
+     "starttime": 51816,
+     "endtime": 51880,
+     "spoken": "よ"
+    },
+    {
+     "written": "。",
+     "confidence": 0.48,
+     "starttime": 51880,
+     "endtime": 51912,
+     "spoken": "_on"
+    },
+    {
+     "written": "食後",
+     "confidence": 1.0,
+     "starttime": 51912,
+     "endtime": 52312,
+     "spoken": "しょくご"
+    },
+    {
+     "written": "だ",
+     "confidence": 0.88,
+     "starttime": 52312,
+     "endtime": 52424,
+     "spoken": "だ"
+    },
+    {
+     "written": "と",
+     "confidence": 0.95,
+     "starttime": 52424,
+     "endtime": 52600,
+     "spoken": "と"
+    },
+    {
+     "written": "吸収",
+     "confidence": 1.0,
+     "starttime": 52824,
+     "endtime": 53288,
+     "spoken": "きゅうしゅう"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 53288,
+     "endtime": 53400,
+     "spoken": "が"
+    },
+    {
+     "written": "落ちる",
+     "confidence": 0.98,
+     "starttime": 53400,
+     "endtime": 53704,
+     "spoken": "おちる"
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 53704,
+     "endtime": 53992,
+     "spoken": "ので"
+    },
+    {
+     "written": "、",
+     "confidence": 0.77,
+     "starttime": 53992,
+     "endtime": 54168,
+     "spoken": "_on"
+    },
+    {
+     "written": "それ",
+     "confidence": 1.0,
+     "starttime": 54168,
+     "endtime": 54472,
+     "spoken": "それ"
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 54472,
+     "endtime": 54600,
+     "spoken": "も"
+    },
+    {
+     "written": "効き",
+     "confidence": 1.0,
+     "starttime": 54600,
+     "endtime": 54840,
+     "spoken": "きき"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 54840,
+     "endtime": 54952,
+     "spoken": "が"
+    },
+    {
+     "written": "弱かっ",
+     "confidence": 0.99,
+     "starttime": 54952,
+     "endtime": 55336,
+     "spoken": "よわかっ"
+    },
+    {
+     "written": "たり",
+     "confidence": 0.84,
+     "starttime": 55336,
+     "endtime": 55496,
+     "spoken": "たり"
+    },
+    {
+     "written": "する",
+     "confidence": 0.64,
+     "starttime": 55496,
+     "endtime": 55688,
+     "spoken": "する"
+    },
+    {
+     "written": "かもしれません",
+     "confidence": 0.97,
+     "starttime": 55688,
+     "endtime": 56552,
+     "spoken": "かもしれません"
+    },
+    {
+     "written": "。",
+     "confidence": 0.59,
+     "starttime": 56552,
+     "endtime": 56584,
+     "spoken": "_on"
+    },
+    {
+     "written": "それから",
+     "confidence": 0.96,
+     "starttime": 57144,
+     "endtime": 57832,
+     "spoken": "それから"
+    },
+    {
+     "written": "貧血",
+     "confidence": 1.0,
+     "starttime": 57912,
+     "endtime": 58424,
+     "spoken": "ひんけつ"
+    },
+    {
+     "written": "で",
+     "confidence": 0.94,
+     "starttime": 58424,
+     "endtime": 58536,
+     "spoken": "で"
+    },
+    {
+     "written": "飲ん",
+     "confidence": 0.97,
+     "starttime": 58536,
+     "endtime": 58728,
+     "spoken": "のん"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 58728,
+     "endtime": 58824,
+     "spoken": "で"
+    },
+    {
+     "written": "いる",
+     "confidence": 0.98,
+     "starttime": 58824,
+     "endtime": 59160,
+     "spoken": "いる"
+    },
+    {
+     "written": "N",
+     "confidence": 0.66,
+     "starttime": 59160,
+     "endtime": 59352,
+     "spoken": "えぬ"
+    },
+    {
+     "written": "3",
+     "confidence": 0.98,
+     "starttime": 59352,
+     "endtime": 59560,
+     "spoken": "さん"
+    },
+    {
+     "written": "第",
+     "confidence": 0.99,
+     "starttime": 59560,
+     "endtime": 59736,
+     "spoken": "だい"
+    },
+    {
+     "written": "1",
+     "confidence": 0.45,
+     "starttime": 59736,
+     "endtime": 59960,
+     "spoken": "いち"
+    },
+    {
+     "written": ".",
+     "confidence": 0.39,
+     "starttime": 59960,
+     "endtime": 60120,
+     "spoken": "てん"
+    },
+    {
+     "written": "チラーヂン",
+     "confidence": 0.97,
+     "starttime": 62216,
+     "endtime": 62792,
+     "spoken": "ちらーぢん"
+    },
+    {
+     "written": "吸収",
+     "confidence": 1.0,
+     "starttime": 62888,
+     "endtime": 63416,
+     "spoken": "きゅうしゅう"
+    },
+    {
+     "written": "を",
+     "confidence": 0.97,
+     "starttime": 63416,
+     "endtime": 63448,
+     "spoken": "を"
+    },
+    {
+     "written": "邪魔",
+     "confidence": 0.97,
+     "starttime": 63448,
+     "endtime": 63656,
+     "spoken": "じゃま"
+    },
+    {
+     "written": "します",
+     "confidence": 1.0,
+     "starttime": 63656,
+     "endtime": 64120,
+     "spoken": "します"
+    },
+    {
+     "written": "。",
+     "confidence": 0.77,
+     "starttime": 64120,
+     "endtime": 64184,
+     "spoken": "_br"
+    },
+    {
+     "written": "フェロミア",
+     "confidence": 0.81,
+     "starttime": 64612,
+     "endtime": 65300,
+     "spoken": "ふぇろみあ"
+    },
+    {
+     "written": "は",
+     "confidence": 0.9,
+     "starttime": 65300,
+     "endtime": 65508,
+     "spoken": "は"
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 65508,
+     "endtime": 65716,
+     "spoken": "いっ"
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 65716,
+     "endtime": 65956,
+     "spoken": "かい"
+    },
+    {
+     "written": "50",
+     "confidence": 0.94,
+     "starttime": 65956,
+     "endtime": 66276,
+     "spoken": "ごじゅう"
+    },
+    {
+     "written": "mg",
+     "confidence": 1.0,
+     "starttime": 66276,
+     "endtime": 67076,
+     "spoken": "みりぐらむ"
+    },
+    {
+     "written": "を",
+     "confidence": 0.16,
+     "starttime": 67188,
+     "endtime": 67220,
+     "spoken": "を"
+    },
+    {
+     "written": "毎食後",
+     "confidence": 0.54,
+     "starttime": 67220,
+     "endtime": 67652,
+     "spoken": "まいしょくご"
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 67652,
+     "endtime": 67780,
+     "spoken": "に"
+    },
+    {
+     "written": "移し",
+     "confidence": 0.98,
+     "starttime": 67780,
+     "endtime": 68116,
+     "spoken": "うつし"
+    },
+    {
+     "written": "て",
+     "confidence": 0.96,
+     "starttime": 68116,
+     "endtime": 68260,
+     "spoken": "て"
+    },
+    {
+     "written": "4時",
+     "confidence": 1.0,
+     "starttime": 68468,
+     "endtime": 68724,
+     "spoken": "よじ"
+    },
+    {
+     "written": "間",
+     "confidence": 1.0,
+     "starttime": 68724,
+     "endtime": 68916,
+     "spoken": "かん"
+    },
+    {
+     "written": "以上",
+     "confidence": 1.0,
+     "starttime": 68916,
+     "endtime": 69204,
+     "spoken": "いじょう"
+    },
+    {
+     "written": "あけ",
+     "confidence": 0.65,
+     "starttime": 69204,
+     "endtime": 69364,
+     "spoken": "あけ"
+    },
+    {
+     "written": "て",
+     "confidence": 0.96,
+     "starttime": 69364,
+     "endtime": 69444,
+     "spoken": "て"
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 69444,
+     "endtime": 69844,
+     "spoken": "ください"
+    },
+    {
+     "written": "。",
+     "confidence": 0.82,
+     "starttime": 69844,
+     "endtime": 69940,
+     "spoken": "_on"
+    },
+    {
+     "written": "いずれ",
+     "confidence": 0.82,
+     "starttime": 70014,
+     "endtime": 70542,
+     "spoken": "いずれ"
+    },
+    {
+     "written": "の",
+     "confidence": 0.97,
+     "starttime": 70542,
+     "endtime": 70670,
+     "spoken": "の"
+    },
+    {
+     "written": "ランソプラゾール",
+     "confidence": 0.86,
+     "starttime": 70670,
+     "endtime": 71614,
+     "spoken": "らんそぷらぞーる"
+    },
+    {
+     "written": "吸収",
+     "confidence": 0.86,
+     "starttime": 71934,
+     "endtime": 72542,
+     "spoken": "きゅうしゅう"
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 72542,
+     "endtime": 72606,
+     "spoken": "を"
+    },
+    {
+     "written": "下げる",
+     "confidence": 0.95,
+     "starttime": 72606,
+     "endtime": 72926,
+     "spoken": "さげる"
+    },
+    {
+     "written": "こと",
+     "confidence": 0.89,
+     "starttime": 72926,
+     "endtime": 73134,
+     "spoken": "こと"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 73134,
+     "endtime": 73214,
+     "spoken": "が"
+    },
+    {
+     "written": "ある",
+     "confidence": 1.0,
+     "starttime": 73214,
+     "endtime": 73342,
+     "spoken": "ある"
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 73342,
+     "endtime": 73742,
+     "spoken": "ので"
+    },
+    {
+     "written": "、",
+     "confidence": 0.96,
+     "starttime": 73902,
+     "endtime": 73950,
+     "spoken": "_"
+    },
+    {
+     "written": "こちら",
+     "confidence": 1.0,
+     "starttime": 73950,
+     "endtime": 74318,
+     "spoken": "こちら"
+    },
+    {
+     "written": "も",
+     "confidence": 0.97,
+     "starttime": 74318,
+     "endtime": 74526,
+     "spoken": "も"
+    },
+    {
+     "written": "夕食",
+     "confidence": 0.98,
+     "starttime": 74622,
+     "endtime": 75054,
+     "spoken": "ゆうしょく"
+    },
+    {
+     "written": "後",
+     "confidence": 1.0,
+     "starttime": 75054,
+     "endtime": 75166,
+     "spoken": "ご"
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 75166,
+     "endtime": 75246,
+     "spoken": "に"
+    },
+    {
+     "written": "戻し",
+     "confidence": 0.5,
+     "starttime": 75246,
+     "endtime": 75550,
+     "spoken": "もどし"
+    },
+    {
+     "written": "ましょう",
+     "confidence": 0.99,
+     "starttime": 75550,
+     "endtime": 75966,
+     "spoken": "ましょう"
+    },
+    {
+     "written": "。",
+     "confidence": 0.95,
+     "starttime": 75966,
+     "endtime": 76158,
+     "spoken": "_br"
+    },
+    {
+     "written": "説明",
+     "confidence": 0.81,
+     "starttime": 76302,
+     "endtime": 76574,
+     "spoken": "せつめい"
+    },
+    {
+     "written": "書",
+     "confidence": 0.63,
+     "starttime": 76574,
+     "endtime": 76766,
+     "spoken": "しょ"
+    },
+    {
+     "written": "を",
+     "confidence": 0.91,
+     "starttime": 76766,
+     "endtime": 76798,
+     "spoken": "を"
+    },
+    {
+     "written": "増やし",
+     "confidence": 0.82,
+     "starttime": 76798,
+     "endtime": 77214,
+     "spoken": "ふやし"
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 77214,
+     "endtime": 77518,
+     "spoken": "て"
+    },
+    {
+     "written": "動悸",
+     "confidence": 0.97,
+     "starttime": 77762,
+     "endtime": 78258,
+     "spoken": "どうき"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 78258,
+     "endtime": 78370,
+     "spoken": "が"
+    },
+    {
+     "written": "したり",
+     "confidence": 1.0,
+     "starttime": 78370,
+     "endtime": 78674,
+     "spoken": "したり"
+    },
+    {
+     "written": "は",
+     "confidence": 0.93,
+     "starttime": 78674,
+     "endtime": 78770,
+     "spoken": "は"
+    },
+    {
+     "written": "しません",
+     "confidence": 1.0,
+     "starttime": 78770,
+     "endtime": 79250,
+     "spoken": "しません"
+    },
+    {
+     "written": "か",
+     "confidence": 1.0,
+     "starttime": 79250,
+     "endtime": 79426,
+     "spoken": "か"
+    },
+    {
+     "written": "。",
+     "confidence": 0.6,
+     "starttime": 79426,
+     "endtime": 79986,
+     "spoken": "_on"
+    },
+    {
+     "written": "前回",
+     "confidence": 0.99,
+     "starttime": 79986,
+     "endtime": 80562,
+     "spoken": "ぜんかい"
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 80562,
+     "endtime": 80642,
+     "spoken": "の"
+    },
+    {
+     "written": "心電",
+     "confidence": 0.96,
+     "starttime": 80642,
+     "endtime": 81058,
+     "spoken": "しんでん"
+    },
+    {
+     "written": "図",
+     "confidence": 1.0,
+     "starttime": 81058,
+     "endtime": 81170,
+     "spoken": "ず"
+    },
+    {
+     "written": "では",
+     "confidence": 1.0,
+     "starttime": 81170,
+     "endtime": 81538,
+     "spoken": "では"
+    },
+    {
+     "written": "心房細動",
+     "confidence": 0.9,
+     "starttime": 81570,
+     "endtime": 82466,
+     "spoken": "しんぼうさいどう"
+    },
+    {
+     "written": "など",
+     "confidence": 0.77,
+     "starttime": 82466,
+     "endtime": 82706,
+     "spoken": "など"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 82706,
+     "endtime": 82786,
+     "spoken": "は"
+    },
+    {
+     "written": "ありません",
+     "confidence": 0.96,
+     "starttime": 82786,
+     "endtime": 83202,
+     "spoken": "ありません"
+    },
+    {
+     "written": "でした",
+     "confidence": 1.0,
+     "starttime": 83234,
+     "endtime": 83490,
+     "spoken": "でした"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 83490,
+     "endtime": 83682,
+     "spoken": "が"
+    },
+    {
+     "written": "、",
+     "confidence": 0.79,
+     "starttime": 83682,
+     "endtime": 83714,
+     "spoken": "_"
+    },
+    {
+     "written": "もし",
+     "confidence": 0.99,
+     "starttime": 83810,
+     "endtime": 84146,
+     "spoken": "もし"
+    },
+    {
+     "written": "俺",
+     "confidence": 0.2,
+     "starttime": 84146,
+     "endtime": 84322,
+     "spoken": "おれ"
+    },
+    {
+     "written": "が",
+     "confidence": 0.9,
+     "starttime": 84322,
+     "endtime": 84482,
+     "spoken": "が"
+    },
+    {
+     "written": "ドキドキ",
+     "confidence": 0.99,
+     "starttime": 84482,
+     "endtime": 84882,
+     "spoken": "どきどき"
+    },
+    {
+     "written": "したり",
+     "confidence": 1.0,
+     "starttime": 84882,
+     "endtime": 85234,
+     "spoken": "したり"
+    },
+    {
+     "written": "、",
+     "confidence": 0.76,
+     "starttime": 85234,
+     "endtime": 85282,
+     "spoken": "_"
+    },
+    {
+     "written": "手",
+     "confidence": 0.97,
+     "starttime": 85394,
+     "endtime": 85538,
+     "spoken": "て"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 85538,
+     "endtime": 85698,
+     "spoken": "が"
+    },
+    {
+     "written": "震え",
+     "confidence": 0.46,
+     "starttime": 85698,
+     "endtime": 85954,
+     "spoken": "ふるえ"
+    },
+    {
+     "written": "たり",
+     "confidence": 1.0,
+     "starttime": 85954,
+     "endtime": 86130,
+     "spoken": "たり"
+    },
+    {
+     "written": "したら",
+     "confidence": 1.0,
+     "starttime": 86130,
+     "endtime": 86434,
+     "spoken": "したら"
+    },
+    {
+     "written": "すぐ",
+     "confidence": 1.0,
+     "starttime": 86466,
+     "endtime": 86882,
+     "spoken": "すぐ"
+    },
+    {
+     "written": "教え",
+     "confidence": 0.87,
+     "starttime": 86882,
+     "endtime": 87170,
+     "spoken": "おしえ"
+    },
+    {
+     "written": "て",
+     "confidence": 0.87,
+     "starttime": 87170,
+     "endtime": 87234,
+     "spoken": "て"
+    },
+    {
+     "written": "くだ",
+     "confidence": 0.99,
+     "starttime": 87234,
+     "endtime": 87410,
+     "spoken": "くだ"
+    },
+    {
+     "written": "すぎ",
+     "confidence": 0.54,
+     "starttime": 87410,
+     "endtime": 87666,
+     "spoken": "すぎ"
+    },
+    {
+     "written": "の",
+     "confidence": 0.91,
+     "starttime": 87666,
+     "endtime": 87778,
+     "spoken": "の"
+    },
+    {
+     "written": "バス",
+     "confidence": 0.9,
+     "starttime": 87778,
+     "endtime": 88082,
+     "spoken": "ばす"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 88082,
+     "endtime": 88178,
+     "spoken": "は"
+    },
+    {
+     "written": "ない",
+     "confidence": 0.83,
+     "starttime": 88178,
+     "endtime": 88434,
+     "spoken": "ない"
+    },
+    {
+     "written": "。",
+     "confidence": 0.6,
+     "starttime": 88434,
+     "endtime": 90546,
+     "spoken": "_on"
+    },
+    {
+     "written": "要素",
+     "confidence": 0.66,
+     "starttime": 90550,
+     "endtime": 91190,
+     "spoken": "ようそ"
+    },
+    {
+     "written": "の",
+     "confidence": 0.85,
+     "starttime": 91222,
+     "endtime": 91334,
+     "spoken": "の"
+    },
+    {
+     "written": "多い",
+     "confidence": 1.0,
+     "starttime": 91526,
+     "endtime": 91878,
+     "spoken": "おおい"
+    },
+    {
+     "written": "体操",
+     "confidence": 0.88,
+     "starttime": 91878,
+     "endtime": 92390,
+     "spoken": "たいそう"
+    },
+    {
+     "written": "を",
+     "confidence": 0.64,
+     "starttime": 92390,
+     "endtime": 92438,
+     "spoken": "を"
+    },
+    {
+     "written": "毎日",
+     "confidence": 1.0,
+     "starttime": 92790,
+     "endtime": 93254,
+     "spoken": "まいにち"
+    },
+    {
+     "written": "たくさん",
+     "confidence": 0.97,
+     "starttime": 93254,
+     "endtime": 93638,
+     "spoken": "たくさん"
+    },
+    {
+     "written": "食べ",
+     "confidence": 0.88,
+     "starttime": 93638,
+     "endtime": 93846,
+     "spoken": "たべ"
+    },
+    {
+     "written": "る",
+     "confidence": 1.0,
+     "starttime": 93846,
+     "endtime": 93926,
+     "spoken": "る"
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 93926,
+     "endtime": 94054,
+     "spoken": "の"
+    },
+    {
+     "written": "は",
+     "confidence": 0.96,
+     "starttime": 94054,
+     "endtime": 94182,
+     "spoken": "は"
+    },
+    {
+     "written": "控え",
+     "confidence": 0.96,
+     "starttime": 94182,
+     "endtime": 94550,
+     "spoken": "ひかえ"
+    },
+    {
+     "written": "め",
+     "confidence": 1.0,
+     "starttime": 94550,
+     "endtime": 94662,
+     "spoken": "め"
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 94662,
+     "endtime": 94790,
+     "spoken": "に"
+    },
+    {
+     "written": "して",
+     "confidence": 1.0,
+     "starttime": 94790,
+     "endtime": 94918,
+     "spoken": "して"
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 94918,
+     "endtime": 95382,
+     "spoken": "ください"
+    },
+    {
+     "written": "。",
+     "confidence": 0.76,
+     "starttime": 95382,
+     "endtime": 95622,
+     "spoken": "_"
+    },
+    {
+     "written": "次",
+     "confidence": 0.99,
+     "starttime": 95622,
+     "endtime": 96086,
+     "spoken": "つぎ"
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 96086,
+     "endtime": 96182,
+     "spoken": "の"
+    },
+    {
+     "written": "採血",
+     "confidence": 1.0,
+     "starttime": 96182,
+     "endtime": 96726,
+     "spoken": "さいけつ"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 96726,
+     "endtime": 96966,
+     "spoken": "は"
+    },
+    {
+     "written": "いつ",
+     "confidence": 0.9,
+     "starttime": 97014,
+     "endtime": 97270,
+     "spoken": "いつ"
+    },
+    {
+     "written": "に",
+     "confidence": 0.86,
+     "starttime": 97270,
+     "endtime": 97398,
+     "spoken": "に"
+    },
+    {
+     "written": "なり",
+     "confidence": 1.0,
+     "starttime": 97398,
+     "endtime": 97574,
+     "spoken": "なり"
+    },
+    {
+     "written": "ますか",
+     "confidence": 1.0,
+     "starttime": 97574,
+     "endtime": 98070,
+     "spoken": "ますか"
+    },
+    {
+     "written": "。",
+     "confidence": 0.87,
+     "starttime": 98070,
+     "endtime": 98182,
+     "spoken": "_"
+    },
+    {
+     "written": "明日美",
+     "confidence": 0.47,
+     "starttime": 98538,
+     "endtime": 99002,
+     "spoken": "あすみ"
+    },
+    {
+     "written": "を",
+     "confidence": 0.97,
+     "starttime": 99002,
+     "endtime": 99098,
+     "spoken": "を"
+    },
+    {
+     "written": "変え",
+     "confidence": 0.89,
+     "starttime": 99098,
+     "endtime": 99322,
+     "spoken": "かえ"
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 99322,
+     "endtime": 99402,
+     "spoken": "て"
+    },
+    {
+     "written": "から",
+     "confidence": 1.0,
+     "starttime": 99402,
+     "endtime": 99642,
+     "spoken": "から"
+    },
+    {
+     "written": "安定",
+     "confidence": 1.0,
+     "starttime": 99642,
+     "endtime": 99978,
+     "spoken": "あんてい"
+    },
+    {
+     "written": "する",
+     "confidence": 1.0,
+     "starttime": 99978,
+     "endtime": 100186,
+     "spoken": "する"
+    },
+    {
+     "written": "まで",
+     "confidence": 1.0,
+     "starttime": 100186,
+     "endtime": 100362,
+     "spoken": "まで"
+    },
+    {
+     "written": "時間",
+     "confidence": 1.0,
+     "starttime": 100362,
+     "endtime": 100666,
+     "spoken": "じかん"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 100666,
+     "endtime": 100778,
+     "spoken": "が"
+    },
+    {
+     "written": "かかる",
+     "confidence": 0.98,
+     "starttime": 100778,
+     "endtime": 101066,
+     "spoken": "かかる"
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 101066,
+     "endtime": 101322,
+     "spoken": "ので"
+    },
+    {
+     "written": "、",
+     "confidence": 0.73,
+     "starttime": 101322,
+     "endtime": 101386,
+     "spoken": "_on"
+    },
+    {
+     "written": "こちら",
+     "confidence": 0.79,
+     "starttime": 101386,
+     "endtime": 101706,
+     "spoken": "こちら"
+    },
+    {
+     "written": "6",
+     "confidence": 1.0,
+     "starttime": 101706,
+     "endtime": 101914,
+     "spoken": "ろく"
+    },
+    {
+     "written": "週間",
+     "confidence": 1.0,
+     "starttime": 101914,
+     "endtime": 102330,
+     "spoken": "しゅうかん"
+    },
+    {
+     "written": "後",
+     "confidence": 0.91,
+     "starttime": 102330,
+     "endtime": 102442,
+     "spoken": "ご"
+    },
+    {
+     "written": "に",
+     "confidence": 0.87,
+     "starttime": 102442,
+     "endtime": 102554,
+     "spoken": "に"
+    },
+    {
+     "written": "採血",
+     "confidence": 1.0,
+     "starttime": 102554,
+     "endtime": 102970,
+     "spoken": "さいけつ"
+    },
+    {
+     "written": "で",
+     "confidence": 0.98,
+     "starttime": 102970,
+     "endtime": 103130,
+     "spoken": "で"
+    },
+    {
+     "written": "PSA",
+     "confidence": 0.46,
+     "starttime": 103354,
+     "endtime": 103946,
+     "spoken": "ぴーえすえー"
+    },
+    {
+     "written": "値",
+     "confidence": 0.44,
+     "starttime": 103946,
+     "endtime": 104106,
+     "spoken": "ち"
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 104106,
+     "endtime": 104186,
+     "spoken": "を"
+    },
+    {
+     "written": "もう一度",
+     "confidence": 0.89,
+     "starttime": 104186,
+     "endtime": 104682,
+     "spoken": "もういちど"
+    },
+    {
+     "written": "見",
+     "confidence": 0.98,
+     "starttime": 104682,
+     "endtime": 104810,
+     "spoken": "み"
+    },
+    {
+     "written": "ます",
+     "confidence": 0.98,
+     "starttime": 104810,
+     "endtime": 105242,
+     "spoken": "ます"
+    },
+    {
+     "written": "。",
+     "confidence": 0.92,
+     "starttime": 105242,
+     "endtime": 105354,
+     "spoken": "_"
+    },
+    {
+     "written": "1月",
+     "confidence": 1.0,
+     "starttime": 105354,
+     "endtime": 105866,
+     "spoken": "いちがつ"
+    },
+    {
+     "written": "22日",
+     "confidence": 1.0,
+     "starttime": 105866,
+     "endtime": 106586,
+     "spoken": "にじゅうににち"
+    },
+    {
+     "written": "あたり",
+     "confidence": 0.96,
+     "starttime": 106586,
+     "endtime": 106842,
+     "spoken": "あたり"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 106842,
+     "endtime": 106954,
+     "spoken": "で"
+    },
+    {
+     "written": "どう",
+     "confidence": 0.98,
+     "starttime": 106954,
+     "endtime": 107114,
+     "spoken": "どう"
+    },
+    {
+     "written": "でしょう",
+     "confidence": 0.99,
+     "starttime": 107114,
+     "endtime": 107578,
+     "spoken": "でしょう"
+    },
+    {
+     "written": "。",
+     "confidence": 0.8,
+     "starttime": 107578,
+     "endtime": 107690,
+     "spoken": "_on"
+    },
+    {
+     "written": "大丈夫",
+     "confidence": 1.0,
+     "starttime": 107796,
+     "endtime": 108420,
+     "spoken": "だいじょうぶ"
+    },
+    {
+     "written": "です",
+     "confidence": 0.96,
+     "starttime": 108420,
+     "endtime": 108756,
+     "spoken": "です"
+    },
+    {
+     "written": "。",
+     "confidence": 0.83,
+     "starttime": 108756,
+     "endtime": 108884,
+     "spoken": "_br"
+    },
+    {
+     "written": "採血",
+     "confidence": 1.0,
+     "starttime": 108884,
+     "endtime": 109588,
+     "spoken": "さいけつ"
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 109588,
+     "endtime": 109764,
+     "spoken": "ひ"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 109764,
+     "endtime": 110020,
+     "spoken": "は"
+    },
+    {
+     "written": "朝",
+     "confidence": 1.0,
+     "starttime": 110148,
+     "endtime": 110548,
+     "spoken": "あさ"
+    },
+    {
+     "written": "の",
+     "confidence": 0.87,
+     "starttime": 110548,
+     "endtime": 110660,
+     "spoken": "の"
+    },
+    {
+     "written": "薬",
+     "confidence": 1.0,
+     "starttime": 110660,
+     "endtime": 111012,
+     "spoken": "くすり"
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 111012,
+     "endtime": 111140,
+     "spoken": "は"
+    },
+    {
+     "written": "飲ん",
+     "confidence": 0.83,
+     "starttime": 111140,
+     "endtime": 111348,
+     "spoken": "のん"
+    },
+    {
+     "written": "で",
+     "confidence": 0.85,
+     "starttime": 111348,
+     "endtime": 111428,
+     "spoken": "で"
+    },
+    {
+     "written": "きて",
+     "confidence": 0.89,
+     "starttime": 111428,
+     "endtime": 111652,
+     "spoken": "きて"
+    },
+    {
+     "written": "いい",
+     "confidence": 1.0,
+     "starttime": 111652,
+     "endtime": 111796,
+     "spoken": "いい"
+    },
+    {
+     "written": "ですか",
+     "confidence": 1.0,
+     "starttime": 111796,
+     "endtime": 112324,
+     "spoken": "ですか"
+    },
+    {
+     "written": "。",
+     "confidence": 0.85,
+     "starttime": 112324,
+     "endtime": 112884,
+     "spoken": "_on"
+    },
+    {
+     "written": "はい",
+     "confidence": 1.0,
+     "starttime": 112932,
+     "endtime": 113348,
+     "spoken": "はい"
+    },
+    {
+     "written": "。",
+     "confidence": 0.52,
+     "starttime": 113348,
+     "endtime": 113380,
+     "spoken": "_on"
+    },
+    {
+     "written": "いつも",
+     "confidence": 1.0,
+     "starttime": 113380,
+     "endtime": 113812,
+     "spoken": "いつも"
+    },
+    {
+     "written": "通り",
+     "confidence": 1.0,
+     "starttime": 113812,
+     "endtime": 114100,
+     "spoken": "どおり"
+    },
+    {
+     "written": "飲ん",
+     "confidence": 0.89,
+     "starttime": 114100,
+     "endtime": 114292,
+     "spoken": "のん"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 114292,
+     "endtime": 114388,
+     "spoken": "で"
+    },
+    {
+     "written": "きて",
+     "confidence": 0.98,
+     "starttime": 114388,
+     "endtime": 114740,
+     "spoken": "きて"
+    },
+    {
+     "written": "構いません",
+     "confidence": 0.85,
+     "starttime": 114788,
+     "endtime": 115540,
+     "spoken": "かまいません"
+    },
+    {
+     "written": "。",
+     "confidence": 0.93,
+     "starttime": 115540,
+     "endtime": 116068,
+     "spoken": "_on"
+    },
+    {
+     "written": "年末年始",
+     "confidence": 0.97,
+     "starttime": 116068,
+     "endtime": 116868,
+     "spoken": "ねんまつねんし"
+    },
+    {
+     "written": "は",
+     "confidence": 0.21,
+     "starttime": 116868,
+     "endtime": 116932,
+     "spoken": "は"
+    },
+    {
+     "written": "家族",
+     "confidence": 0.97,
+     "starttime": 117124,
+     "endtime": 117460,
+     "spoken": "かぞく"
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 117460,
+     "endtime": 117636,
+     "spoken": "で"
+    },
+    {
+     "written": "集まれ",
+     "confidence": 0.81,
+     "starttime": 117668,
+     "endtime": 118164,
+     "spoken": "あつまれ"
+    },
+    {
+     "written": "る",
+     "confidence": 0.83,
+     "starttime": 118164,
+     "endtime": 118244,
+     "spoken": "る"
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 118244,
+     "endtime": 118292,
+     "spoken": "ん"
+    },
+    {
+     "written": "ですが",
+     "confidence": 0.88,
+     "starttime": 118292,
+     "endtime": 118596,
+     "spoken": "ですが"
+    },
+    {
+     "written": "ひ孫",
+     "confidence": 0.43,
+     "starttime": 119220,
+     "endtime": 120132,
+     "spoken": "ひまご"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 120132,
+     "endtime": 120276,
+     "spoken": "が"
+    },
+    {
+     "written": "初めて",
+     "confidence": 0.74,
+     "starttime": 120276,
+     "endtime": 120820,
+     "spoken": "はじめて"
+    },
+    {
+     "written": "来る",
+     "confidence": 0.62,
+     "starttime": 120820,
+     "endtime": 121156,
+     "spoken": "くる"
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 121156,
+     "endtime": 121236,
+     "spoken": "ん"
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 121236,
+     "endtime": 121684,
+     "spoken": "です"
+    },
+    {
+     "written": "。",
+     "confidence": 0.81,
+     "starttime": 121684,
+     "endtime": 122004,
+     "spoken": "_on"
+    },
+    {
+     "written": "それ",
+     "confidence": 0.98,
+     "starttime": 122004,
+     "endtime": 122324,
+     "spoken": "それ"
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 122324,
+     "endtime": 122468,
+     "spoken": "が"
+    },
+    {
+     "written": "楽しみ",
+     "confidence": 1.0,
+     "starttime": 122468,
+     "endtime": 123044,
+     "spoken": "たのしみ"
+    },
+    {
+     "written": "で",
+     "confidence": 0.93,
+     "starttime": 123044,
+     "endtime": 123204,
+     "spoken": "で"
+    }
+   ],
+   "confidence": 0.9530666,
+   "starttime": 0,
+   "endtime": 123798,
+   "tags": [],
+   "rulename": "",
+   "text": "さあ、今日はやり冬ですね。お変わりありませんでしたか。相変わらず寒がりでこたつから出られないんですよね母は毎日形でみかんをいつも食べてるんですよ。では採血の結果です。TSH.6です。まだ日14ためです。FT4は基準下の方でした。甲状腺機能低下症の薬がまだ少し足りていないということで、原因は前にお話した。橋本病ですね。今飲んでいる補聴器新チラーヂンを50μgから75μgに増やします。25μgの超採用実数1回3錠こちら1日2回で朝食前に飲んでください。どっちだっけ。朝ご飯の前なんですね。だから今までは食後に飲ませていたかもしれません。そうなんですよ。食後だと吸収が落ちるので、それも効きが弱かったりするかもしれません。それから貧血で飲んでいるN3第1.チラーヂン吸収を邪魔します。フェロミアは1回50mgを毎食後に移して4時間以上あけてください。いずれのランソプラゾール吸収を下げることがあるので、こちらも夕食後に戻しましょう。説明書を増やして動悸がしたりはしませんか。前回の心電図では心房細動などはありませんでしたが、もし俺がドキドキしたり、手が震えたりしたらすぐ教えてくだすぎのバスはない。要素の多い体操を毎日たくさん食べるのは控えめにしてください。次の採血はいつになりますか。明日美を変えてから安定するまで時間がかかるので、こちら6週間後に採血でPSA値をもう一度見ます。1月22日あたりでどうでしょう。大丈夫です。採血日は朝の薬は飲んできていいですか。はい。いつも通り飲んできて構いません。年末年始は家族で集まれるんですがひ孫が初めて来るんです。それが楽しみで"
+  }
+ ],
+ "utteranceid": "20261211/11/01a262e8fc540a3011ed94ca_20261211_112245",
+ "text": "さあ、今日はやり冬ですね。お変わりありませんでしたか。相変わらず寒がりでこたつから出られないんですよね母は毎日形でみかんをいつも食べてるんですよ。では採血の結果です。TSH.6です。まだ日14ためです。FT4は基準下の方でした。甲状腺機能低下症の薬がまだ少し足りていないということで、原因は前にお話した。橋本病ですね。今飲んでいる補聴器新チラーヂンを50μgから75μgに増やします。25μgの超採用実数1回3錠こちら1日2回で朝食前に飲んでください。どっちだっけ。朝ご飯の前なんですね。だから今までは食後に飲ませていたかもしれません。そうなんですよ。食後だと吸収が落ちるので、それも効きが弱かったりするかもしれません。それから貧血で飲んでいるN3第1.チラーヂン吸収を邪魔します。フェロミアは1回50mgを毎食後に移して4時間以上あけてください。いずれのランソプラゾール吸収を下げることがあるので、こちらも夕食後に戻しましょう。説明書を増やして動悸がしたりはしませんか。前回の心電図では心房細動などはありませんでしたが、もし俺がドキドキしたり、手が震えたりしたらすぐ教えてくだすぎのバスはない。要素の多い体操を毎日たくさん食べるのは控えめにしてください。次の採血はいつになりますか。明日美を変えてから安定するまで時間がかかるので、こちら6週間後に採血でPSA値をもう一度見ます。1月22日あたりでどうでしょう。大丈夫です。採血日は朝の薬は飲んできていいですか。はい。いつも通り飲んできて構いません。年末年始は家族で集まれるんですがひ孫が初めて来るんです。それが楽しみで",
+ "code": "",
+ "message": "",
+ "_elapsed": 52.29
+}

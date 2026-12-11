@@ -1,0 +1,2917 @@
+{
+ "results": [
+  {
+   "tokens": [
+    {
+     "written": "こんにちは",
+     "confidence": 0.61,
+     "starttime": 790,
+     "endtime": 1366
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 1366,
+     "endtime": 1366
+    },
+    {
+     "written": "外",
+     "confidence": 0.78,
+     "starttime": 1944,
+     "endtime": 2168
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 2168,
+     "endtime": 2328
+    },
+    {
+     "written": "風",
+     "confidence": 0.66,
+     "starttime": 2328,
+     "endtime": 2520
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 2520,
+     "endtime": 2648
+    },
+    {
+     "written": "冷たかっ",
+     "confidence": 1.0,
+     "starttime": 2648,
+     "endtime": 3032
+    },
+    {
+     "written": "た",
+     "confidence": 0.97,
+     "starttime": 3032,
+     "endtime": 3160
+    },
+    {
+     "written": "でしょ",
+     "confidence": 1.0,
+     "starttime": 3160,
+     "endtime": 3352
+    },
+    {
+     "written": "う",
+     "confidence": 1.0,
+     "starttime": 3352,
+     "endtime": 3512
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 3512,
+     "endtime": 3576
+    },
+    {
+     "written": "A",
+     "confidence": 0.42,
+     "starttime": 4432,
+     "endtime": 4784
+    },
+    {
+     "written": "、",
+     "confidence": 0.43,
+     "starttime": 4784,
+     "endtime": 5072
+    },
+    {
+     "written": "マフラー",
+     "confidence": 1.0,
+     "starttime": 5072,
+     "endtime": 5808
+    },
+    {
+     "written": "を",
+     "confidence": 0.69,
+     "starttime": 5808,
+     "endtime": 6352
+    },
+    {
+     "written": "二重",
+     "confidence": 1.0,
+     "starttime": 6352,
+     "endtime": 6704
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 6704,
+     "endtime": 6896
+    },
+    {
+     "written": "巻い",
+     "confidence": 1.0,
+     "starttime": 6896,
+     "endtime": 7088
+    },
+    {
+     "written": "て",
+     "confidence": 0.59,
+     "starttime": 7088,
+     "endtime": 7216
+    },
+    {
+     "written": "き",
+     "confidence": 0.55,
+     "starttime": 7216,
+     "endtime": 7344
+    },
+    {
+     "written": "まし",
+     "confidence": 1.0,
+     "starttime": 7344,
+     "endtime": 7472
+    },
+    {
+     "written": "た",
+     "confidence": 0.68,
+     "starttime": 7472,
+     "endtime": 7664
+    },
+    {
+     "written": "よ",
+     "confidence": 0.58,
+     "starttime": 7664,
+     "endtime": 7856
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 7856,
+     "endtime": 7856
+    },
+    {
+     "written": "駅",
+     "confidence": 1.0,
+     "starttime": 8476,
+     "endtime": 8732
+    },
+    {
+     "written": "から",
+     "confidence": 0.94,
+     "starttime": 8732,
+     "endtime": 8956
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 8956,
+     "endtime": 9180
+    },
+    {
+     "written": "バス",
+     "confidence": 1.0,
+     "starttime": 9180,
+     "endtime": 9468
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 9468,
+     "endtime": 9596
+    },
+    {
+     "written": "乗っ",
+     "confidence": 0.96,
+     "starttime": 9596,
+     "endtime": 9788
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 9788,
+     "endtime": 9948
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 9948,
+     "endtime": 10236
+    },
+    {
+     "written": "、",
+     "confidence": 0.81,
+     "starttime": 10236,
+     "endtime": 10684
+    },
+    {
+     "written": "だいぶ",
+     "confidence": 0.55,
+     "starttime": 10684,
+     "endtime": 11036
+    },
+    {
+     "written": "楽",
+     "confidence": 1.0,
+     "starttime": 11036,
+     "endtime": 11292
+    },
+    {
+     "written": "でし",
+     "confidence": 1.0,
+     "starttime": 11292,
+     "endtime": 11548
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 11548,
+     "endtime": 11676
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 11676,
+     "endtime": 12156
+    },
+    {
+     "written": "で",
+     "confidence": 0.62,
+     "starttime": 12156,
+     "endtime": 12284
+    },
+    {
+     "written": "は",
+     "confidence": 0.61,
+     "starttime": 12284,
+     "endtime": 12380
+    },
+    {
+     "written": "、",
+     "confidence": 0.67,
+     "starttime": 12380,
+     "endtime": 12700
+    },
+    {
+     "written": "先日",
+     "confidence": 1.0,
+     "starttime": 12700,
+     "endtime": 13084
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 13084,
+     "endtime": 13276
+    },
+    {
+     "written": "呼吸",
+     "confidence": 1.0,
+     "starttime": 13276,
+     "endtime": 13660
+    },
+    {
+     "written": "機能",
+     "confidence": 1.0,
+     "starttime": 13660,
+     "endtime": 13980
+    },
+    {
+     "written": "検査",
+     "confidence": 1.0,
+     "starttime": 13980,
+     "endtime": 14236
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 14236,
+     "endtime": 14364
+    },
+    {
+     "written": "結果",
+     "confidence": 1.0,
+     "starttime": 14364,
+     "endtime": 14652
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 14652,
+     "endtime": 14748
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 14748,
+     "endtime": 15068
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 15068,
+     "endtime": 15292
+    },
+    {
+     "written": "秒",
+     "confidence": 1.0,
+     "starttime": 15292,
+     "endtime": 15516
+    },
+    {
+     "written": "率",
+     "confidence": 1.0,
+     "starttime": 15516,
+     "endtime": 15676
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 15676,
+     "endtime": 15836
+    },
+    {
+     "written": "55",
+     "confidence": 1.0,
+     "starttime": 15836,
+     "endtime": 16316
+    },
+    {
+     "written": "%",
+     "confidence": 1.0,
+     "starttime": 16316,
+     "endtime": 16732
+    },
+    {
+     "written": "で",
+     "confidence": 0.75,
+     "starttime": 16732,
+     "endtime": 16860
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 16860,
+     "endtime": 16860
+    },
+    {
+     "written": "COPD",
+     "confidence": 1.0,
+     "starttime": 17348,
+     "endtime": 18468
+    },
+    {
+     "written": "、",
+     "confidence": 0.65,
+     "starttime": 18468,
+     "endtime": 18628
+    },
+    {
+     "written": "慢性",
+     "confidence": 0.5,
+     "starttime": 18628,
+     "endtime": 19076
+    },
+    {
+     "written": "閉塞",
+     "confidence": 1.0,
+     "starttime": 19076,
+     "endtime": 19460
+    },
+    {
+     "written": "性",
+     "confidence": 0.92,
+     "starttime": 19460,
+     "endtime": 19716
+    },
+    {
+     "written": "は",
+     "confidence": 0.75,
+     "starttime": 19716,
+     "endtime": 20036
+    },
+    {
+     "written": "胃",
+     "confidence": 0.78,
+     "starttime": 20036,
+     "endtime": 20196
+    },
+    {
+     "written": "疾患",
+     "confidence": 0.98,
+     "starttime": 20196,
+     "endtime": 20516
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 20516,
+     "endtime": 20644
+    },
+    {
+     "written": "中等",
+     "confidence": 1.0,
+     "starttime": 20644,
+     "endtime": 21028
+    },
+    {
+     "written": "症",
+     "confidence": 0.83,
+     "starttime": 21028,
+     "endtime": 21252
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 21252,
+     "endtime": 21412
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 21412,
+     "endtime": 21956
+    },
+    {
+     "written": "胸部",
+     "confidence": 1.0,
+     "starttime": 21956,
+     "endtime": 22372
+    },
+    {
+     "written": "CT",
+     "confidence": 1.0,
+     "starttime": 22372,
+     "endtime": 22756
+    },
+    {
+     "written": "で",
+     "confidence": 1.0,
+     "starttime": 22756,
+     "endtime": 22884
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 22884,
+     "endtime": 23012
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 23012,
+     "endtime": 23012
+    },
+    {
+     "written": "肺気腫",
+     "confidence": 1.0,
+     "starttime": 23690,
+     "endtime": 24266
+    },
+    {
+     "written": "という",
+     "confidence": 1.0,
+     "starttime": 24266,
+     "endtime": 24970
+    },
+    {
+     "written": "肺",
+     "confidence": 0.81,
+     "starttime": 24970,
+     "endtime": 25162
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 25162,
+     "endtime": 25322
+    },
+    {
+     "written": "壊れ",
+     "confidence": 0.99,
+     "starttime": 25322,
+     "endtime": 25770
+    },
+    {
+     "written": "て",
+     "confidence": 0.92,
+     "starttime": 25770,
+     "endtime": 26026
+    },
+    {
+     "written": "、",
+     "confidence": 0.65,
+     "starttime": 26026,
+     "endtime": 26218
+    },
+    {
+     "written": "空気",
+     "confidence": 1.0,
+     "starttime": 26218,
+     "endtime": 26538
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 26538,
+     "endtime": 26698
+    },
+    {
+     "written": "溜まる",
+     "confidence": 0.88,
+     "starttime": 26698,
+     "endtime": 27082
+    },
+    {
+     "written": "変化",
+     "confidence": 1.0,
+     "starttime": 27082,
+     "endtime": 27370
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 27370,
+     "endtime": 27466
+    },
+    {
+     "written": "あり",
+     "confidence": 0.99,
+     "starttime": 27466,
+     "endtime": 27626
+    },
+    {
+     "written": "まし",
+     "confidence": 0.93,
+     "starttime": 27626,
+     "endtime": 27818
+    },
+    {
+     "written": "た",
+     "confidence": 0.75,
+     "starttime": 27818,
+     "endtime": 27914
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 27914,
+     "endtime": 28010
+    },
+    {
+     "written": "タバコ",
+     "confidence": 1.0,
+     "starttime": 28850,
+     "endtime": 29426
+    },
+    {
+     "written": "は",
+     "confidence": 0.62,
+     "starttime": 29426,
+     "endtime": 29522
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 29522,
+     "endtime": 29522
+    },
+    {
+     "written": "10",
+     "confidence": 1.0,
+     "starttime": 30318,
+     "endtime": 30574
+    },
+    {
+     "written": "年",
+     "confidence": 1.0,
+     "starttime": 30574,
+     "endtime": 30766
+    },
+    {
+     "written": "前",
+     "confidence": 1.0,
+     "starttime": 30766,
+     "endtime": 30926
+    },
+    {
+     "written": "に",
+     "confidence": 0.95,
+     "starttime": 30926,
+     "endtime": 31118
+    },
+    {
+     "written": "辞め",
+     "confidence": 0.74,
+     "starttime": 31118,
+     "endtime": 31438
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 31438,
+     "endtime": 31534
+    },
+    {
+     "written": "ん",
+     "confidence": 0.95,
+     "starttime": 31534,
+     "endtime": 31630
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 31630,
+     "endtime": 31822
+    },
+    {
+     "written": "が",
+     "confidence": 0.65,
+     "starttime": 31822,
+     "endtime": 32046
+    },
+    {
+     "written": "ね",
+     "confidence": 0.66,
+     "starttime": 32046,
+     "endtime": 32238
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 32238,
+     "endtime": 32270
+    },
+    {
+     "written": "やめ",
+     "confidence": 0.94,
+     "starttime": 33548,
+     "endtime": 33836
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 33836,
+     "endtime": 34028
+    },
+    {
+     "written": "いただい",
+     "confidence": 1.0,
+     "starttime": 34028,
+     "endtime": 34220
+    },
+    {
+     "written": "た",
+     "confidence": 0.75,
+     "starttime": 34220,
+     "endtime": 34380
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 34380,
+     "endtime": 34508
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 34508,
+     "endtime": 34796
+    },
+    {
+     "written": "本当に",
+     "confidence": 0.69,
+     "starttime": 34796,
+     "endtime": 35404
+    },
+    {
+     "written": "良かっ",
+     "confidence": 0.64,
+     "starttime": 35404,
+     "endtime": 35724
+    },
+    {
+     "written": "た",
+     "confidence": 1.0,
+     "starttime": 35724,
+     "endtime": 35884
+    },
+    {
+     "written": "です",
+     "confidence": 0.6,
+     "starttime": 35884,
+     "endtime": 36140
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 36140,
+     "endtime": 36172
+    },
+    {
+     "written": "今",
+     "confidence": 0.83,
+     "starttime": 36808,
+     "endtime": 37096
+    },
+    {
+     "written": "使っ",
+     "confidence": 1.0,
+     "starttime": 37096,
+     "endtime": 37320
+    },
+    {
+     "written": "て",
+     "confidence": 0.58,
+     "starttime": 37320,
+     "endtime": 37448
+    },
+    {
+     "written": "いる",
+     "confidence": 1.0,
+     "starttime": 37448,
+     "endtime": 37672
+    },
+    {
+     "written": "スピリーバ",
+     "confidence": 1.0,
+     "starttime": 37672,
+     "endtime": 38376
+    },
+    {
+     "written": "、",
+     "confidence": 0.49,
+     "starttime": 38376,
+     "endtime": 38568
+    },
+    {
+     "written": "チオトロピウム",
+     "confidence": 1.0,
+     "starttime": 38568,
+     "endtime": 39432
+    },
+    {
+     "written": "を",
+     "confidence": 0.94,
+     "starttime": 39432,
+     "endtime": 39752
+    },
+    {
+     "written": "今日",
+     "confidence": 1.0,
+     "starttime": 39752,
+     "endtime": 39944
+    },
+    {
+     "written": "から",
+     "confidence": 1.0,
+     "starttime": 39944,
+     "endtime": 40168
+    },
+    {
+     "written": "二つ",
+     "confidence": 1.0,
+     "starttime": 40168,
+     "endtime": 40488
+    },
+    {
+     "written": "の",
+     "confidence": 0.96,
+     "starttime": 40488,
+     "endtime": 40648
+    },
+    {
+     "written": "成分",
+     "confidence": 1.0,
+     "starttime": 40648,
+     "endtime": 40968
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 40968,
+     "endtime": 41128
+    },
+    {
+     "written": "入っ",
+     "confidence": 1.0,
+     "starttime": 41128,
+     "endtime": 41384
+    },
+    {
+     "written": "た",
+     "confidence": 0.78,
+     "starttime": 41384,
+     "endtime": 41800
+    },
+    {
+     "written": "アノーロエリプタ",
+     "confidence": 1.0,
+     "starttime": 41800,
+     "endtime": 42664
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 42664,
+     "endtime": 42792
+    },
+    {
+     "written": "変え",
+     "confidence": 1.0,
+     "starttime": 42792,
+     "endtime": 43016
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 43016,
+     "endtime": 43176
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 43176,
+     "endtime": 43208
+    },
+    {
+     "written": "濃度",
+     "confidence": 0.48,
+     "starttime": 44250,
+     "endtime": 44634
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 44634,
+     "endtime": 44890
+    },
+    {
+     "written": "1",
+     "confidence": 0.75,
+     "starttime": 44890,
+     "endtime": 45146
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 45146,
+     "endtime": 45370
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 45370,
+     "endtime": 45594
+    },
+    {
+     "written": "回",
+     "confidence": 1.0,
+     "starttime": 45594,
+     "endtime": 45754
+    },
+    {
+     "written": "、",
+     "confidence": 0.64,
+     "starttime": 45754,
+     "endtime": 46074
+    },
+    {
+     "written": "朝",
+     "confidence": 0.55,
+     "starttime": 46074,
+     "endtime": 46298
+    },
+    {
+     "written": "に",
+     "confidence": 0.52,
+     "starttime": 46298,
+     "endtime": 46458
+    },
+    {
+     "written": "1",
+     "confidence": 0.93,
+     "starttime": 46458,
+     "endtime": 46682
+    },
+    {
+     "written": "吸入",
+     "confidence": 1.0,
+     "starttime": 46682,
+     "endtime": 47098
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 47098,
+     "endtime": 47290
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 47290,
+     "endtime": 47322
+    },
+    {
+     "written": "気管支",
+     "confidence": 0.65,
+     "starttime": 47894,
+     "endtime": 48310
+    },
+    {
+     "written": "を",
+     "confidence": 0.77,
+     "starttime": 48310,
+     "endtime": 48470
+    },
+    {
+     "written": "広げる",
+     "confidence": 1.0,
+     "starttime": 48470,
+     "endtime": 48854
+    },
+    {
+     "written": "成分",
+     "confidence": 1.0,
+     "starttime": 48854,
+     "endtime": 49174
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 49174,
+     "endtime": 49334
+    },
+    {
+     "written": "二つ",
+     "confidence": 1.0,
+     "starttime": 49334,
+     "endtime": 49686
+    },
+    {
+     "written": "入っ",
+     "confidence": 1.0,
+     "starttime": 49686,
+     "endtime": 49846
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 49846,
+     "endtime": 49974
+    },
+    {
+     "written": "い",
+     "confidence": 1.0,
+     "starttime": 49974,
+     "endtime": 50102
+    },
+    {
+     "written": "ます",
+     "confidence": 0.99,
+     "starttime": 50102,
+     "endtime": 50294
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 50294,
+     "endtime": 50326
+    },
+    {
+     "written": "使い方",
+     "confidence": 0.61,
+     "starttime": 50990,
+     "endtime": 51566
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 51566,
+     "endtime": 51694
+    },
+    {
+     "written": "やっ",
+     "confidence": 0.76,
+     "starttime": 51694,
+     "endtime": 51822
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 51822,
+     "endtime": 51950
+    },
+    {
+     "written": "み",
+     "confidence": 1.0,
+     "starttime": 51950,
+     "endtime": 52078
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 52078,
+     "endtime": 52302
+    },
+    {
+     "written": "ね",
+     "confidence": 0.85,
+     "starttime": 52302,
+     "endtime": 52430
+    },
+    {
+     "written": "。",
+     "confidence": 0.96,
+     "starttime": 52430,
+     "endtime": 52910
+    },
+    {
+     "written": "カバー",
+     "confidence": 1.0,
+     "starttime": 52910,
+     "endtime": 53134
+    },
+    {
+     "written": "を",
+     "confidence": 0.47,
+     "starttime": 53134,
+     "endtime": 53358
+    },
+    {
+     "written": "下",
+     "confidence": 1.0,
+     "starttime": 53358,
+     "endtime": 53518
+    },
+    {
+     "written": "まで",
+     "confidence": 0.64,
+     "starttime": 53518,
+     "endtime": 53806
+    },
+    {
+     "written": "カチッ",
+     "confidence": 1.0,
+     "starttime": 53806,
+     "endtime": 54030
+    },
+    {
+     "written": "と",
+     "confidence": 0.72,
+     "starttime": 54030,
+     "endtime": 54190
+    },
+    {
+     "written": "開け",
+     "confidence": 0.88,
+     "starttime": 54190,
+     "endtime": 54478
+    },
+    {
+     "written": "て",
+     "confidence": 0.91,
+     "starttime": 54478,
+     "endtime": 54606
+    },
+    {
+     "written": "、",
+     "confidence": 0.75,
+     "starttime": 54606,
+     "endtime": 54798
+    },
+    {
+     "written": "息",
+     "confidence": 1.0,
+     "starttime": 54798,
+     "endtime": 54990
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 54990,
+     "endtime": 55118
+    },
+    {
+     "written": "吐き",
+     "confidence": 0.83,
+     "starttime": 55118,
+     "endtime": 55374
+    },
+    {
+     "written": "切っ",
+     "confidence": 1.0,
+     "starttime": 55374,
+     "endtime": 55502
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 55502,
+     "endtime": 55662
+    },
+    {
+     "written": "から",
+     "confidence": 1.0,
+     "starttime": 55662,
+     "endtime": 56238
+    },
+    {
+     "written": "吸う",
+     "confidence": 0.73,
+     "starttime": 56238,
+     "endtime": 56462
+    },
+    {
+     "written": "口",
+     "confidence": 1.0,
+     "starttime": 56462,
+     "endtime": 56654
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 56654,
+     "endtime": 56782
+    },
+    {
+     "written": "くわえ",
+     "confidence": 0.7,
+     "starttime": 56782,
+     "endtime": 57038
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 57038,
+     "endtime": 57166
+    },
+    {
+     "written": "深く",
+     "confidence": 1.0,
+     "starttime": 57166,
+     "endtime": 57454
+    },
+    {
+     "written": "吸い込み",
+     "confidence": 1.0,
+     "starttime": 57454,
+     "endtime": 57870
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 57870,
+     "endtime": 57998
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 57998,
+     "endtime": 58030
+    },
+    {
+     "written": "そのまま",
+     "confidence": 0.73,
+     "starttime": 58786,
+     "endtime": 59330
+    },
+    {
+     "written": "3",
+     "confidence": 0.88,
+     "starttime": 59330,
+     "endtime": 59554
+    },
+    {
+     "written": "秒",
+     "confidence": 0.69,
+     "starttime": 59554,
+     "endtime": 59746
+    },
+    {
+     "written": "から",
+     "confidence": 1.0,
+     "starttime": 59746,
+     "endtime": 59970
+    },
+    {
+     "written": "4",
+     "confidence": 1.0,
+     "starttime": 59970,
+     "endtime": 60194
+    },
+    {
+     "written": "秒",
+     "confidence": 1.0,
+     "starttime": 60194,
+     "endtime": 60386
+    },
+    {
+     "written": "息",
+     "confidence": 1.0,
+     "starttime": 60386,
+     "endtime": 60546
+    },
+    {
+     "written": "を",
+     "confidence": 0.64,
+     "starttime": 60546,
+     "endtime": 60706
+    },
+    {
+     "written": "止め",
+     "confidence": 1.0,
+     "starttime": 60706,
+     "endtime": 61026
+    },
+    {
+     "written": "て",
+     "confidence": 0.65,
+     "starttime": 61026,
+     "endtime": 61250
+    },
+    {
+     "written": "、",
+     "confidence": 0.87,
+     "starttime": 61250,
+     "endtime": 61442
+    },
+    {
+     "written": "ゆっくり",
+     "confidence": 0.67,
+     "starttime": 61442,
+     "endtime": 61858
+    },
+    {
+     "written": "は",
+     "confidence": 0.9,
+     "starttime": 61858,
+     "endtime": 62018
+    },
+    {
+     "written": "い",
+     "confidence": 1.0,
+     "starttime": 62018,
+     "endtime": 62146
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 62146,
+     "endtime": 62242
+    },
+    {
+     "written": "ください",
+     "confidence": 0.84,
+     "starttime": 62242,
+     "endtime": 62594
+    },
+    {
+     "written": "。",
+     "confidence": 0.83,
+     "starttime": 62594,
+     "endtime": 63042
+    },
+    {
+     "written": "カバー",
+     "confidence": 0.71,
+     "starttime": 63042,
+     "endtime": 63330
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 63330,
+     "endtime": 63458
+    },
+    {
+     "written": "開ける",
+     "confidence": 0.86,
+     "starttime": 63458,
+     "endtime": 63810
+    },
+    {
+     "written": "と",
+     "confidence": 0.53,
+     "starttime": 63810,
+     "endtime": 63906
+    },
+    {
+     "written": "、",
+     "confidence": 0.79,
+     "starttime": 63906,
+     "endtime": 64194
+    },
+    {
+     "written": "それで",
+     "confidence": 0.88,
+     "starttime": 64194,
+     "endtime": 64866
+    },
+    {
+     "written": "1",
+     "confidence": 0.71,
+     "starttime": 64866,
+     "endtime": 65090
+    },
+    {
+     "written": "回分",
+     "confidence": 1.0,
+     "starttime": 65090,
+     "endtime": 65410
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 65410,
+     "endtime": 65538
+    },
+    {
+     "written": "セット",
+     "confidence": 1.0,
+     "starttime": 65538,
+     "endtime": 65794
+    },
+    {
+     "written": "さ",
+     "confidence": 0.59,
+     "starttime": 65794,
+     "endtime": 65890
+    },
+    {
+     "written": "れ",
+     "confidence": 1.0,
+     "starttime": 65890,
+     "endtime": 66018
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 66018,
+     "endtime": 66082
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 66082,
+     "endtime": 66114
+    },
+    {
+     "written": "吸わ",
+     "confidence": 1.0,
+     "starttime": 67050,
+     "endtime": 67338
+    },
+    {
+     "written": "ず",
+     "confidence": 0.72,
+     "starttime": 67338,
+     "endtime": 67466
+    },
+    {
+     "written": "に",
+     "confidence": 0.54,
+     "starttime": 67466,
+     "endtime": 67722
+    },
+    {
+     "written": "カバー",
+     "confidence": 1.0,
+     "starttime": 67722,
+     "endtime": 68042
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 68042,
+     "endtime": 68202
+    },
+    {
+     "written": "閉め",
+     "confidence": 0.56,
+     "starttime": 68202,
+     "endtime": 68490
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 68490,
+     "endtime": 68650
+    },
+    {
+     "written": "しまっ",
+     "confidence": 1.0,
+     "starttime": 68650,
+     "endtime": 68938
+    },
+    {
+     "written": "たら",
+     "confidence": 1.0,
+     "starttime": 68938,
+     "endtime": 69610
+    },
+    {
+     "written": "どう",
+     "confidence": 1.0,
+     "starttime": 69610,
+     "endtime": 69834
+    },
+    {
+     "written": "なる",
+     "confidence": 1.0,
+     "starttime": 69834,
+     "endtime": 69994
+    },
+    {
+     "written": "ん",
+     "confidence": 0.92,
+     "starttime": 69994,
+     "endtime": 70122
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 70122,
+     "endtime": 70346
+    },
+    {
+     "written": "か",
+     "confidence": 1.0,
+     "starttime": 70346,
+     "endtime": 70442
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 70442,
+     "endtime": 70506
+    },
+    {
+     "written": "その",
+     "confidence": 0.78,
+     "starttime": 71254,
+     "endtime": 71510
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 71510,
+     "endtime": 71702
+    },
+    {
+     "written": "回分",
+     "confidence": 1.0,
+     "starttime": 71702,
+     "endtime": 71990
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 71990,
+     "endtime": 72118
+    },
+    {
+     "written": "無駄",
+     "confidence": 0.7,
+     "starttime": 72118,
+     "endtime": 72342
+    },
+    {
+     "written": "に",
+     "confidence": 0.82,
+     "starttime": 72342,
+     "endtime": 72502
+    },
+    {
+     "written": "なり",
+     "confidence": 1.0,
+     "starttime": 72502,
+     "endtime": 72662
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 72662,
+     "endtime": 72886
+    },
+    {
+     "written": "が",
+     "confidence": 0.56,
+     "starttime": 72886,
+     "endtime": 73014
+    },
+    {
+     "written": "、",
+     "confidence": 0.85,
+     "starttime": 73014,
+     "endtime": 73430
+    },
+    {
+     "written": "2",
+     "confidence": 1.0,
+     "starttime": 73430,
+     "endtime": 73526
+    },
+    {
+     "written": "回分",
+     "confidence": 1.0,
+     "starttime": 73526,
+     "endtime": 73974
+    },
+    {
+     "written": "吸っ",
+     "confidence": 0.93,
+     "starttime": 73974,
+     "endtime": 74134
+    },
+    {
+     "written": "て",
+     "confidence": 0.58,
+     "starttime": 74134,
+     "endtime": 74262
+    },
+    {
+     "written": "しまう",
+     "confidence": 1.0,
+     "starttime": 74262,
+     "endtime": 74518
+    },
+    {
+     "written": "こと",
+     "confidence": 1.0,
+     "starttime": 74518,
+     "endtime": 74678
+    },
+    {
+     "written": "は",
+     "confidence": 0.85,
+     "starttime": 74678,
+     "endtime": 74838
+    },
+    {
+     "written": "あり",
+     "confidence": 0.87,
+     "starttime": 74838,
+     "endtime": 74998
+    },
+    {
+     "written": "ませ",
+     "confidence": 1.0,
+     "starttime": 74998,
+     "endtime": 75158
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 75158,
+     "endtime": 75318
+    },
+    {
+     "written": "。",
+     "confidence": 0.94,
+     "starttime": 75318,
+     "endtime": 75510
+    },
+    {
+     "written": "残り",
+     "confidence": 1.0,
+     "starttime": 76158,
+     "endtime": 76542
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 76542,
+     "endtime": 76702
+    },
+    {
+     "written": "回数",
+     "confidence": 1.0,
+     "starttime": 76702,
+     "endtime": 77182
+    },
+    {
+     "written": "は",
+     "confidence": 0.56,
+     "starttime": 77182,
+     "endtime": 77662
+    },
+    {
+     "written": "カウンター",
+     "confidence": 1.0,
+     "starttime": 77662,
+     "endtime": 78142
+    },
+    {
+     "written": "で",
+     "confidence": 0.92,
+     "starttime": 78142,
+     "endtime": 78302
+    },
+    {
+     "written": "見",
+     "confidence": 1.0,
+     "starttime": 78302,
+     "endtime": 78430
+    },
+    {
+     "written": "られ",
+     "confidence": 1.0,
+     "starttime": 78430,
+     "endtime": 78654
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 78654,
+     "endtime": 78846
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 78846,
+     "endtime": 78878
+    },
+    {
+     "written": "息苦しい",
+     "confidence": 0.99,
+     "starttime": 79508,
+     "endtime": 80180
+    },
+    {
+     "written": "とき",
+     "confidence": 1.0,
+     "starttime": 80180,
+     "endtime": 80372
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 80372,
+     "endtime": 80468
+    },
+    {
+     "written": "ため",
+     "confidence": 0.59,
+     "starttime": 80468,
+     "endtime": 80788
+    },
+    {
+     "written": "に",
+     "confidence": 0.75,
+     "starttime": 80788,
+     "endtime": 80980
+    },
+    {
+     "written": "、",
+     "confidence": 0.56,
+     "starttime": 80980,
+     "endtime": 81172
+    },
+    {
+     "written": "サルブタ",
+     "confidence": 1.0,
+     "starttime": 81172,
+     "endtime": 81780
+    },
+    {
+     "written": "モール",
+     "confidence": 1.0,
+     "starttime": 81780,
+     "endtime": 82260
+    },
+    {
+     "written": "、",
+     "confidence": 0.76,
+     "starttime": 82260,
+     "endtime": 82420
+    },
+    {
+     "written": "サルタノール",
+     "confidence": 0.98,
+     "starttime": 82420,
+     "endtime": 83636
+    },
+    {
+     "written": "という",
+     "confidence": 0.95,
+     "starttime": 83636,
+     "endtime": 84020
+    },
+    {
+     "written": "吸入",
+     "confidence": 1.0,
+     "starttime": 84020,
+     "endtime": 84372
+    },
+    {
+     "written": "も",
+     "confidence": 1.0,
+     "starttime": 84372,
+     "endtime": 84532
+    },
+    {
+     "written": "出し",
+     "confidence": 1.0,
+     "starttime": 84532,
+     "endtime": 84788
+    },
+    {
+     "written": "ます",
+     "confidence": 0.58,
+     "starttime": 84788,
+     "endtime": 84948
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 84948,
+     "endtime": 84980
+    },
+    {
+     "written": "苦しい",
+     "confidence": 0.81,
+     "starttime": 85384,
+     "endtime": 85800
+    },
+    {
+     "written": "とき",
+     "confidence": 1.0,
+     "starttime": 85800,
+     "endtime": 85960
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 85960,
+     "endtime": 86088
+    },
+    {
+     "written": "2",
+     "confidence": 0.52,
+     "starttime": 86088,
+     "endtime": 86280
+    },
+    {
+     "written": "吸入",
+     "confidence": 1.0,
+     "starttime": 86280,
+     "endtime": 86760
+    },
+    {
+     "written": "、",
+     "confidence": 0.53,
+     "starttime": 86760,
+     "endtime": 86920
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 86920,
+     "endtime": 87112
+    },
+    {
+     "written": "日",
+     "confidence": 0.59,
+     "starttime": 87112,
+     "endtime": 87368
+    },
+    {
+     "written": "4",
+     "confidence": 1.0,
+     "starttime": 87368,
+     "endtime": 87528
+    },
+    {
+     "written": "回",
+     "confidence": 0.8,
+     "starttime": 87528,
+     "endtime": 87720
+    },
+    {
+     "written": "まで",
+     "confidence": 1.0,
+     "starttime": 87720,
+     "endtime": 87944
+    },
+    {
+     "written": "です",
+     "confidence": 1.0,
+     "starttime": 87944,
+     "endtime": 88136
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 88136,
+     "endtime": 88392
+    },
+    {
+     "written": "負担",
+     "confidence": 0.66,
+     "starttime": 88392,
+     "endtime": 88712
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 88712,
+     "endtime": 88872
+    },
+    {
+     "written": "切れ",
+     "confidence": 1.0,
+     "starttime": 88872,
+     "endtime": 89064
+    },
+    {
+     "written": "にくい",
+     "confidence": 0.53,
+     "starttime": 89064,
+     "endtime": 89416
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 89416,
+     "endtime": 89512
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 89512,
+     "endtime": 89640
+    },
+    {
+     "written": "こと",
+     "confidence": 1.0,
+     "starttime": 89640,
+     "endtime": 89800
+    },
+    {
+     "written": "な",
+     "confidence": 0.61,
+     "starttime": 89800,
+     "endtime": 89896
+    },
+    {
+     "written": "ので",
+     "confidence": 0.56,
+     "starttime": 89896,
+     "endtime": 90152
+    },
+    {
+     "written": "、",
+     "confidence": 0.87,
+     "starttime": 90152,
+     "endtime": 90472
+    },
+    {
+     "written": "カルボシステイン",
+     "confidence": 1.0,
+     "starttime": 90472,
+     "endtime": 91304
+    },
+    {
+     "written": "を",
+     "confidence": 0.74,
+     "starttime": 91304,
+     "endtime": 91464
+    },
+    {
+     "written": "500",
+     "confidence": 0.68,
+     "starttime": 91464,
+     "endtime": 91784
+    },
+    {
+     "written": "mg",
+     "confidence": 1.0,
+     "starttime": 91784,
+     "endtime": 92424
+    },
+    {
+     "written": "、",
+     "confidence": 0.52,
+     "starttime": 92424,
+     "endtime": 92584
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 92584,
+     "endtime": 92840
+    },
+    {
+     "written": "日",
+     "confidence": 1.0,
+     "starttime": 92840,
+     "endtime": 93064
+    },
+    {
+     "written": "3",
+     "confidence": 0.95,
+     "starttime": 93064,
+     "endtime": 93256
+    },
+    {
+     "written": "回",
+     "confidence": 0.83,
+     "starttime": 93256,
+     "endtime": 93416
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 93416,
+     "endtime": 93416
+    },
+    {
+     "written": "毎食",
+     "confidence": 0.75,
+     "starttime": 93930,
+     "endtime": 94314
+    },
+    {
+     "written": "後",
+     "confidence": 0.87,
+     "starttime": 94314,
+     "endtime": 94442
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 94442,
+     "endtime": 94602
+    },
+    {
+     "written": "飲ん",
+     "confidence": 1.0,
+     "starttime": 94602,
+     "endtime": 94730
+    },
+    {
+     "written": "で",
+     "confidence": 0.91,
+     "starttime": 94730,
+     "endtime": 94858
+    },
+    {
+     "written": "ください",
+     "confidence": 1.0,
+     "starttime": 94858,
+     "endtime": 95242
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 95242,
+     "endtime": 95274
+    },
+    {
+     "written": "吸入",
+     "confidence": 1.0,
+     "starttime": 96150,
+     "endtime": 96534
+    },
+    {
+     "written": "の",
+     "confidence": 0.68,
+     "starttime": 96534,
+     "endtime": 96726
+    },
+    {
+     "written": "後",
+     "confidence": 0.89,
+     "starttime": 96726,
+     "endtime": 97078
+    },
+    {
+     "written": "に",
+     "confidence": 0.45,
+     "starttime": 97078,
+     "endtime": 97718
+    },
+    {
+     "written": "何",
+     "confidence": 0.54,
+     "starttime": 97718,
+     "endtime": 97974
+    },
+    {
+     "written": "か",
+     "confidence": 0.67,
+     "starttime": 97974,
+     "endtime": 98230
+    },
+    {
+     "written": "気",
+     "confidence": 0.86,
+     "starttime": 98230,
+     "endtime": 98358
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 98358,
+     "endtime": 98518
+    },
+    {
+     "written": "つける",
+     "confidence": 1.0,
+     "starttime": 98518,
+     "endtime": 98838
+    },
+    {
+     "written": "こと",
+     "confidence": 1.0,
+     "starttime": 98838,
+     "endtime": 99030
+    },
+    {
+     "written": "は",
+     "confidence": 0.95,
+     "starttime": 99030,
+     "endtime": 99190
+    },
+    {
+     "written": "あり",
+     "confidence": 0.84,
+     "starttime": 99190,
+     "endtime": 99382
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 99382,
+     "endtime": 99606
+    },
+    {
+     "written": "か",
+     "confidence": 0.62,
+     "starttime": 99606,
+     "endtime": 99766
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 99766,
+     "endtime": 99830
+    },
+    {
+     "written": "アノーロ",
+     "confidence": 1.0,
+     "starttime": 100522,
+     "endtime": 100938
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 100938,
+     "endtime": 101066
+    },
+    {
+     "written": "後",
+     "confidence": 0.6,
+     "starttime": 101066,
+     "endtime": 101354
+    },
+    {
+     "written": "は",
+     "confidence": 0.65,
+     "starttime": 101354,
+     "endtime": 101674
+    },
+    {
+     "written": "う",
+     "confidence": 0.98,
+     "starttime": 101674,
+     "endtime": 101802
+    },
+    {
+     "written": "がい",
+     "confidence": 0.76,
+     "starttime": 101802,
+     "endtime": 101994
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 101994,
+     "endtime": 102090
+    },
+    {
+     "written": "し",
+     "confidence": 0.65,
+     "starttime": 102090,
+     "endtime": 102186
+    },
+    {
+     "written": "て",
+     "confidence": 1.0,
+     "starttime": 102186,
+     "endtime": 102282
+    },
+    {
+     "written": "おく",
+     "confidence": 0.72,
+     "starttime": 102282,
+     "endtime": 102570
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 102570,
+     "endtime": 102666
+    },
+    {
+     "written": "、",
+     "confidence": 0.91,
+     "starttime": 102666,
+     "endtime": 102922
+    },
+    {
+     "written": "喉",
+     "confidence": 0.54,
+     "starttime": 102922,
+     "endtime": 103178
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 103178,
+     "endtime": 103306
+    },
+    {
+     "written": "違和感",
+     "confidence": 1.0,
+     "starttime": 103306,
+     "endtime": 103722
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 103722,
+     "endtime": 103850
+    },
+    {
+     "written": "少なく",
+     "confidence": 0.66,
+     "starttime": 103850,
+     "endtime": 104202
+    },
+    {
+     "written": "なり",
+     "confidence": 0.58,
+     "starttime": 104202,
+     "endtime": 104458
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 104458,
+     "endtime": 104650
+    },
+    {
+     "written": "。",
+     "confidence": 0.99,
+     "starttime": 104650,
+     "endtime": 105226
+    },
+    {
+     "written": "COPD",
+     "confidence": 1.0,
+     "starttime": 105226,
+     "endtime": 105962
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 105962,
+     "endtime": 106090
+    },
+    {
+     "written": "方",
+     "confidence": 0.64,
+     "starttime": 106090,
+     "endtime": 106378
+    },
+    {
+     "written": "は",
+     "confidence": 0.49,
+     "starttime": 106378,
+     "endtime": 106794
+    },
+    {
+     "written": "肺炎",
+     "confidence": 0.49,
+     "starttime": 106794,
+     "endtime": 107178
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 107178,
+     "endtime": 107274
+    },
+    {
+     "written": "なる",
+     "confidence": 0.68,
+     "starttime": 107274,
+     "endtime": 107466
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 107466,
+     "endtime": 107626
+    },
+    {
+     "written": "重く",
+     "confidence": 0.91,
+     "starttime": 107626,
+     "endtime": 107946
+    },
+    {
+     "written": "なり",
+     "confidence": 0.7,
+     "starttime": 107946,
+     "endtime": 108170
+    },
+    {
+     "written": "やすい",
+     "confidence": 1.0,
+     "starttime": 108170,
+     "endtime": 108426
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 108426,
+     "endtime": 108586
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 108586,
+     "endtime": 108618
+    },
+    {
+     "written": "肺炎",
+     "confidence": 1.0,
+     "starttime": 109162,
+     "endtime": 109610
+    },
+    {
+     "written": "球菌",
+     "confidence": 1.0,
+     "starttime": 109610,
+     "endtime": 109994
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 109994,
+     "endtime": 110090
+    },
+    {
+     "written": "予防",
+     "confidence": 0.6,
+     "starttime": 110090,
+     "endtime": 110474
+    },
+    {
+     "written": "接種",
+     "confidence": 1.0,
+     "starttime": 110474,
+     "endtime": 110698
+    },
+    {
+     "written": "も",
+     "confidence": 0.57,
+     "starttime": 110698,
+     "endtime": 110858
+    },
+    {
+     "written": "受け",
+     "confidence": 0.53,
+     "starttime": 110858,
+     "endtime": 111018
+    },
+    {
+     "written": "て",
+     "confidence": 0.5,
+     "starttime": 111018,
+     "endtime": 111146
+    },
+    {
+     "written": "おき",
+     "confidence": 0.83,
+     "starttime": 111146,
+     "endtime": 111370
+    },
+    {
+     "written": "ましょ",
+     "confidence": 1.0,
+     "starttime": 111370,
+     "endtime": 111530
+    },
+    {
+     "written": "う",
+     "confidence": 1.0,
+     "starttime": 111530,
+     "endtime": 111690
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 111690,
+     "endtime": 112170
+    },
+    {
+     "written": "それから",
+     "confidence": 0.93,
+     "starttime": 112170,
+     "endtime": 112554
+    },
+    {
+     "written": "、",
+     "confidence": 0.53,
+     "starttime": 112554,
+     "endtime": 112970
+    },
+    {
+     "written": "毎日",
+     "confidence": 1.0,
+     "starttime": 112970,
+     "endtime": 113418
+    },
+    {
+     "written": "20",
+     "confidence": 1.0,
+     "starttime": 113418,
+     "endtime": 113738
+    },
+    {
+     "written": "分",
+     "confidence": 1.0,
+     "starttime": 113738,
+     "endtime": 113930
+    },
+    {
+     "written": "くらい",
+     "confidence": 1.0,
+     "starttime": 113930,
+     "endtime": 114186
+    },
+    {
+     "written": "歩く",
+     "confidence": 1.0,
+     "starttime": 114186,
+     "endtime": 114506
+    },
+    {
+     "written": "こと",
+     "confidence": 1.0,
+     "starttime": 114506,
+     "endtime": 114698
+    },
+    {
+     "written": "も",
+     "confidence": 0.71,
+     "starttime": 114698,
+     "endtime": 114826
+    },
+    {
+     "written": "息切れ",
+     "confidence": 0.94,
+     "starttime": 115234,
+     "endtime": 115682
+    },
+    {
+     "written": "を",
+     "confidence": 1.0,
+     "starttime": 115682,
+     "endtime": 115810
+    },
+    {
+     "written": "軽く",
+     "confidence": 1.0,
+     "starttime": 115810,
+     "endtime": 116098
+    },
+    {
+     "written": "する",
+     "confidence": 0.87,
+     "starttime": 116098,
+     "endtime": 116258
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 116258,
+     "endtime": 116354
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 116354,
+     "endtime": 116514
+    },
+    {
+     "written": "役立ち",
+     "confidence": 1.0,
+     "starttime": 116514,
+     "endtime": 116994
+    },
+    {
+     "written": "ます",
+     "confidence": 1.0,
+     "starttime": 116994,
+     "endtime": 117218
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 117218,
+     "endtime": 117250
+    },
+    {
+     "written": "協和",
+     "confidence": 1.0,
+     "starttime": 117908,
+     "endtime": 118324
+    },
+    {
+     "written": "さん",
+     "confidence": 0.57,
+     "starttime": 118324,
+     "endtime": 118612
+    },
+    {
+     "written": "、",
+     "confidence": 0.4,
+     "starttime": 118612,
+     "endtime": 119124
+    },
+    {
+     "written": "粗法",
+     "confidence": 1.0,
+     "starttime": 119124,
+     "endtime": 119444
+    },
+    {
+     "written": "和戸",
+     "confidence": 0.85,
+     "starttime": 119444,
+     "endtime": 119732
+    },
+    {
+     "written": "が",
+     "confidence": 0.98,
+     "starttime": 119732,
+     "endtime": 120020
+    },
+    {
+     "written": "95",
+     "confidence": 1.0,
+     "starttime": 120020,
+     "endtime": 120628
+    },
+    {
+     "written": "%",
+     "confidence": 1.0,
+     "starttime": 120628,
+     "endtime": 121044
+    },
+    {
+     "written": "な",
+     "confidence": 1.0,
+     "starttime": 121044,
+     "endtime": 121172
+    },
+    {
+     "written": "ので",
+     "confidence": 1.0,
+     "starttime": 121172,
+     "endtime": 121428
+    },
+    {
+     "written": "、",
+     "confidence": 0.82,
+     "starttime": 121428,
+     "endtime": 121812
+    },
+    {
+     "written": "在宅",
+     "confidence": 0.57,
+     "starttime": 121812,
+     "endtime": 122260
+    },
+    {
+     "written": "酸素",
+     "confidence": 0.92,
+     "starttime": 122260,
+     "endtime": 122548
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 122548,
+     "endtime": 122708
+    },
+    {
+     "written": "まだ",
+     "confidence": 1.0,
+     "starttime": 122708,
+     "endtime": 122964
+    },
+    {
+     "written": "必要",
+     "confidence": 0.8,
+     "starttime": 122964,
+     "endtime": 123316
+    },
+    {
+     "written": "あり",
+     "confidence": 1.0,
+     "starttime": 123316,
+     "endtime": 123444
+    },
+    {
+     "written": "ませ",
+     "confidence": 1.0,
+     "starttime": 123444,
+     "endtime": 123540
+    },
+    {
+     "written": "ん",
+     "confidence": 1.0,
+     "starttime": 123540,
+     "endtime": 123668
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 123668,
+     "endtime": 123700
+    },
+    {
+     "written": "次",
+     "confidence": 0.8,
+     "starttime": 124326,
+     "endtime": 124582
+    },
+    {
+     "written": "は",
+     "confidence": 1.0,
+     "starttime": 124582,
+     "endtime": 124806
+    },
+    {
+     "written": "いつ",
+     "confidence": 1.0,
+     "starttime": 124806,
+     "endtime": 125062
+    },
+    {
+     "written": "来れ",
+     "confidence": 0.72,
+     "starttime": 125062,
+     "endtime": 125254
+    },
+    {
+     "written": "ば",
+     "confidence": 0.52,
+     "starttime": 125254,
+     "endtime": 125414
+    },
+    {
+     "written": "いい",
+     "confidence": 1.0,
+     "starttime": 125414,
+     "endtime": 125542
+    },
+    {
+     "written": "です",
+     "confidence": 0.56,
+     "starttime": 125542,
+     "endtime": 125798
+    },
+    {
+     "written": "か",
+     "confidence": 0.5,
+     "starttime": 125798,
+     "endtime": 126022
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 126022,
+     "endtime": 126022
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 126836,
+     "endtime": 126996
+    },
+    {
+     "written": "ヶ月",
+     "confidence": 0.55,
+     "starttime": 126996,
+     "endtime": 127348
+    },
+    {
+     "written": "後",
+     "confidence": 1.0,
+     "starttime": 127348,
+     "endtime": 127540
+    },
+    {
+     "written": "の",
+     "confidence": 1.0,
+     "starttime": 127540,
+     "endtime": 127924
+    },
+    {
+     "written": "1",
+     "confidence": 1.0,
+     "starttime": 127924,
+     "endtime": 128148
+    },
+    {
+     "written": "月",
+     "confidence": 1.0,
+     "starttime": 128148,
+     "endtime": 128372
+    },
+    {
+     "written": "13",
+     "confidence": 1.0,
+     "starttime": 128372,
+     "endtime": 128724
+    },
+    {
+     "written": "日",
+     "confidence": 0.85,
+     "starttime": 128724,
+     "endtime": 128884
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 128884,
+     "endtime": 129044
+    },
+    {
+     "written": "来",
+     "confidence": 1.0,
+     "starttime": 129044,
+     "endtime": 129140
+    },
+    {
+     "written": "て",
+     "confidence": 0.5,
+     "starttime": 129140,
+     "endtime": 129268
+    },
+    {
+     "written": "ください",
+     "confidence": 0.63,
+     "starttime": 129268,
+     "endtime": 129620
+    },
+    {
+     "written": "。",
+     "confidence": 0.91,
+     "starttime": 129620,
+     "endtime": 130132
+    },
+    {
+     "written": "吸入",
+     "confidence": 1.0,
+     "starttime": 130132,
+     "endtime": 130484
+    },
+    {
+     "written": "が",
+     "confidence": 1.0,
+     "starttime": 130484,
+     "endtime": 130612
+    },
+    {
+     "written": "うまく",
+     "confidence": 0.96,
+     "starttime": 130612,
+     "endtime": 130900
+    },
+    {
+     "written": "でき",
+     "confidence": 1.0,
+     "starttime": 130900,
+     "endtime": 131060
+    },
+    {
+     "written": "て",
+     "confidence": 0.55,
+     "starttime": 131060,
+     "endtime": 131156
+    },
+    {
+     "written": "いる",
+     "confidence": 0.88,
+     "starttime": 131156,
+     "endtime": 131380
+    },
+    {
+     "written": "か",
+     "confidence": 0.55,
+     "starttime": 131380,
+     "endtime": 131508
+    },
+    {
+     "written": "、",
+     "confidence": 1.0,
+     "starttime": 131508,
+     "endtime": 131508
+    },
+    {
+     "written": "もう一度",
+     "confidence": 0.91,
+     "starttime": 131902,
+     "endtime": 132382
+    },
+    {
+     "written": "確認",
+     "confidence": 1.0,
+     "starttime": 132382,
+     "endtime": 132702
+    },
+    {
+     "written": "し",
+     "confidence": 0.63,
+     "starttime": 132702,
+     "endtime": 132862
+    },
+    {
+     "written": "ます",
+     "confidence": 0.76,
+     "starttime": 132862,
+     "endtime": 133054
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 133054,
+     "endtime": 133118
+    },
+    {
+     "written": "わかり",
+     "confidence": 1.0,
+     "starttime": 134514,
+     "endtime": 134866
+    },
+    {
+     "written": "まし",
+     "confidence": 0.64,
+     "starttime": 134866,
+     "endtime": 135090
+    },
+    {
+     "written": "た",
+     "confidence": 0.95,
+     "starttime": 135090,
+     "endtime": 135218
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 135218,
+     "endtime": 135250
+    },
+    {
+     "written": "正月",
+     "confidence": 0.98,
+     "starttime": 136250,
+     "endtime": 136698
+    },
+    {
+     "written": "に",
+     "confidence": 1.0,
+     "starttime": 136698,
+     "endtime": 136890
+    },
+    {
+     "written": "孫",
+     "confidence": 1.0,
+     "starttime": 136890,
+     "endtime": 137178
+    },
+    {
+     "written": "たち",
+     "confidence": 1.0,
+     "starttime": 137178,
+     "endtime": 137370
+    },
+    {
+     "written": "が",
+     "confidence": 0.67,
+     "starttime": 137370,
+     "endtime": 137562
+    },
+    {
+     "written": "来る",
+     "confidence": 1.0,
+     "starttime": 137562,
+     "endtime": 137786
+    },
+    {
+     "written": "ので",
+     "confidence": 0.81,
+     "starttime": 137786,
+     "endtime": 138106
+    },
+    {
+     "written": "、",
+     "confidence": 0.77,
+     "starttime": 138106,
+     "endtime": 138682
+    },
+    {
+     "written": "それ",
+     "confidence": 0.78,
+     "starttime": 138682,
+     "endtime": 138938
+    },
+    {
+     "written": "まで",
+     "confidence": 1.0,
+     "starttime": 138938,
+     "endtime": 139130
+    },
+    {
+     "written": "に",
+     "confidence": 0.51,
+     "starttime": 139130,
+     "endtime": 139322
+    },
+    {
+     "written": "少し",
+     "confidence": 0.62,
+     "starttime": 139322,
+     "endtime": 139738
+    },
+    {
+     "written": "楽",
+     "confidence": 1.0,
+     "starttime": 139738,
+     "endtime": 139994
+    },
+    {
+     "written": "に",
+     "confidence": 0.7,
+     "starttime": 139994,
+     "endtime": 140122
+    },
+    {
+     "written": "なる",
+     "confidence": 0.5,
+     "starttime": 140122,
+     "endtime": 140378
+    },
+    {
+     "written": "と",
+     "confidence": 1.0,
+     "starttime": 140378,
+     "endtime": 140538
+    },
+    {
+     "written": "いい",
+     "confidence": 0.73,
+     "starttime": 140538,
+     "endtime": 140762
+    },
+    {
+     "written": "です",
+     "confidence": 0.96,
+     "starttime": 140762,
+     "endtime": 140954
+    },
+    {
+     "written": "。",
+     "confidence": 1.0,
+     "starttime": 140954,
+     "endtime": 141050
+    }
+   ],
+   "confidence": 0.98676676,
+   "starttime": 790,
+   "endtime": 141050,
+   "tags": [],
+   "rulename": "",
+   "text": "こんにちは。外は風が冷たかったでしょう。A、マフラーを二重に巻いてきましたよ。駅からはバスに乗ったので、だいぶ楽でした。では、先日の呼吸機能検査の結果です。1秒率が55%で、COPD、慢性閉塞性は胃疾患の中等症です。胸部CTでも、肺気腫という肺が壊れて、空気が溜まる変化がありました。タバコは、10年前に辞めたんですがね。やめていただいたのは本当に良かったです。今使っているスピリーバ、チオトロピウムを今日から二つの成分が入ったアノーロエリプタに変えます。濃度は1日1回、朝に1吸入です。気管支を広げる成分が二つ入っています。使い方をやってみますね。カバーを下までカチッと開けて、息を吐き切ってから吸う口をくわえて深く吸い込みます。そのまま3秒から4秒息を止めて、ゆっくりはいてください。カバーを開けると、それで1回分がセットされます。吸わずにカバーを閉めてしまったらどうなるんですか。その1回分は無駄になりますが、2回分吸ってしまうことはありません。残りの回数はカウンターで見られます。息苦しいときのために、サルブタモール、サルタノールという吸入も出します。苦しいときに2吸入、1日4回までです。負担が切れにくいとのことなので、カルボシステインを500mg、1日3回。毎食後に飲んでください。吸入の後に何か気をつけることはありますか。アノーロの後はうがいをしておくと、喉の違和感が少なくなります。COPDの方は肺炎になると重くなりやすいので、肺炎球菌の予防接種も受けておきましょう。それから、毎日20分くらい歩くことも息切れを軽くするのに役立ちます。協和さん、粗法和戸が95%なので、在宅酸素はまだ必要ありません。次はいつ来ればいいですか。1ヶ月後の1月13日に来てください。吸入がうまくできているか、もう一度確認します。わかりました。正月に孫たちが来るので、それまでに少し楽になるといいです。"
+  }
+ ],
+ "utteranceid": "20261211/11/01a262e1b50e0a3017ac94c4_20261211_111448",
+ "text": "こんにちは。外は風が冷たかったでしょう。A、マフラーを二重に巻いてきましたよ。駅からはバスに乗ったので、だいぶ楽でした。では、先日の呼吸機能検査の結果です。1秒率が55%で、COPD、慢性閉塞性は胃疾患の中等症です。胸部CTでも、肺気腫という肺が壊れて、空気が溜まる変化がありました。タバコは、10年前に辞めたんですがね。やめていただいたのは本当に良かったです。今使っているスピリーバ、チオトロピウムを今日から二つの成分が入ったアノーロエリプタに変えます。濃度は1日1回、朝に1吸入です。気管支を広げる成分が二つ入っています。使い方をやってみますね。カバーを下までカチッと開けて、息を吐き切ってから吸う口をくわえて深く吸い込みます。そのまま3秒から4秒息を止めて、ゆっくりはいてください。カバーを開けると、それで1回分がセットされます。吸わずにカバーを閉めてしまったらどうなるんですか。その1回分は無駄になりますが、2回分吸ってしまうことはありません。残りの回数はカウンターで見られます。息苦しいときのために、サルブタモール、サルタノールという吸入も出します。苦しいときに2吸入、1日4回までです。負担が切れにくいとのことなので、カルボシステインを500mg、1日3回。毎食後に飲んでください。吸入の後に何か気をつけることはありますか。アノーロの後はうがいをしておくと、喉の違和感が少なくなります。COPDの方は肺炎になると重くなりやすいので、肺炎球菌の予防接種も受けておきましょう。それから、毎日20分くらい歩くことも息切れを軽くするのに役立ちます。協和さん、粗法和戸が95%なので、在宅酸素はまだ必要ありません。次はいつ来ればいいですか。1ヶ月後の1月13日に来てください。吸入がうまくできているか、もう一度確認します。わかりました。正月に孫たちが来るので、それまでに少し楽になるといいです。",
+ "code": "",
+ "message": "",
+ "_elapsed": 27.76
+}

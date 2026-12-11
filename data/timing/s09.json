@@ -1,0 +1,125 @@
+{
+ "voices": {
+  "doctor": "Schedar",
+  "patient": "Sulafat",
+  "family": "Vindemiatrix",
+  "rate": {
+   "doctor": 1.1,
+   "patient": 0.9,
+   "family": 1.0
+  }
+ },
+ "duration": 141.147,
+ "lines": [
+  {
+   "line": 0,
+   "start": 0.5,
+   "end": 3.247
+  },
+  {
+   "line": 1,
+   "start": 3.843,
+   "end": 7.584
+  },
+  {
+   "line": 2,
+   "start": 8.076,
+   "end": 11.392
+  },
+  {
+   "line": 3,
+   "start": 11.842,
+   "end": 21.224
+  },
+  {
+   "line": 4,
+   "start": 21.603,
+   "end": 27.702
+  },
+  {
+   "line": 5,
+   "start": 28.089,
+   "end": 32.929
+  },
+  {
+   "line": 6,
+   "start": 33.182,
+   "end": 43.011
+  },
+  {
+   "line": 7,
+   "start": 43.807,
+   "end": 50.046
+  },
+  {
+   "line": 8,
+   "start": 50.666,
+   "end": 57.877
+  },
+  {
+   "line": 9,
+   "start": 58.401,
+   "end": 65.983
+  },
+  {
+   "line": 10,
+   "start": 66.593,
+   "end": 70.234
+  },
+  {
+   "line": 11,
+   "start": 70.89,
+   "end": 78.589
+  },
+  {
+   "line": 12,
+   "start": 79.259,
+   "end": 87.922
+  },
+  {
+   "line": 13,
+   "start": 88.275,
+   "end": 94.965
+  },
+  {
+   "line": 14,
+   "start": 95.651,
+   "end": 99.621
+  },
+  {
+   "line": 15,
+   "start": 100.201,
+   "end": 104.417
+  },
+  {
+   "line": 16,
+   "start": 104.813,
+   "end": 111.481
+  },
+  {
+   "line": 17,
+   "start": 111.773,
+   "end": 116.964
+  },
+  {
+   "line": 18,
+   "start": 117.526,
+   "end": 123.502
+  },
+  {
+   "line": 19,
+   "start": 123.886,
+   "end": 125.752
+  },
+  {
+   "line": 20,
+   "start": 126.491,
+   "end": 132.822
+  },
+  {
+   "line": 21,
+   "start": 133.355,
+   "end": 140.782
+  }
+ ]
+}

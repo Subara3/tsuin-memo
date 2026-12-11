@@ -1,0 +1,120 @@
+{
+ "voices": {
+  "doctor": "Umbriel",
+  "patient": "Callirrhoe",
+  "family": "Erinome",
+  "rate": {
+   "doctor": 1.1,
+   "patient": 0.85,
+   "family": 1.0
+  }
+ },
+ "duration": 123.82,
+ "lines": [
+  {
+   "line": 0,
+   "start": 0.5,
+   "end": 4.946
+  },
+  {
+   "line": 1,
+   "start": 5.22,
+   "end": 8.843
+  },
+  {
+   "line": 2,
+   "start": 9.29,
+   "end": 12.851
+  },
+  {
+   "line": 3,
+   "start": 13.296,
+   "end": 21.818
+  },
+  {
+   "line": 4,
+   "start": 22.483,
+   "end": 31.259
+  },
+  {
+   "line": 5,
+   "start": 31.547,
+   "end": 38.234
+  },
+  {
+   "line": 6,
+   "start": 38.512,
+   "end": 44.343
+  },
+  {
+   "line": 7,
+   "start": 45.028,
+   "end": 50.566
+  },
+  {
+   "line": 8,
+   "start": 50.966,
+   "end": 56.387
+  },
+  {
+   "line": 9,
+   "start": 57.128,
+   "end": 64.067
+  },
+  {
+   "line": 10,
+   "start": 64.794,
+   "end": 69.817
+  },
+  {
+   "line": 11,
+   "start": 70.089,
+   "end": 75.946
+  },
+  {
+   "line": 12,
+   "start": 76.23,
+   "end": 79.563
+  },
+  {
+   "line": 13,
+   "start": 80.12,
+   "end": 87.585
+  },
+  {
+   "line": 14,
+   "start": 88.249,
+   "end": 95.355
+  },
+  {
+   "line": 15,
+   "start": 95.739,
+   "end": 98.028
+  },
+  {
+   "line": 16,
+   "start": 98.639,
+   "end": 107.488
+  },
+  {
+   "line": 17,
+   "start": 107.858,
+   "end": 112.394
+  },
+  {
+   "line": 18,
+   "start": 112.939,
+   "end": 115.524
+  },
+  {
+   "line": 19,
+   "start": 116.091,
+   "end": 118.623
+  },
+  {
+   "line": 20,
+   "start": 119.082,
+   "end": 123.225
+  }
+ ]
+}

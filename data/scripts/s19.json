@@ -1,0 +1,279 @@
+{
+ "id": "s19",
+ "department": "一般内科",
+ "topic": "甲状腺機能低下症。採血の結果と薬の調整",
+ "lines": [
+  {
+   "speaker": "doctor",
+   "kind": "smalltalk",
+   "text": "こんにちは。もうすっかり冬ですね。お変わりありませんでしたか。",
+   "tts_text": "こんにちは。もうすっかり冬ですね。お変わりありませんでしたか。"
+  },
+  {
+   "speaker": "patient",
+   "kind": "smalltalk",
+   "text": "相変わらず寒がりで、こたつから出られないんですよ。",
+   "tts_text": "相変わらず寒がりで、こたつから出られないんですよ。"
+  },
+  {
+   "speaker": "family",
+   "kind": "smalltalk",
+   "text": "母は毎日こたつでみかんを5つも食べてるんです。",
+   "tts_text": "母は毎日こたつでみかんを5つも食べてるんです。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "では採血の結果です。TSHが8.6で、まだ基準より高めです。FT4は基準の下のほうでした。",
+   "tts_text": "では採血の結果です。ティーエスエイチが8.6で、まだ基準より高めです。エフティーフォーは基準の下のほうでした。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "甲状腺機能低下症の薬が、まだ少し足りていないということです。原因は前にお話しした橋本病ですね。",
+   "tts_text": "こうじょうせんきのうていかしょうの薬が、まだ少し足りていないということです。原因は前にお話しした、はしもとびょうですね。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "今飲んでいるレボチロキシン、チラーヂンを、50マイクログラムから75マイクログラムに増やします。",
+   "tts_text": "今飲んでいるレボチロキシン、チラーヂンを、50マイクログラムから75マイクログラムに増やします。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "25マイクログラムの錠剤を1回3錠、1日1回、朝食前に飲んでください。",
+   "tts_text": "25マイクログラムの錠剤を1回3錠、1日1回、朝食前に飲んでください。"
+  },
+  {
+   "speaker": "family",
+   "kind": "medical",
+   "text": "朝ごはんの前なんですね。今までは食後に飲ませていたかもしれません。",
+   "tts_text": "朝ごはんの前なんですね。今までは食後に飲ませていたかもしれません。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "そうなんです。食後だと吸収が落ちるので、それも効きが弱かった理由かもしれません。",
+   "tts_text": "そうなんです。食後だと、きゅうしゅうが落ちるので、それも効きが弱かった理由かもしれません。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "それから、貧血で飲んでいるクエン酸第一鉄、フェロミアは、チラーヂンの吸収を邪魔します。",
+   "tts_text": "それから、ひんけつで飲んでいるクエンさんだいいちてつ、フェロミアは、チラーヂンのきゅうしゅうを邪魔します。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "フェロミアは1回50ミリグラム、夕食後に移して、4時間以上あけてください。",
+   "tts_text": "フェロミアは1回50ミリグラム、夕食後に移して、4時間以上あけてください。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "胃薬のランソプラゾールも吸収を下げることがあるので、こちらも夕食後に回しましょう。",
+   "tts_text": "胃薬のランソプラゾールも、きゅうしゅうを下げることがあるので、こちらも夕食後に回しましょう。"
+  },
+  {
+   "speaker": "patient",
+   "kind": "medical",
+   "text": "薬を増やして、動悸がしたりはしませんか。",
+   "tts_text": "薬を増やして、どうきがしたりはしませんか。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "前回の心電図では心房細動などはありませんでしたが、もし胸がドキドキしたり、手が震えたりしたら、すぐ教えてください。",
+   "tts_text": "前回の心電図では、しんぼうさいどうなどはありませんでしたが、もし胸がドキドキしたり、手が震えたりしたら、すぐ教えてください。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "それと、昆布やひじきなど、ヨウ素の多い海藻を毎日たくさん食べるのは控えめにしてください。",
+   "tts_text": "それと、こんぶやひじきなど、ヨウそ、の多い海藻を毎日たくさん食べるのは控えめにしてください。"
+  },
+  {
+   "speaker": "family",
+   "kind": "medical",
+   "text": "次の採血はいつになりますか。",
+   "tts_text": "次の採血はいつになりますか。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "薬を変えてから安定するまで時間がかかるので、6週間後に採血でTSHをもう一度見ます。1月22日あたりでどうでしょう。",
+   "tts_text": "薬を変えてから安定するまで時間がかかるので、6週間後に採血でティーエスエイチをもう一度見ます。1月22日あたりでどうでしょう。"
+  },
+  {
+   "speaker": "family",
+   "kind": "medical",
+   "text": "大丈夫です。採血の日は朝の薬は飲んできていいですか。",
+   "tts_text": "大丈夫です。採血の日は朝の薬は飲んできていいですか。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "medical",
+   "text": "はい、いつもどおり飲んできて構いません。",
+   "tts_text": "はい、いつもどおり飲んできて構いません。"
+  },
+  {
+   "speaker": "doctor",
+   "kind": "smalltalk",
+   "text": "年末年始はご家族で集まられるんですか。",
+   "tts_text": "年末年始はご家族で集まられるんですか。"
+  },
+  {
+   "speaker": "patient",
+   "kind": "smalltalk",
+   "text": "ええ、ひ孫が初めて来るんです。それが楽しみで。",
+   "tts_text": "ええ、ひまごが初めて来るんです。それが楽しみで。"
+  }
+ ],
+ "terms": [
+  {
+   "surface": "採血",
+   "category": "test",
+   "line": 3
+  },
+  {
+   "surface": "TSH",
+   "category": "test",
+   "line": 3
+  },
+  {
+   "surface": "FT4",
+   "category": "test",
+   "line": 3
+  },
+  {
+   "surface": "甲状腺機能低下症",
+   "category": "disease",
+   "line": 4
+  },
+  {
+   "surface": "橋本病",
+   "category": "disease",
+   "line": 4
+  },
+  {
+   "surface": "レボチロキシン",
+   "category": "drug",
+   "line": 5
+  },
+  {
+   "surface": "チラーヂン",
+   "category": "drug",
+   "line": 5
+  },
+  {
+   "surface": "50マイクログラム",
+   "category": "dose",
+   "line": 5
+  },
+  {
+   "surface": "75マイクログラム",
+   "category": "dose",
+   "line": 5
+  },
+  {
+   "surface": "25マイクログラム",
+   "category": "dose",
+   "line": 6
+  },
+  {
+   "surface": "3錠",
+   "category": "dose",
+   "line": 6
+  },
+  {
+   "surface": "1日1回",
+   "category": "dose",
+   "line": 6
+  },
+  {
+   "surface": "貧血",
+   "category": "disease",
+   "line": 9
+  },
+  {
+   "surface": "クエン酸第一鉄",
+   "category": "drug",
+   "line": 9
+  },
+  {
+   "surface": "フェロミア",
+   "category": "drug",
+   "line": 9
+  },
+  {
+   "surface": "チラーヂン",
+   "category": "drug",
+   "line": 9
+  },
+  {
+   "surface": "フェロミア",
+   "category": "drug",
+   "line": 10
+  },
+  {
+   "surface": "50ミリグラム",
+   "category": "dose",
+   "line": 10
+  },
+  {
+   "surface": "ランソプラゾール",
+   "category": "drug",
+   "line": 11
+  },
+  {
+   "surface": "心電図",
+   "category": "test",
+   "line": 13
+  },
+  {
+   "surface": "心房細動",
+   "category": "disease",
+   "line": 13
+  },
+  {
+   "surface": "採血",
+   "category": "test",
+   "line": 15
+  },
+  {
+   "surface": "6週間後",
+   "category": "date",
+   "line": 16
+  },
+  {
+   "surface": "採血",
+   "category": "test",
+   "line": 16
+  },
+  {
+   "surface": "TSH",
+   "category": "test",
+   "line": 16
+  },
+  {
+   "surface": "1月22日",
+   "category": "date",
+   "line": 16
+  },
+  {
+   "surface": "採血",
+   "category": "test",
+   "line": 17
+  }
+ ],
+ "key_facts": [
+  "採血でTSH 8.6と高め、FT4は低め。橋本病による甲状腺機能低下症の薬がまだ足りない",
+  "レボチロキシン（チラーヂン）を50μgから75μgに増量（25μg錠を1回3錠、1日1回）",
+  "チラーヂンは朝食前に飲む（食後だと吸収が落ちる）",
+  "フェロミア50mgとランソプラゾールは夕食後に移し、チラーヂンと4時間以上あける",
+  "動悸や手の震えが出たらすぐ連絡",
+  "昆布やひじきなど海藻のとりすぎは控える",
+  "6週間後の1月22日ごろに採血でTSHを再検査。当日朝の薬は飲んでよい"
+ ]
+}

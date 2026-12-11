@@ -1,0 +1,12 @@
+.env
+__pycache__/
+# 合成音声は tools/synthesize.py で作り直せる（大きいので入れない）
+data/audio/
+# 外部データ（harari）は再配布しない。tools/get_harari.py で取得する
+data/harari/
+runs/rec/harari/
+runs/probe/
+# 薬価リストの元ファイルは厚労省から取得する（加工済みの drug_names.json は入れる）
+data/yakka/*.xlsx
+runs/*.log
+runs/score/harari.csv

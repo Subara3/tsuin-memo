@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通院メモ — 診察の説明を、家族のトークへ（見本）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --paper-2: #fbf8f1;
+    --ink: #22303c;
+    --ink-2: #5b6670;
+    --rule: #d9cfbd;
+    --shu: #c8442f;        /* 朱：要確認 */
+    --shu-bg: #fbe6df;
+    --kon: #24476b;        /* 紺：もしかして */
+    --kon-bg: #e3ebf4;
+    --chat-bg: #dfe6ea;
+    --bubble: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
+    background-color: var(--paper);
+    background-image: radial-gradient(rgba(34,48,60,.05) 1px, transparent 1px);
+    background-size: 18px 18px;
+    line-height: 1.75;
+  }
+  header {
+    max-width: 1120px; margin: 0 auto; padding: 48px 24px 8px;
+    display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end;
+  }
+  h1 {
+    font-family: "Shippori Mincho", serif; font-weight: 700;
+    font-size: clamp(30px, 4.4vw, 46px); margin: 0; letter-spacing: .04em; line-height: 1.25;
+  }
+  h1 small { display: block; font-size: .42em; color: var(--ink-2); letter-spacing: .1em; margin-bottom: 6px; }
+  .stamp {
+    font-family: "Shippori Mincho", serif; color: var(--shu); border: 2px solid var(--shu);
+    border-radius: 6px; padding: 6px 12px; transform: rotate(-4deg); font-size: 14px; line-height: 1.4;
+    text-align: center; opacity: .9;
+  }
+  .lead { max-width: 1120px; margin: 0 auto; padding: 0 24px; color: var(--ink-2); font-size: 14px; }
+
+  nav.scenes { max-width: 1120px; margin: 28px auto 0; padding: 0 24px; display: flex; gap: 10px; flex-wrap: wrap; }
+  nav.scenes button {
+    font: inherit; cursor: pointer; border: 1px solid var(--rule); background: var(--paper-2);
+    padding: 10px 16px; border-radius: 4px 4px 0 0; border-bottom: 3px solid transparent;
+    transition: all .25s ease-out; color: var(--ink-2); text-align: left;
+  }
+  nav.scenes button b { display: block; color: var(--ink); font-size: 15px; }
+  nav.scenes button span { font-size: 12px; }
+  nav.scenes button[aria-selected="true"] { border-bottom-color: var(--shu); background: #fff; }
+  nav.scenes button:hover { transform: translateY(-2px); }
+
+  main {
+    max-width: 1120px; margin: 0 auto; padding: 0 24px 60px;
+    display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(300px, .85fr); gap: 36px; align-items: start;
+  }
+  section.clinic { background: #fff; border: 1px solid var(--rule); padding: 26px 28px; position: relative; }
+  section.clinic::before {   /* 綴じ穴 */
+    content: ""; position: absolute; left: -9px; top: 40px; width: 16px; height: 120px;
+    background: radial-gradient(circle, var(--paper) 4px, transparent 5px) 0 0 / 16px 30px repeat-y;
+  }
+  .meta { font-size: 13px; color: var(--ink-2); margin: 0 0 12px; }
+  audio { width: 100%; margin: 4px 0 18px; }
+  .engines { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+  .engines button {
+    font: inherit; font-size: 14px; border: 0; background: transparent; padding: 6px 16px; cursor: pointer;
+    color: var(--ink); transition: background .3s ease-out, color .3s ease-out;
+  }
+  .engines button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .legend { font-size: 12px; color: var(--ink-2); margin: 0 0 10px; }
+  .transcript {
+    font-size: 15px; white-space: pre-wrap; background: var(--paper-2); border-left: 3px solid var(--rule);
+    padding: 14px 16px; max-height: 460px; overflow: auto;
+  }
+  mark.q { background: var(--shu-bg); color: var(--shu); padding: 0 2px; border-bottom: 2px dotted var(--shu); }
+  .maybe { background: var(--kon-bg); color: var(--kon); padding: 0 2px; border-bottom: 2px solid var(--kon); }
+  .maybe sup {
+    font-size: 11px; background: var(--kon); color: #fff; border-radius: 3px; padding: 0 5px; margin-left: 3px;
+    white-space: nowrap; vertical-align: 2px;
+  }
+  details { margin-top: 18px; font-size: 14px; }
+  summary { cursor: pointer; color: var(--ink-2); }
+  .drugs { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; }
+  .drugs li { border: 1px solid var(--rule); border-radius: 3px; padding: 1px 8px; background: #fff; }
+  .drugs li.ng { border-color: var(--shu); color: var(--shu); }
+  .drugs li.ok::before { content: "✓ "; color: #3b7a4b; }
+  .drugs li.ng::before { content: "✗ "; }
+  .script p { margin: 4px 0; }
+  .script .who { display: inline-block; width: 3.5em; color: var(--ink-2); font-size: 12px; }
+
+  /* 疑似スマホ */
+  .phone-wrap { position: sticky; top: 20px; }
+  .phone-wrap h2 { font-family: "Shippori Mincho", serif; font-size: 17px; margin: 0 0 8px; }
+  .phone-wrap .note { font-size: 12px; color: var(--ink-2); margin: 8px 0 0; }
+  .phone {
+    border: 10px solid #1d242b; border-radius: 34px; background: var(--chat-bg); height: 640px;
+    display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 18px 40px rgba(34,48,60,.18);
+  }
+  .phone .bar { background: #fff; padding: 12px 16px; font-weight: 700; font-size: 14px; border-bottom: 1px solid #cfd8dd; }
+  .phone .bar span { font-weight: 400; color: var(--ink-2); font-size: 12px; margin-left: 6px; }
+  .chat { flex: 1; overflow: auto; padding: 16px 12px; }
+  .msg { display: grid; grid-template-columns: 34px 1fr; gap: 8px; animation: rise .45s ease-out both; }
+  .avatar {
+    width: 34px; height: 34px; border-radius: 50%; background: var(--shu); color: #fff; display: grid;
+    place-items: center; font-family: "Shippori Mincho", serif; font-size: 14px;
+  }
+  .who-name { font-size: 11px; color: var(--ink-2); margin-bottom: 2px; }
+  .bubble {
+    background: var(--bubble); border-radius: 4px 16px 16px 16px; padding: 10px 12px; font-size: 13px;
+    white-space: pre-wrap; line-height: 1.65;
+  }
+  .bubble .warn { color: var(--shu); font-weight: 700; }
+  .bubble .head { font-weight: 700; }
+  .time { font-size: 10px; color: var(--ink-2); margin-top: 3px; }
+  .reply { justify-self: end; background: #c9f0b8; border-radius: 16px 4px 16px 16px; padding: 8px 12px; font-size: 13px;
+           max-width: 75%; margin: 14px 0 0 auto; animation: rise .45s .5s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+  footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 60px; font-size: 13px; color: var(--ink-2); }
+  footer h3 { font-family: "Shippori Mincho", serif; color: var(--ink); font-size: 16px; }
+  footer a { color: var(--kon); }
+  @media (max-width: 860px) {
+    header { grid-template-columns: 1fr; }
+    main { grid-template-columns: 1fr; }
+    .phone-wrap { position: static; }
+    .phone { height: 560px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><small>AmiVoice 会話_医療 × 薬価リスト × Claude</small>通院メモ<br>診察の説明を、家族のトークへ</h1>
+  <div class="stamp">見本<br>架空の診察</div>
+</header>
+<p class="lead">付き添えなかった家族に、診察で聞いた薬・次の予定・注意を届ける試作です。
+  ここにある診察はすべて架空の台本を音声合成したもので、診察室を思わせる反響と待合のざわめきを重ねています（SN比15dB）。
+  文字起こしの<mark class="q">朱の印</mark>は「聞き取りに自信がない／薬らしいのに国の薬価リストにない語」、
+  <span class="maybe">紺の印<sup>もしかして</sup></span>は「読みが薬価リストの薬の名前に近い部分」です。</p>
+
+<nav class="scenes" id="scenes" role="tablist"></nav>
+
+<main>
+  <section class="clinic">
+    <p class="meta" id="meta"></p>
+    <audio id="audio" controls preload="none"></audio>
+    <div class="engines" id="engines">
+      <button data-eng="-a-medical" aria-pressed="true">会話_医療</button>
+      <button data-eng="-a-general" aria-pressed="false">会話_汎用</button>
+    </div>
+    <p class="legend" id="legend"></p>
+    <div class="transcript" id="transcript"></div>
+    <details open>
+      <summary>台本に出てくる薬と、表記どおりに書き起こせたか</summary>
+      <ul class="drugs" id="drugs"></ul>
+    </details>
+    <details>
+      <summary>台本（正解）を見る</summary>
+      <div class="script" id="script"></div>
+    </details>
+  </section>
+
+  <aside class="phone-wrap">
+    <h2>家族のトークに届いたメモ</h2>
+    <div class="phone">
+      <div class="bar">家族<span>（3人）</span></div>
+      <div class="chat" id="chat"></div>
+    </div>
+    <p class="note">※ 画面はイメージです。実際のメッセージアプリには送っていません。左で選んだエンジンの文字起こしから作ったメモを表示しています。</p>
+  </aside>
+</main>
+
+<footer>
+  <h3>この見本について</h3>
+  <p>音声認識は <a href="https://acp.amivoice.com/">AmiVoice API</a>（ログ保存なしのURL）、要約は Claude です。
+     薬の名前の照合には厚生労働省「薬価基準収載品目リスト」（令和8年12月適用版）を加工して使っています
+     （出典：<a href="https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html">厚生労働省ホームページ</a>）。</p>
+  <p>実際に録音して使うときは、先生にひとこと断ってから録り、録音とメモは家族の中だけで扱ってください。
+     このメモは音声認識と自動要約で作ったもので、医療の判断には使えません。薬の名前と量は、お薬手帳と薬局の説明書で確かめてください。</p>
+  <p>コード：<a href="https://github.com/Subara3/tsuin-memo">github.com/Subara3/tsuin-memo</a></p>
+</footer>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const WHO = { doctor: "医師", patient: "患者", family: "家族" };
+let scenes = [], cur = null, eng = "-a-medical";
+
+function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function marked(text) {
+  return esc(text)
+    .replace(/⟦([^⟧?]*)\?→([^⟧]*)⟧/g, '<span class="maybe">$1<sup>もしかして $2</sup></span>')
+    .replace(/⟦([^⟧?]*)\?⟧/g, '<mark class="q">$1</mark>');
+}
+
+function norm(s) { return s.normalize("NFKC").replace(/[\s、。・ー]/g, ""); }
+
+function renderChat(lineText) {
+  const html = esc(lineText)
+    .replace(/^(【.*?】|■.*)$/gm, '<span class="head">$1</span>')
+    .replace(/⚠️要確認/g, '<span class="warn">⚠️要確認</span>');
+  $("chat").innerHTML = `
+    <div class="msg"><div class="avatar">医</div><div>
+      <div class="who-name">通院メモ</div>
+      <div class="bubble">${html}</div>
+      <div class="time">診察のあと 11:42</div></div></div>
+    <div class="reply">ありがとう。⚠️の薬、帰りに薬局で名前を確かめてね</div>`;
+  $("chat").scrollTop = 0;
+}
+
+function render() {
+  const d = cur, e = d.engines[eng];
+  $("meta").textContent = `${d.department}｜${d.topic}`;
+  const plain = e.marked.replace(/⟦([^⟧?]*)\?(→[^⟧]*)?⟧/g, "$1");
+  const q = (e.marked.match(/⟦[^⟧]*\?⟧/g) || []).length;
+  const m = (e.marked.match(/→/g) || []).length;
+  $("legend").textContent = `${e.label}：朱の印 ${q} か所、もしかして ${m} か所`;
+  $("transcript").innerHTML = marked(e.marked);
+  $("drugs").innerHTML = d.drugs.map((x) => {
+    const ok = norm(plain).includes(norm(x));
+    return `<li class="${ok ? "ok" : "ng"}">${esc(x)}</li>`;
+  }).join("");
+  $("script").innerHTML = d.script.map((l) => `<p><span class="who">${WHO[l.speaker]}</span>${esc(l.text)}</p>`).join("");
+  renderChat(e.line_text);
+  document.querySelectorAll("#engines button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.eng === eng));
+}
+
+async function select(id) {
+  cur = await (await fetch(`data/${id}.json`)).json();
+  $("audio").src = `audio/${id}.mp3`;
+  document.querySelectorAll("#scenes button").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === id));
+  render();
+}
+
+(async () => {
+  const ids = await (await fetch("data/index.json")).json();
+  for (const id of ids) {
+    const d = await (await fetch(`data/${id}.json`)).json();
+    scenes.push(d);
+    const b = document.createElement("button");
+    b.dataset.id = id; b.setAttribute("role", "tab");
+    b.innerHTML = `<b>${esc(d.department)}</b><span>${esc(d.topic)}</span>`;
+    b.onclick = () => select(id);
+    $("scenes").appendChild(b);
+  }
+  document.querySelectorAll("#engines button").forEach((b) => (b.onclick = () => { eng = b.dataset.eng; render(); }));
+  select(ids[0]);
+})();
+</script>
+</body>
+</html>
